@@ -8,7 +8,15 @@ export type Confidence = "high" | "medium" | "low";
 export type Basis = "live" | "mixed" | "predicted";
 export type ReportSource = "driver" | "mitra" | "qr" | "officer";
 
-export type ReportInput = { status: ZoneStatus; source: ReportSource; createdAt: Date };
+export type ReportInput = {
+  status: ZoneStatus;
+  source: ReportSource;
+  createdAt: Date;
+  /** Exact occupancy (0..1) if the reporter counted spots; otherwise implied by status. */
+  occupancy?: number | null;
+  /** Reporter reputation multiplier (0.5..1.5) from src/lib/platform/trust.ts; default 1. */
+  trust?: number;
+};
 
 export type Availability = {
   status: ZoneStatus;
@@ -95,9 +103,9 @@ export function computeAvailability(input: {
   for (const r of reports) {
     const ageMin = (now.getTime() - r.createdAt.getTime()) / 60000;
     if (ageMin < 0 || ageMin > REPORT_WINDOW_MIN) continue;
-    const w = SOURCE_TRUST[r.source] * Math.pow(0.5, ageMin / HALF_LIFE_MIN);
+    const w = SOURCE_TRUST[r.source] * (r.trust ?? 1) * Math.pow(0.5, ageMin / HALF_LIFE_MIN);
     weightSum += w;
-    weighted += w * STATUS_OCCUPANCY[r.status];
+    weighted += w * (r.occupancy != null ? clamp(r.occupancy, 0, 1) : STATUS_OCCUPANCY[r.status]);
     recent++;
     if (!last || r.createdAt > last) last = r.createdAt;
   }

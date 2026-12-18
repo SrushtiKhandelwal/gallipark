@@ -4,25 +4,45 @@ import { useI18n } from "@/lib/i18n/LanguageProvider";
 import { LANGS, type Lang } from "@/lib/i18n/types";
 
 const SHORT: Record<Lang, string> = { en: "EN", hi: "हिं", mr: "मरा" };
+const NAME: Record<Lang, string> = { en: "English", hi: "हिंदी", mr: "मराठी" };
 
-/** Three text buttons separated by hairlines. One tap, no menu. */
-export function LanguageSwitcher({ className = "" }: { className?: string }) {
+/**
+ * Three text buttons in one hairline frame. One tap, no menu.
+ * tone "onBrand" is for the solid blue band (white frame, white selected cell).
+ */
+export function LanguageSwitcher({ className = "", tone = "default" }: { className?: string; tone?: "default" | "onBrand" }) {
   const { lang, setLang, t } = useI18n();
+  const brand = tone === "onBrand";
   return (
-    <div role="group" aria-label={t("lang.choose")} className={`flex items-center rounded-lg border border-line text-sm ${className}`}>
-      {LANGS.map((l, i) => (
-        <button
-          key={l}
-          type="button"
-          onClick={() => setLang(l)}
-          aria-pressed={lang === l}
-          className={`h-9 min-w-11 px-2.5 font-medium transition-colors ${i > 0 ? "border-l border-line" : ""} ${
-            lang === l ? "text-accent bg-accent-soft" : "text-muted hover:text-ink"
-          } ${i === 0 ? "rounded-l-lg" : ""} ${i === LANGS.length - 1 ? "rounded-r-lg" : ""}`}
-        >
-          {SHORT[l]}
-        </button>
-      ))}
+    <div
+      role="group"
+      aria-label={t("lang.choose")}
+      className={`flex items-center rounded-xl border p-0.5 text-[15px] ${brand ? "border-white/35" : "border-line-strong bg-surface"} ${className}`}
+    >
+      {LANGS.map((l) => {
+        const on = lang === l;
+        return (
+          <button
+            key={l}
+            type="button"
+            lang={l}
+            title={NAME[l]}
+            onClick={() => setLang(l)}
+            aria-pressed={on}
+            className={`gp-press h-10 min-w-11 rounded-[9px] px-2.5 font-semibold leading-none ${
+              brand
+                ? on
+                  ? "bg-white text-accent-deep"
+                  : "text-white/85 hover:bg-white/10 hover:text-white"
+                : on
+                  ? "bg-accent text-white"
+                  : "text-muted hover:bg-wash hover:text-ink"
+            }`}
+          >
+            {SHORT[l]}
+          </button>
+        );
+      })}
     </div>
   );
 }

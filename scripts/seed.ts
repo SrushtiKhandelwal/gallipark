@@ -9,6 +9,7 @@ import { drizzle } from "drizzle-orm/neon-http";
 import { sql } from "drizzle-orm";
 import * as schema from "../src/db/schema";
 import { predictedOccupancy, istHour } from "../src/lib/availability";
+import { localizedZoneNames } from "./names";
 
 config({ path: ".env.local", quiet: true });
 const db = drizzle(neon(process.env.DATABASE_URL!), { schema });
@@ -86,9 +87,10 @@ AREAS.forEach((area, areaIdx) => {
     const n = (usedNames.get(base) ?? 0) + 1;
     usedNames.set(base, n);
     if (n > 1) base = `${base} (${n})`;
-    const hiBase = c.name ?? (lm ? `${lm} के पास गली` : `${area.nameHi} गली ${i + 1}`);
-    const mrBase = c.name ?? (lm ? `${lm} जवळील गल्ली` : `${area.nameMr} गल्ली ${i + 1}`);
     const suffix = n > 1 ? ` (${n})` : "";
+    const loc = localizedZoneNames(c.name, lm);
+    const hiBase = loc?.hi ?? `${area.nameHi} गली ${i + 1}`;
+    const mrBase = loc?.mr ?? `${area.nameMr} गल्ली ${i + 1}`;
     const cap4 = Math.max(3, Math.floor((c.length_m * 0.55) / 5.5));
     const cap2 = Math.max(8, Math.floor(c.length_m * 0.25));
     const paid = i % 5 === 3;
@@ -121,8 +123,10 @@ AREAS.forEach((area, areaIdx) => {
 // ---------- history generation ----------
 const DAY = 86400000;
 const now = new Date();
-const start = new Date(now.getTime() - 28 * DAY);
-const launch = new Date(now.getTime() - 14 * DAY); // pilot launch: before = baseline survey, after = GalliPark live
+// Day boundaries at UTC midnight, so `t + (istHour - 5.5) h` lands on the intended IST clock hour.
+const todayUtc = Math.floor(now.getTime() / DAY) * DAY;
+const start = new Date(todayUtc - 28 * DAY);
+const launch = new Date(todayUtc - 14 * DAY); // pilot launch: before = baseline survey, after = GalliPark live
 
 async function insertChunks<T extends Record<string, unknown>>(table: Parameters<typeof db.insert>[0], rows: T[], size = 400) {
   for (let i = 0; i < rows.length; i += size) {
@@ -200,10 +204,17 @@ async function main() {
         const searchMin = Math.max(1.5, between(6.5, 9.5) - daysSinceLaunch * 0.35 + between(-1, 1));
         const stay = between(25, 140) * 60000;
         const leftAt = new Date(parkedAt.getTime() + stay);
+        const deviceHash = `sim-${Math.floor(rand() * 400)}`;
+        const searchStartedAt = new Date(parkedAt.getTime() - searchMin * 60000);
         checkins.push({
-          zoneId: z.id, vehicle: rand() < 0.62 ? "2w" : "4w", deviceHash: `sim-${Math.floor(rand() * 400)}`, simulated: true,
-          searchStartedAt: new Date(parkedAt.getTime() - searchMin * 60000), parkedAt, leftAt: leftAt > now ? null : leftAt,
+          zoneId: z.id, vehicle: rand() < 0.62 ? "2w" : "4w", deviceHash, simulated: true,
+          searchStartedAt, parkedAt, leftAt: leftAt > now ? null : leftAt,
         });
+        // Most check-ins start with an app search from the same phone (drives the diversion-rate KPI).
+        if (rand() < 0.8) {
+          const r = rand();
+          searches.push({ areaId: z.areaId, query: z.landmark ?? z.areaId, lang: r < 0.45 ? "en" : r < 0.8 ? "hi" : "mr", voice: rand() < 0.27, deviceHash, createdAt: searchStartedAt });
+        }
       }
     }
 

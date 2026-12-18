@@ -4,13 +4,14 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState } 
 import { common } from "./messages/common";
 import { driver } from "./messages/driver";
 import { nmc } from "./messages/nmc";
+import { platform } from "./messages/platform";
 import { reach } from "./messages/reach";
 import { LANGS, type Dict, type Lang } from "./types";
 
 const ALL: Record<Lang, Dict> = {
-  en: { ...common.en, ...driver.en, ...nmc.en, ...reach.en },
-  hi: { ...common.hi, ...driver.hi, ...nmc.hi, ...reach.hi },
-  mr: { ...common.mr, ...driver.mr, ...nmc.mr, ...reach.mr },
+  en: { ...common.en, ...driver.en, ...nmc.en, ...reach.en, ...platform.en },
+  hi: { ...common.hi, ...driver.hi, ...nmc.hi, ...reach.hi, ...platform.hi },
+  mr: { ...common.mr, ...driver.mr, ...nmc.mr, ...reach.mr, ...platform.mr },
 };
 
 const STORAGE_KEY = "gp.lang";

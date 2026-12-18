@@ -15,6 +15,20 @@
       "when": 1797589247854,
       "tag": "0001_black_living_mummy",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797590710283,
+      "tag": "0002_old_moondragon",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1797591538210,
+      "tag": "0003_brainy_madame_hydra",
+      "breakpoints": true
     }
   ]
 }

@@ -2,7 +2,8 @@ import "server-only";
 import { createHash } from "node:crypto";
 import { and, desc, eq, gte, inArray, isNull, sql } from "drizzle-orm";
 import { db, schema } from "@/db";
-import { computeAvailability, REPORT_WINDOW_MIN, type ReportSource, type ZoneStatus } from "@/lib/availability";
+import { computeAvailability, REPORT_WINDOW_MIN, type ReportInput } from "@/lib/availability";
+import { deviceReputation } from "@/lib/platform/trust";
 import type { Vehicle, ZoneDTO } from "@/lib/types";
 
 export type { Vehicle, ZoneDTO };
@@ -35,7 +36,14 @@ export async function getZonesWithAvailability(opts: { areaId?: string; ids?: nu
   const checkinSince = new Date(now.getTime() - OPEN_CHECKIN_MAX_HOURS * 3600000);
   const [reports, open, mitraRows] = await Promise.all([
     db
-      .select({ zoneId: schema.reports.zoneId, status: schema.reports.status, source: schema.reports.source, createdAt: schema.reports.createdAt })
+      .select({
+        zoneId: schema.reports.zoneId,
+        status: schema.reports.status,
+        source: schema.reports.source,
+        createdAt: schema.reports.createdAt,
+        occupancy: schema.reports.occupancy,
+        deviceHash: schema.reports.deviceHash,
+      })
       .from(schema.reports)
       .where(and(inArray(schema.reports.zoneId, zoneIds), gte(schema.reports.createdAt, since))),
     db
@@ -46,10 +54,17 @@ export async function getZonesWithAvailability(opts: { areaId?: string; ids?: nu
     db.selectDistinct({ zoneId: schema.mitras.zoneId }).from(schema.mitras).where(inArray(schema.mitras.zoneId, zoneIds)),
   ]);
 
-  const byZone = new Map<number, { status: ZoneStatus; source: ReportSource; createdAt: Date }[]>();
+  // Reporter reputation: crowd reports (driver / QR) from phones that usually disagree with
+  // other phones on the same lane count for less (0.5x..1.5x). Needs >= 3 comparisons to kick in.
+  // Lane Mitras and officers are already known people, so they keep their fixed trust.
+  const reputation = deviceReputation(reports);
+  const byZone = new Map<number, ReportInput[]>();
   for (const r of reports) {
+    const rep = reputation.get(r.deviceHash);
+    const crowd = r.source === "driver" || r.source === "qr";
+    const trust = crowd && rep && rep.compared >= 3 ? rep.trustMultiplier : 1;
     const list = byZone.get(r.zoneId) ?? [];
-    list.push(r);
+    list.push({ status: r.status, source: r.source, createdAt: r.createdAt, occupancy: r.occupancy, trust });
     byZone.set(r.zoneId, list);
   }
   const openBy = new Map(open.map((o) => [o.zoneId, o.n]));

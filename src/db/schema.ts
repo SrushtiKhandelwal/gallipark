@@ -74,6 +74,8 @@ export const reports = pgTable(
     status: reportStatus("status").notNull(),
     source: reportSource("source").notNull().default("driver"),
     deviceHash: text("device_hash").notNull(),
+    /** Exact share of spaces taken (0..1) when the reporter counted spots (Lane Mitra counter). Null for one-tap reports. */
+    occupancy: doublePrecision("occupancy"),
     simulated: boolean("simulated").notNull().default(false),
     createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
   },
@@ -139,7 +141,32 @@ export const searches = pgTable("searches", {
   createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
 });
 
+// ---- Resident flags (PRD S5), owned by the platform features ----
+
+export const flagKind = pgEnum("flag_kind", ["blocking_gate", "no_parking_here", "unsafe", "wrong_info", "other"]);
+export const flagStatus = pgEnum("flag_status", ["open", "reviewed", "dismissed"]);
+
+/** A resident or driver says something is wrong with a lane ("blocking my gate"). Routed to NMC review. */
+export const flags = pgTable(
+  "flags",
+  {
+    id: serial("id").primaryKey(),
+    zoneId: integer("zone_id")
+      .notNull()
+      .references(() => zones.id),
+    kind: flagKind("kind").notNull(),
+    /** Optional free text, max 280 characters (checked in the API). */
+    note: text("note"),
+    deviceHash: text("device_hash").notNull(),
+    status: flagStatus("status").notNull().default("open"),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+    reviewedAt: timestamp("reviewed_at", { withTimezone: true }),
+  },
+  (t) => [index("flags_status_time_idx").on(t.status, t.createdAt), index("flags_device_time_idx").on(t.deviceHash, t.createdAt)],
+);
+
 export type Area = typeof areas.$inferSelect;
 export type Zone = typeof zones.$inferSelect;
 export type Report = typeof reports.$inferSelect;
 export type Checkin = typeof checkins.$inferSelect;
+export type Flag = typeof flags.$inferSelect;
