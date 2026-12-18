@@ -88,8 +88,9 @@ data/                  OpenStreetMap lanes + landmarks (and the Python scripts t
 
 ## Deployment
 
+- **Live:** https://gallipark.vercel.app. The Vercel project is connected to GitHub, so **every push to `main` redeploys production automatically** (about 1 minute). Installed phone apps pick up the new version on next open. Check builds at vercel.com → gallipark → Deployments.
 - **Vercel:** project `gallipark` (team "srushti-khandelwals-projects"), functions in Singapore (sin1). Neon is attached through the Vercel Marketplace, so `DATABASE_URL` is set in every environment. `SARVAM_API_KEY` must be added in Vercel → Settings → Environment Variables when we have a valid one.
-- **Protection:** Vercel Deployment Protection is on. Before submitting, check that the production URL opens in a logged-out/incognito window.
+- **Protection:** Vercel login protection is OFF so judges can open the link. Keep it off.
 
 ## Known gaps / good next steps
 

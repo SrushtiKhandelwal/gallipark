@@ -11,10 +11,10 @@ GalliPark — free side-lane parking, found in seconds
 Problem 1: Hidden Parking in Nagpur's Side Lanes
 
 **GitHub repo**
-_(fill after push)_
+https://github.com/SrushtiKhandelwal/gallipark (private until submission: make it public or share with judges)
 
 **Live demo**
-_(fill after Vercel deploy)_
+https://gallipark.vercel.app (installable as an app: Chrome → Install / Add to Home screen)
 
 **Demo video**
 _(YouTube unlisted or Drive link, open to all)_
