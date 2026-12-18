@@ -1,0 +1,66 @@
+@import "tailwindcss";
+@source "../";
+
+/*
+  GalliPark design tokens. Light only, clean, minimal, premium (same rules as Klyve):
+  whitespace, large clear type, hairline zinc borders, one sparing accent
+  (parking-sign blue) plus the three status colours. No dark theme, glows, pills or boxed icons.
+*/
+@theme inline {
+  --font-sans: var(--font-geist-sans), var(--font-devanagari), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  /* Accent: the blue of Indian "P" parking signs */
+  --color-accent: #1f4fd1;
+  --color-accent-hover: #1a43b3;
+  --color-accent-soft: #eef3ff;
+
+  /* Availability */
+  --color-free: #15803d;
+  --color-free-soft: #ecfdf3;
+  --color-filling: #b45309;
+  --color-filling-soft: #fff7ed;
+  --color-full: #b91c1c;
+  --color-full-soft: #fef2f2;
+  --color-unknown: #71717a;
+
+  --color-ink: #18181b;
+  --color-muted: #52525b;
+  --color-faint: #a1a1aa;
+  --color-line: #e4e4e7;
+  --color-canvas: #fafaf9;
+}
+
+html {
+  background: #ffffff;
+  color: var(--color-ink);
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-feature-settings: "ss01", "cv11";
+}
+
+/* Devanagari needs a touch more line height to breathe */
+:lang(hi),
+:lang(mr) {
+  line-height: 1.6;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* MapLibre attribution: keep it legible but quiet */
+.maplibregl-ctrl-attrib {
+  font-size: 10px;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

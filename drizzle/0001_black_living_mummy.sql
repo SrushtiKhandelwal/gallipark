@@ -1,0 +1,1 @@
+ALTER TABLE "zones" ADD COLUMN "dist_to_centre_m" integer DEFAULT 200 NOT NULL;

@@ -1,0 +1,6320 @@
+[
+ {
+  "osm_id": 27210646,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 276,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.140038,
+   79.065645
+  ],
+  "dist_to_area_centre_m": 55,
+  "geometry": [
+   [
+    79.065645,
+    21.140038
+   ],
+   [
+    79.063959,
+    21.139993
+   ],
+   [
+    79.06299,
+    21.140037
+   ]
+  ]
+ },
+ {
+  "osm_id": 27210673,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 373,
+  "joins_main_road": "North Ambazari Road",
+  "entry": [
+   21.136669,
+   79.064326
+  ],
+  "dist_to_area_centre_m": 79,
+  "geometry": [
+   [
+    79.063959,
+    21.139993
+   ],
+   [
+    79.06391,
+    21.139226
+   ],
+   [
+    79.063981,
+    21.138931
+   ],
+   [
+    79.064016,
+    21.138786
+   ],
+   [
+    79.064079,
+    21.138522
+   ],
+   [
+    79.064157,
+    21.137992
+   ],
+   [
+    79.064326,
+    21.136669
+   ]
+  ]
+ },
+ {
+  "osm_id": 505252272,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 151,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.138753,
+   79.065517
+  ],
+  "dist_to_area_centre_m": 109,
+  "geometry": [
+   [
+    79.065517,
+    21.138753
+   ],
+   [
+    79.064079,
+    21.138522
+   ]
+  ]
+ },
+ {
+  "osm_id": 1226064085,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 66,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.140621,
+   79.062902
+  ],
+  "dist_to_area_centre_m": 121,
+  "geometry": [
+   [
+    79.062902,
+    21.140621
+   ],
+   [
+    79.06299,
+    21.140037
+   ]
+  ]
+ },
+ {
+  "osm_id": 505252284,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 55,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.139267,
+   79.065487
+  ],
+  "dist_to_area_centre_m": 136,
+  "geometry": [
+   [
+    79.06496,
+    21.139218
+   ],
+   [
+    79.065287,
+    21.139253
+   ],
+   [
+    79.065487,
+    21.139267
+   ]
+  ]
+ },
+ {
+  "osm_id": 27210641,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 391,
+  "joins_main_road": "North Ambazari Road",
+  "entry": [
+   21.136557,
+   79.063502
+  ],
+  "dist_to_area_centre_m": 153,
+  "geometry": [
+   [
+    79.06299,
+    21.140037
+   ],
+   [
+    79.063108,
+    21.139162
+   ],
+   [
+    79.063241,
+    21.138315
+   ],
+   [
+    79.06331,
+    21.137876
+   ],
+   [
+    79.063502,
+    21.136557
+   ]
+  ]
+ },
+ {
+  "osm_id": 27210664,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 411,
+  "joins_main_road": "North Ambazari Road",
+  "entry": [
+   21.13642,
+   79.06272
+  ],
+  "dist_to_area_centre_m": 179,
+  "geometry": [
+   [
+    79.06212,
+    21.140075
+   ],
+   [
+    79.062184,
+    21.139773
+   ],
+   [
+    79.062327,
+    21.139101
+   ],
+   [
+    79.062534,
+    21.13779
+   ],
+   [
+    79.06272,
+    21.13642
+   ]
+  ]
+ },
+ {
+  "osm_id": 314142191,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 55,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.1399,
+   79.065575
+  ],
+  "dist_to_area_centre_m": 179,
+  "geometry": [
+   [
+    79.066055,
+    21.139695
+   ],
+   [
+    79.065686,
+    21.139853
+   ],
+   [
+    79.065575,
+    21.1399
+   ]
+  ]
+ },
+ {
+  "osm_id": 1067110486,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 69,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.140665,
+   79.065347
+  ],
+  "dist_to_area_centre_m": 191,
+  "geometry": [
+   [
+    79.065299,
+    21.141284
+   ],
+   [
+    79.065347,
+    21.140665
+   ]
+  ]
+ },
+ {
+  "osm_id": 1226064084,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 59,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.140607,
+   79.062078
+  ],
+  "dist_to_area_centre_m": 205,
+  "geometry": [
+   [
+    79.062078,
+    21.140607
+   ],
+   [
+    79.06212,
+    21.140075
+   ]
+  ]
+ },
+ {
+  "osm_id": 28463143,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 186,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.140622,
+   79.06294
+  ],
+  "dist_to_area_centre_m": 222,
+  "geometry": [
+   [
+    79.062844,
+    21.14229
+   ],
+   [
+    79.06286,
+    21.141884
+   ],
+   [
+    79.062888,
+    21.141203
+   ],
+   [
+    79.06294,
+    21.140622
+   ]
+  ]
+ },
+ {
+  "osm_id": 27210677,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 222,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.138846,
+   79.065607
+  ],
+  "dist_to_area_centre_m": 231,
+  "geometry": [
+   [
+    79.067657,
+    21.139429
+   ],
+   [
+    79.066639,
+    21.139122
+   ],
+   [
+    79.066154,
+    21.138975
+   ],
+   [
+    79.065753,
+    21.138874
+   ],
+   [
+    79.065607,
+    21.138846
+   ]
+  ]
+ },
+ {
+  "osm_id": 28463137,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 191,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.140608,
+   79.06215
+  ],
+  "dist_to_area_centre_m": 271,
+  "geometry": [
+   [
+    79.061986,
+    21.142323
+   ],
+   [
+    79.062098,
+    21.141171
+   ],
+   [
+    79.06215,
+    21.140608
+   ]
+  ]
+ },
+ {
+  "osm_id": 28463130,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 193,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.1406,
+   79.061626
+  ],
+  "dist_to_area_centre_m": 308,
+  "geometry": [
+   [
+    79.061548,
+    21.142333
+   ],
+   [
+    79.061592,
+    21.141483
+   ],
+   [
+    79.061605,
+    21.141131
+   ],
+   [
+    79.061626,
+    21.1406
+   ]
+  ]
+ },
+ {
+  "osm_id": 27210681,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 201,
+  "joins_main_road": "North Ambazari Road",
+  "entry": [
+   21.137414,
+   79.067278
+  ],
+  "dist_to_area_centre_m": 326,
+  "geometry": [
+   [
+    79.066639,
+    21.139122
+   ],
+   [
+    79.066756,
+    21.138807
+   ],
+   [
+    79.066913,
+    21.138387
+   ],
+   [
+    79.067278,
+    21.137414
+   ]
+  ]
+ },
+ {
+  "osm_id": 371688327,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 104,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.141257,
+   79.067065
+  ],
+  "dist_to_area_centre_m": 373,
+  "geometry": [
+   [
+    79.067082,
+    21.142193
+   ],
+   [
+    79.067065,
+    21.141257
+   ]
+  ]
+ },
+ {
+  "osm_id": 27210656,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 445,
+  "joins_main_road": "North Ambazari Road",
+  "entry": [
+   21.13618,
+   79.06145
+  ],
+  "dist_to_area_centre_m": 383,
+  "geometry": [
+   [
+    79.061225,
+    21.140115
+   ],
+   [
+    79.061118,
+    21.139026
+   ],
+   [
+    79.061005,
+    21.13762
+   ],
+   [
+    79.061076,
+    21.137391
+   ],
+   [
+    79.061252,
+    21.136822
+   ],
+   [
+    79.06144,
+    21.136212
+   ],
+   [
+    79.06145,
+    21.13618
+   ]
+  ]
+ },
+ {
+  "osm_id": 314531558,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 195,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.140596,
+   79.061086
+  ],
+  "dist_to_area_centre_m": 387,
+  "geometry": [
+   [
+    79.061086,
+    21.140596
+   ],
+   [
+    79.061156,
+    21.141154
+   ],
+   [
+    79.061242,
+    21.141838
+   ],
+   [
+    79.061265,
+    21.142235
+   ],
+   [
+    79.061285,
+    21.142338
+   ]
+  ]
+ },
+ {
+  "osm_id": 1304581268,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "living_street",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 68,
+  "joins_main_road": "North Ambazari Road",
+  "entry": [
+   21.136534,
+   79.064015
+  ],
+  "dist_to_area_centre_m": 397,
+  "geometry": [
+   [
+    79.064015,
+    21.136534
+   ],
+   [
+    79.064108,
+    21.135931
+   ]
+  ]
+ },
+ {
+  "osm_id": 371688326,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 59,
+  "joins_main_road": "North Ambazari Road",
+  "entry": [
+   21.137136,
+   79.066679
+  ],
+  "dist_to_area_centre_m": 431,
+  "geometry": [
+   [
+    79.066679,
+    21.137136
+   ],
+   [
+    79.066776,
+    21.136611
+   ]
+  ]
+ },
+ {
+  "osm_id": 314567874,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 158,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.140551,
+   79.059752
+  ],
+  "dist_to_area_centre_m": 450,
+  "geometry": [
+   [
+    79.059752,
+    21.140551
+   ],
+   [
+    79.05968,
+    21.139831
+   ],
+   [
+    79.059611,
+    21.139139
+   ]
+  ]
+ },
+ {
+  "osm_id": 1010421420,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 289,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.142605,
+   79.067555
+  ],
+  "dist_to_area_centre_m": 451,
+  "geometry": [
+   [
+    79.064771,
+    21.142657
+   ],
+   [
+    79.065875,
+    21.142634
+   ],
+   [
+    79.066171,
+    21.142628
+   ],
+   [
+    79.066403,
+    21.142623
+   ],
+   [
+    79.066577,
+    21.14262
+   ],
+   [
+    79.066618,
+    21.142619
+   ],
+   [
+    79.066786,
+    21.142613
+   ],
+   [
+    79.066842,
+    21.142612
+   ],
+   [
+    79.067091,
+    21.142604
+   ],
+   [
+    79.067198,
+    21.142601
+   ],
+   [
+    79.067251,
+    21.142599
+   ],
+   [
+    79.067284,
+    21.142598
+   ],
+   [
+    79.067555,
+    21.142605
+   ]
+  ]
+ },
+ {
+  "osm_id": 1009546550,
+  "area": "dharampeth",
+  "name": "Canal Road",
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 397,
+  "joins_main_road": "West High Court Road",
+  "entry": [
+   21.144444,
+   79.061441
+  ],
+  "dist_to_area_centre_m": 489,
+  "geometry": [
+   [
+    79.061441,
+    21.144444
+   ],
+   [
+    79.061583,
+    21.144413
+   ],
+   [
+    79.062206,
+    21.144223
+   ],
+   [
+    79.062581,
+    21.144015
+   ],
+   [
+    79.062768,
+    21.143914
+   ],
+   [
+    79.06284,
+    21.143865
+   ],
+   [
+    79.062951,
+    21.14379
+   ],
+   [
+    79.063441,
+    21.143418
+   ],
+   [
+    79.063716,
+    21.143159
+   ],
+   [
+    79.063855,
+    21.143027
+   ],
+   [
+    79.064359,
+    21.142997
+   ],
+   [
+    79.064776,
+    21.143045
+   ]
+  ]
+ },
+ {
+  "osm_id": 93466772,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 211,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.137468,
+   79.058788
+  ],
+  "dist_to_area_centre_m": 495,
+  "geometry": [
+   [
+    79.059537,
+    21.139143
+   ],
+   [
+    79.059503,
+    21.139048
+   ],
+   [
+    79.059416,
+    21.138409
+   ],
+   [
+    79.059417,
+    21.138243
+   ],
+   [
+    79.059381,
+    21.138112
+   ],
+   [
+    79.058788,
+    21.137468
+   ]
+  ]
+ },
+ {
+  "osm_id": 1078707886,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 348,
+  "joins_main_road": "West High Court Road",
+  "entry": [
+   21.134965,
+   79.06095
+  ],
+  "dist_to_area_centre_m": 495,
+  "geometry": [
+   [
+    79.064153,
+    21.13576
+   ],
+   [
+    79.064164,
+    21.135727
+   ],
+   [
+    79.063336,
+    21.13556
+   ],
+   [
+    79.062419,
+    21.135301
+   ],
+   [
+    79.062002,
+    21.135188
+   ],
+   [
+    79.061549,
+    21.135102
+   ],
+   [
+    79.06095,
+    21.134965
+   ]
+  ]
+ },
+ {
+  "osm_id": 314142215,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 126,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.140534,
+   79.059424
+  ],
+  "dist_to_area_centre_m": 497,
+  "geometry": [
+   [
+    79.059692,
+    21.141638
+   ],
+   [
+    79.059608,
+    21.14129
+   ],
+   [
+    79.059424,
+    21.140534
+   ]
+  ]
+ },
+ {
+  "osm_id": 314567877,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 146,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.140505,
+   79.058898
+  ],
+  "dist_to_area_centre_m": 536,
+  "geometry": [
+   [
+    79.058898,
+    21.140505
+   ],
+   [
+    79.058863,
+    21.139837
+   ],
+   [
+    79.058836,
+    21.139338
+   ],
+   [
+    79.058834,
+    21.139192
+   ]
+  ]
+ },
+ {
+  "osm_id": 371688353,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 156,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.136826,
+   79.068939
+  ],
+  "dist_to_area_centre_m": 562,
+  "geometry": [
+   [
+    79.068389,
+    21.135736
+   ],
+   [
+    79.068511,
+    21.136542
+   ],
+   [
+    79.068543,
+    21.136753
+   ],
+   [
+    79.068939,
+    21.136826
+   ]
+  ]
+ },
+ {
+  "osm_id": 93620643,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 201,
+  "joins_main_road": "West High Court Road",
+  "entry": [
+   21.143116,
+   79.061017
+  ],
+  "dist_to_area_centre_m": 585,
+  "geometry": [
+   [
+    79.059124,
+    21.143487
+   ],
+   [
+    79.059594,
+    21.143383
+   ],
+   [
+    79.060088,
+    21.143285
+   ],
+   [
+    79.060594,
+    21.143187
+   ],
+   [
+    79.061017,
+    21.143116
+   ]
+  ]
+ },
+ {
+  "osm_id": 1111781649,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 157,
+  "joins_main_road": "West High Court Road",
+  "entry": [
+   21.134938,
+   79.060877
+  ],
+  "dist_to_area_centre_m": 602,
+  "geometry": [
+   [
+    79.059502,
+    21.134349
+   ],
+   [
+    79.060877,
+    21.134938
+   ]
+  ]
+ },
+ {
+  "osm_id": 371688361,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 204,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.135027,
+   79.06876
+  ],
+  "dist_to_area_centre_m": 617,
+  "geometry": [
+   [
+    79.06876,
+    21.135027
+   ],
+   [
+    79.068692,
+    21.135039
+   ],
+   [
+    79.068069,
+    21.135127
+   ],
+   [
+    79.068049,
+    21.135285
+   ],
+   [
+    79.068145,
+    21.135518
+   ],
+   [
+    79.068195,
+    21.135733
+   ],
+   [
+    79.068389,
+    21.135736
+   ],
+   [
+    79.068791,
+    21.135741
+   ]
+  ]
+ },
+ {
+  "osm_id": 469329731,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 49,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.136847,
+   79.069034
+  ],
+  "dist_to_area_centre_m": 622,
+  "geometry": [
+   [
+    79.069492,
+    21.136949
+   ],
+   [
+    79.069314,
+    21.136909
+   ],
+   [
+    79.069034,
+    21.136847
+   ]
+  ]
+ },
+ {
+  "osm_id": 93466802,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 164,
+  "joins_main_road": "West High Court Road",
+  "entry": [
+   21.13399,
+   79.061209
+  ],
+  "dist_to_area_centre_m": 628,
+  "geometry": [
+   [
+    79.062723,
+    21.134394
+   ],
+   [
+    79.062315,
+    21.134284
+   ],
+   [
+    79.061865,
+    21.134214
+   ],
+   [
+    79.061289,
+    21.134021
+   ],
+   [
+    79.061209,
+    21.13399
+   ]
+  ]
+ },
+ {
+  "osm_id": 226089117,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 195,
+  "joins_main_road": "West High Court Road",
+  "entry": [
+   21.145526,
+   79.061674
+  ],
+  "dist_to_area_centre_m": 649,
+  "geometry": [
+   [
+    79.061674,
+    21.145526
+   ],
+   [
+    79.062263,
+    21.145371
+   ],
+   [
+    79.062876,
+    21.145239
+   ],
+   [
+    79.063513,
+    21.14517
+   ]
+  ]
+ },
+ {
+  "osm_id": 1304436468,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 117,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.144596,
+   79.067969
+  ],
+  "dist_to_area_centre_m": 651,
+  "geometry": [
+   [
+    79.066901,
+    21.144397
+   ],
+   [
+    79.067003,
+    21.144497
+   ],
+   [
+    79.067035,
+    21.144507
+   ],
+   [
+    79.067257,
+    21.144506
+   ],
+   [
+    79.067621,
+    21.144508
+   ],
+   [
+    79.067884,
+    21.144575
+   ],
+   [
+    79.067969,
+    21.144596
+   ]
+  ]
+ },
+ {
+  "osm_id": 226089115,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 94,
+  "joins_main_road": "West High Court Road",
+  "entry": [
+   21.144738,
+   79.061402
+  ],
+  "dist_to_area_centre_m": 680,
+  "geometry": [
+   [
+    79.061402,
+    21.144738
+   ],
+   [
+    79.060824,
+    21.144808
+   ],
+   [
+    79.06077,
+    21.144825
+   ],
+   [
+    79.060511,
+    21.144901
+   ]
+  ]
+ },
+ {
+  "osm_id": 93466798,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 447,
+  "joins_main_road": "West High Court Road",
+  "entry": [
+   21.13169,
+   79.062045
+  ],
+  "dist_to_area_centre_m": 742,
+  "geometry": [
+   [
+    79.062045,
+    21.13169
+   ],
+   [
+    79.062131,
+    21.131714
+   ],
+   [
+    79.062691,
+    21.131892
+   ],
+   [
+    79.062434,
+    21.132613
+   ],
+   [
+    79.062288,
+    21.133024
+   ],
+   [
+    79.062151,
+    21.133409
+   ],
+   [
+    79.062025,
+    21.133763
+   ],
+   [
+    79.061865,
+    21.134214
+   ],
+   [
+    79.061549,
+    21.135102
+   ]
+  ]
+ },
+ {
+  "osm_id": 226089116,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 210,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.144596,
+   79.067969
+  ],
+  "dist_to_area_centre_m": 764,
+  "geometry": [
+   [
+    79.069951,
+    21.144303
+   ],
+   [
+    79.069872,
+    21.144351
+   ],
+   [
+    79.069642,
+    21.144409
+   ],
+   [
+    79.069381,
+    21.144414
+   ],
+   [
+    79.069105,
+    21.144454
+   ],
+   [
+    79.068826,
+    21.144533
+   ],
+   [
+    79.068483,
+    21.144577
+   ],
+   [
+    79.068057,
+    21.144595
+   ],
+   [
+    79.067969,
+    21.144596
+   ]
+  ]
+ },
+ {
+  "osm_id": 226089125,
+  "area": "dharampeth",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 343,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.144251,
+   79.067956
+  ],
+  "dist_to_area_centre_m": 801,
+  "geometry": [
+   [
+    79.067956,
+    21.144251
+   ],
+   [
+    79.069086,
+    21.14412
+   ],
+   [
+    79.069374,
+    21.144127
+   ],
+   [
+    79.069651,
+    21.144184
+   ],
+   [
+    79.069823,
+    21.144237
+   ],
+   [
+    79.069951,
+    21.144303
+   ],
+   [
+    79.07041,
+    21.144203
+   ],
+   [
+    79.071152,
+    21.143937
+   ]
+  ]
+ },
+ {
+  "osm_id": 992440304,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 70,
+  "joins_main_road": "Samullah Khan road",
+  "entry": [
+   21.16198,
+   79.078608
+  ],
+  "dist_to_area_centre_m": 50,
+  "geometry": [
+   [
+    79.078844,
+    21.162547
+   ],
+   [
+    79.078694,
+    21.162407
+   ],
+   [
+    79.078681,
+    21.162343
+   ],
+   [
+    79.078608,
+    21.16198
+   ]
+  ]
+ },
+ {
+  "osm_id": 992440303,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 254,
+  "joins_main_road": "Samullah Khan road",
+  "entry": [
+   21.161792,
+   79.079123
+  ],
+  "dist_to_area_centre_m": 80,
+  "geometry": [
+   [
+    79.079123,
+    21.161792
+   ],
+   [
+    79.079171,
+    21.162277
+   ],
+   [
+    79.07908,
+    21.162467
+   ],
+   [
+    79.078844,
+    21.162547
+   ],
+   [
+    79.07871,
+    21.162622
+   ],
+   [
+    79.078635,
+    21.162636
+   ],
+   [
+    79.078442,
+    21.162672
+   ],
+   [
+    79.077895,
+    21.162732
+   ],
+   [
+    79.077782,
+    21.162685
+   ],
+   [
+    79.077948,
+    21.162972
+   ]
+  ]
+ },
+ {
+  "osm_id": 371993725,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 208,
+  "joins_main_road": "Samullah Khan road",
+  "entry": [
+   21.162036,
+   79.078451
+  ],
+  "dist_to_area_centre_m": 94,
+  "geometry": [
+   [
+    79.078451,
+    21.162036
+   ],
+   [
+    79.078339,
+    21.161613
+   ],
+   [
+    79.078278,
+    21.161327
+   ],
+   [
+    79.078538,
+    21.161267
+   ],
+   [
+    79.079227,
+    21.161224
+   ],
+   [
+    79.079497,
+    21.16122
+   ]
+  ]
+ },
+ {
+  "osm_id": 992440307,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 57,
+  "joins_main_road": "Samullah Khan road",
+  "entry": [
+   21.162165,
+   79.077652
+  ],
+  "dist_to_area_centre_m": 139,
+  "geometry": [
+   [
+    79.077652,
+    21.162165
+   ],
+   [
+    79.077646,
+    21.162048
+   ],
+   [
+    79.077656,
+    21.161945
+   ],
+   [
+    79.077656,
+    21.161839
+   ],
+   [
+    79.0776,
+    21.161657
+   ]
+  ]
+ },
+ {
+  "osm_id": 992440308,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 146,
+  "joins_main_road": "Samullah Khan road",
+  "entry": [
+   21.161615,
+   79.076907
+  ],
+  "dist_to_area_centre_m": 154,
+  "geometry": [
+   [
+    79.078278,
+    21.161327
+   ],
+   [
+    79.077637,
+    21.161447
+   ],
+   [
+    79.076907,
+    21.161615
+   ]
+  ]
+ },
+ {
+  "osm_id": 738098839,
+  "area": "sadar",
+  "name": null,
+  "highway": "service",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 53,
+  "joins_main_road": "NH47",
+  "entry": [
+   21.160883,
+   79.07963
+  ],
+  "dist_to_area_centre_m": 156,
+  "geometry": [
+   [
+    79.07963,
+    21.160883
+   ],
+   [
+    79.080015,
+    21.160958
+   ],
+   [
+    79.080015,
+    21.161071
+   ]
+  ]
+ },
+ {
+  "osm_id": 992440299,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 182,
+  "joins_main_road": "Koradi Road",
+  "entry": [
+   21.163342,
+   79.079534
+  ],
+  "dist_to_area_centre_m": 157,
+  "geometry": [
+   [
+    79.077835,
+    21.163262
+   ],
+   [
+    79.077938,
+    21.163363
+   ],
+   [
+    79.078345,
+    21.163397
+   ],
+   [
+    79.078581,
+    21.163352
+   ],
+   [
+    79.078656,
+    21.163322
+   ],
+   [
+    79.079534,
+    21.163342
+   ]
+  ]
+ },
+ {
+  "osm_id": 371993674,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 102,
+  "joins_main_road": "Samullah Khan road",
+  "entry": [
+   21.161364,
+   79.076822
+  ],
+  "dist_to_area_centre_m": 162,
+  "geometry": [
+   [
+    79.076822,
+    21.161364
+   ],
+   [
+    79.077763,
+    21.161108
+   ]
+  ]
+ },
+ {
+  "osm_id": 766067700,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 104,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.163414,
+   79.076845
+  ],
+  "dist_to_area_centre_m": 185,
+  "geometry": [
+   [
+    79.076845,
+    21.163414
+   ],
+   [
+    79.077835,
+    21.163262
+   ]
+  ]
+ },
+ {
+  "osm_id": 992440300,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 174,
+  "joins_main_road": "Koradi Road",
+  "entry": [
+   21.163553,
+   79.079535
+  ],
+  "dist_to_area_centre_m": 200,
+  "geometry": [
+   [
+    79.079535,
+    21.163553
+   ],
+   [
+    79.079193,
+    21.163628
+   ],
+   [
+    79.078583,
+    21.163674
+   ],
+   [
+    79.078369,
+    21.163698
+   ],
+   [
+    79.078301,
+    21.163787
+   ],
+   [
+    79.078164,
+    21.163853
+   ],
+   [
+    79.078167,
+    21.164062
+   ]
+  ]
+ },
+ {
+  "osm_id": 371993730,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 186,
+  "joins_main_road": "Mount Road",
+  "entry": [
+   21.159531,
+   79.078434
+  ],
+  "dist_to_area_centre_m": 207,
+  "geometry": [
+   [
+    79.078516,
+    21.161044
+   ],
+   [
+    79.078426,
+    21.160695
+   ],
+   [
+    79.078382,
+    21.160519
+   ],
+   [
+    79.078357,
+    21.160365
+   ],
+   [
+    79.078379,
+    21.160281
+   ],
+   [
+    79.078463,
+    21.160206
+   ],
+   [
+    79.078578,
+    21.160152
+   ],
+   [
+    79.078617,
+    21.1601
+   ],
+   [
+    79.078626,
+    21.160034
+   ],
+   [
+    79.078434,
+    21.159531
+   ]
+  ]
+ },
+ {
+  "osm_id": 371993688,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 88,
+  "joins_main_road": "Samullah Khan road",
+  "entry": [
+   21.160937,
+   79.076692
+  ],
+  "dist_to_area_centre_m": 211,
+  "geometry": [
+   [
+    79.076692,
+    21.160937
+   ],
+   [
+    79.077508,
+    21.160706
+   ]
+  ]
+ },
+ {
+  "osm_id": 738098837,
+  "area": "sadar",
+  "name": null,
+  "highway": "service",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 179,
+  "joins_main_road": "NH47",
+  "entry": [
+   21.160841,
+   79.079742
+  ],
+  "dist_to_area_centre_m": 220,
+  "geometry": [
+   [
+    79.079742,
+    21.160841
+   ],
+   [
+    79.079793,
+    21.160654
+   ],
+   [
+    79.0799,
+    21.160259
+   ],
+   [
+    79.0801,
+    21.160306
+   ],
+   [
+    79.079973,
+    21.16089
+   ],
+   [
+    79.079742,
+    21.160841
+   ]
+  ]
+ },
+ {
+  "osm_id": 314128774,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 164,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.16445,
+   79.077852
+  ],
+  "dist_to_area_centre_m": 221,
+  "geometry": [
+   [
+    79.077855,
+    21.162986
+   ],
+   [
+    79.077846,
+    21.163211
+   ],
+   [
+    79.077835,
+    21.163262
+   ],
+   [
+    79.077793,
+    21.163463
+   ],
+   [
+    79.07782,
+    21.163658
+   ],
+   [
+    79.077803,
+    21.163893
+   ],
+   [
+    79.077814,
+    21.164093
+   ],
+   [
+    79.077825,
+    21.164313
+   ],
+   [
+    79.077852,
+    21.16445
+   ]
+  ]
+ },
+ {
+  "osm_id": 992482898,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 53,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.164155,
+   79.078935
+  ],
+  "dist_to_area_centre_m": 240,
+  "geometry": [
+   [
+    79.078442,
+    21.164038
+   ],
+   [
+    79.078935,
+    21.164155
+   ]
+  ]
+ },
+ {
+  "osm_id": 314727569,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 93,
+  "joins_main_road": "Samullah Khan road",
+  "entry": [
+   21.161285,
+   79.076797
+  ],
+  "dist_to_area_centre_m": 242,
+  "geometry": [
+   [
+    79.075944,
+    21.161552
+   ],
+   [
+    79.076797,
+    21.161285
+   ]
+  ]
+ },
+ {
+  "osm_id": 371993733,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 105,
+  "joins_main_road": "Koradi Road",
+  "entry": [
+   21.160082,
+   79.079625
+  ],
+  "dist_to_area_centre_m": 258,
+  "geometry": [
+   [
+    79.079341,
+    21.159356
+   ],
+   [
+    79.079362,
+    21.159368
+   ],
+   [
+    79.079362,
+    21.159449
+   ],
+   [
+    79.07925,
+    21.159644
+   ],
+   [
+    79.079301,
+    21.159697
+   ],
+   [
+    79.079347,
+    21.159932
+   ],
+   [
+    79.079472,
+    21.160032
+   ],
+   [
+    79.079625,
+    21.160082
+   ]
+  ]
+ },
+ {
+  "osm_id": 992440306,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 258,
+  "joins_main_road": "Samullah Khan road",
+  "entry": [
+   21.162128,
+   79.077306
+  ],
+  "dist_to_area_centre_m": 295,
+  "geometry": [
+   [
+    79.075411,
+    21.1629
+   ],
+   [
+    79.075347,
+    21.162437
+   ],
+   [
+    79.076167,
+    21.162282
+   ],
+   [
+    79.077306,
+    21.162128
+   ]
+  ]
+ },
+ {
+  "osm_id": 992440302,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 43,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.164015,
+   79.076857
+  ],
+  "dist_to_area_centre_m": 296,
+  "geometry": [
+   [
+    79.076857,
+    21.164015
+   ],
+   [
+    79.076999,
+    21.164028
+   ],
+   [
+    79.077138,
+    21.164018
+   ],
+   [
+    79.077213,
+    21.164018
+   ],
+   [
+    79.077251,
+    21.164058
+   ]
+  ]
+ },
+ {
+  "osm_id": 992440301,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 52,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.164525,
+   79.077256
+  ],
+  "dist_to_area_centre_m": 297,
+  "geometry": [
+   [
+    79.077256,
+    21.164525
+   ],
+   [
+    79.07724,
+    21.164113
+   ],
+   [
+    79.077251,
+    21.164058
+   ]
+  ]
+ },
+ {
+  "osm_id": 314126661,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 237,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.163425,
+   79.076521
+  ],
+  "dist_to_area_centre_m": 309,
+  "geometry": [
+   [
+    79.074419,
+    21.163801
+   ],
+   [
+    79.07576,
+    21.163426
+   ],
+   [
+    79.076167,
+    21.163317
+   ],
+   [
+    79.076371,
+    21.163307
+   ],
+   [
+    79.0765,
+    21.163307
+   ],
+   [
+    79.076521,
+    21.163425
+   ]
+  ]
+ },
+ {
+  "osm_id": 314128757,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 267,
+  "joins_main_road": "Samullah Khan road",
+  "entry": [
+   21.162165,
+   79.077652
+  ],
+  "dist_to_area_centre_m": 311,
+  "geometry": [
+   [
+    79.075599,
+    21.162897
+   ],
+   [
+    79.075679,
+    21.162807
+   ],
+   [
+    79.075786,
+    21.162782
+   ],
+   [
+    79.07592,
+    21.162737
+   ],
+   [
+    79.075953,
+    21.162727
+   ],
+   [
+    79.076065,
+    21.162592
+   ],
+   [
+    79.076178,
+    21.162557
+   ],
+   [
+    79.076339,
+    21.162497
+   ],
+   [
+    79.077503,
+    21.162422
+   ],
+   [
+    79.07769,
+    21.162467
+   ],
+   [
+    79.077652,
+    21.162165
+   ]
+  ]
+ },
+ {
+  "osm_id": 314727572,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 390,
+  "joins_main_road": "Mangalwari Bazaar Marg",
+  "entry": [
+   21.164702,
+   79.081414
+  ],
+  "dist_to_area_centre_m": 312,
+  "geometry": [
+   [
+    79.081858,
+    21.161268
+   ],
+   [
+    79.081856,
+    21.161319
+   ],
+   [
+    79.081882,
+    21.162069
+   ],
+   [
+    79.081902,
+    21.162744
+   ],
+   [
+    79.081918,
+    21.163287
+   ],
+   [
+    79.081529,
+    21.164379
+   ],
+   [
+    79.081414,
+    21.164702
+   ]
+  ]
+ },
+ {
+  "osm_id": 225372073,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": true,
+  "surface": null,
+  "lit": null,
+  "length_m": 422,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.161177,
+   79.083564
+  ],
+  "dist_to_area_centre_m": 317,
+  "geometry": [
+   [
+    79.083564,
+    21.161177
+   ],
+   [
+    79.083414,
+    21.161185
+   ],
+   [
+    79.083393,
+    21.161186
+   ],
+   [
+    79.083118,
+    21.161196
+   ],
+   [
+    79.083001,
+    21.161203
+   ],
+   [
+    79.081958,
+    21.161265
+   ],
+   [
+    79.081858,
+    21.161268
+   ],
+   [
+    79.081386,
+    21.161283
+   ],
+   [
+    79.079918,
+    21.16133
+   ],
+   [
+    79.079635,
+    21.16133
+   ],
+   [
+    79.079502,
+    21.161334
+   ]
+  ]
+ },
+ {
+  "osm_id": 371993701,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 67,
+  "joins_main_road": "Mount Road",
+  "entry": [
+   21.159861,
+   79.076868
+  ],
+  "dist_to_area_centre_m": 317,
+  "geometry": [
+   [
+    79.076868,
+    21.159861
+   ],
+   [
+    79.076888,
+    21.159935
+   ],
+   [
+    79.0771,
+    21.16042
+   ]
+  ]
+ },
+ {
+  "osm_id": 1123574268,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 120,
+  "joins_main_road": "Mount Road",
+  "entry": [
+   21.159541,
+   79.078402
+  ],
+  "dist_to_area_centre_m": 350,
+  "geometry": [
+   [
+    79.078402,
+    21.159541
+   ],
+   [
+    79.078138,
+    21.158957
+   ],
+   [
+    79.077687,
+    21.159106
+   ]
+  ]
+ },
+ {
+  "osm_id": 1116169324,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": true,
+  "surface": null,
+  "lit": null,
+  "length_m": 424,
+  "joins_main_road": "Koradi Road",
+  "entry": [
+   21.161411,
+   79.079503
+  ],
+  "dist_to_area_centre_m": 359,
+  "geometry": [
+   [
+    79.079503,
+    21.161411
+   ],
+   [
+    79.079637,
+    21.16141
+   ],
+   [
+    79.079923,
+    21.161408
+   ],
+   [
+    79.081385,
+    21.161353
+   ],
+   [
+    79.081856,
+    21.161319
+   ],
+   [
+    79.082371,
+    21.161285
+   ],
+   [
+    79.082859,
+    21.161252
+   ],
+   [
+    79.082992,
+    21.161243
+   ],
+   [
+    79.083433,
+    21.161218
+   ],
+   [
+    79.083582,
+    21.161209
+   ]
+  ]
+ },
+ {
+  "osm_id": 992482885,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 51,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.164374,
+   79.076253
+  ],
+  "dist_to_area_centre_m": 369,
+  "geometry": [
+   [
+    79.076194,
+    21.163923
+   ],
+   [
+    79.076221,
+    21.163973
+   ],
+   [
+    79.076232,
+    21.164083
+   ],
+   [
+    79.076253,
+    21.164118
+   ],
+   [
+    79.076253,
+    21.164374
+   ]
+  ]
+ },
+ {
+  "osm_id": 371993707,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 92,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.159812,
+   79.076576
+  ],
+  "dist_to_area_centre_m": 385,
+  "geometry": [
+   [
+    79.076576,
+    21.159812
+   ],
+   [
+    79.076487,
+    21.159832
+   ],
+   [
+    79.076143,
+    21.159795
+   ],
+   [
+    79.075705,
+    21.159865
+   ]
+  ]
+ },
+ {
+  "osm_id": 309520824,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 259,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.166681,
+   79.080144
+  ],
+  "dist_to_area_centre_m": 414,
+  "geometry": [
+   [
+    79.080144,
+    21.166681
+   ],
+   [
+    79.080627,
+    21.165833
+   ],
+   [
+    79.08096,
+    21.165248
+   ],
+   [
+    79.081316,
+    21.164624
+   ]
+  ]
+ },
+ {
+  "osm_id": 371450425,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 313,
+  "joins_main_road": "NH47",
+  "entry": [
+   21.160158,
+   79.079752
+  ],
+  "dist_to_area_centre_m": 422,
+  "geometry": [
+   [
+    79.079752,
+    21.160158
+   ],
+   [
+    79.080183,
+    21.160058
+   ],
+   [
+    79.082079,
+    21.159525
+   ],
+   [
+    79.082643,
+    21.159364
+   ]
+  ]
+ },
+ {
+  "osm_id": 314128759,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 188,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.160897,
+   79.074518
+  ],
+  "dist_to_area_centre_m": 435,
+  "geometry": [
+   [
+    79.074518,
+    21.160897
+   ],
+   [
+    79.074815,
+    21.16176
+   ],
+   [
+    79.07562,
+    21.161541
+   ]
+  ]
+ },
+ {
+  "osm_id": 314128771,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 308,
+  "joins_main_road": "Samullah Khan road",
+  "entry": [
+   21.161615,
+   79.076907
+  ],
+  "dist_to_area_centre_m": 452,
+  "geometry": [
+   [
+    79.076907,
+    21.161615
+   ],
+   [
+    79.075035,
+    21.162267
+   ],
+   [
+    79.07466,
+    21.162392
+   ],
+   [
+    79.074836,
+    21.162901
+   ]
+  ]
+ },
+ {
+  "osm_id": 314126665,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 186,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.163979,
+   79.073886
+  ],
+  "dist_to_area_centre_m": 489,
+  "geometry": [
+   [
+    79.075164,
+    21.162902
+   ],
+   [
+    79.074879,
+    21.163156
+   ],
+   [
+    79.07473,
+    21.163367
+   ],
+   [
+    79.074612,
+    21.163598
+   ],
+   [
+    79.074419,
+    21.163801
+   ],
+   [
+    79.073886,
+    21.163979
+   ]
+  ]
+ },
+ {
+  "osm_id": 1101017112,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 132,
+  "joins_main_road": "Mangalwari Bazaar Marg",
+  "entry": [
+   21.165091,
+   79.081988
+  ],
+  "dist_to_area_centre_m": 495,
+  "geometry": [
+   [
+    79.081988,
+    21.165091
+   ],
+   [
+    79.081661,
+    21.165673
+   ],
+   [
+    79.081642,
+    21.165707
+   ],
+   [
+    79.081366,
+    21.166129
+   ]
+  ]
+ },
+ {
+  "osm_id": 314128749,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 164,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.161118,
+   79.073766
+  ],
+  "dist_to_area_centre_m": 501,
+  "geometry": [
+   [
+    79.073766,
+    21.161118
+   ],
+   [
+    79.07407,
+    21.161941
+   ],
+   [
+    79.074172,
+    21.162217
+   ],
+   [
+    79.073855,
+    21.162305
+   ]
+  ]
+ },
+ {
+  "osm_id": 371993682,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 104,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.160877,
+   79.074585
+  ],
+  "dist_to_area_centre_m": 534,
+  "geometry": [
+   [
+    79.074585,
+    21.160877
+   ],
+   [
+    79.074328,
+    21.159977
+   ]
+  ]
+ },
+ {
+  "osm_id": 314128777,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 60,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.158446,
+   79.07548
+  ],
+  "dist_to_area_centre_m": 538,
+  "geometry": [
+   [
+    79.075648,
+    21.158965
+   ],
+   [
+    79.07548,
+    21.158446
+   ]
+  ]
+ },
+ {
+  "osm_id": 1118833495,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 141,
+  "joins_main_road": "Mangalwari Bazaar Marg",
+  "entry": [
+   21.165313,
+   79.082638
+  ],
+  "dist_to_area_centre_m": 541,
+  "geometry": [
+   [
+    79.082275,
+    21.166494
+   ],
+   [
+    79.082401,
+    21.165963
+   ],
+   [
+    79.082409,
+    21.165901
+   ],
+   [
+    79.082428,
+    21.165706
+   ],
+   [
+    79.082441,
+    21.165661
+   ],
+   [
+    79.082482,
+    21.165626
+   ],
+   [
+    79.082535,
+    21.165593
+   ],
+   [
+    79.082567,
+    21.165567
+   ],
+   [
+    79.082592,
+    21.165523
+   ],
+   [
+    79.082638,
+    21.165313
+   ]
+  ]
+ },
+ {
+  "osm_id": 314727575,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 185,
+  "joins_main_road": "Mangalwari Bazaar Marg",
+  "entry": [
+   21.16538,
+   79.082951
+  ],
+  "dist_to_area_centre_m": 543,
+  "geometry": [
+   [
+    79.084401,
+    21.165084
+   ],
+   [
+    79.08334,
+    21.164873
+   ],
+   [
+    79.083066,
+    21.165073
+   ],
+   [
+    79.082951,
+    21.16538
+   ]
+  ]
+ },
+ {
+  "osm_id": 314128761,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 70,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.158704,
+   79.074613
+  ],
+  "dist_to_area_centre_m": 577,
+  "geometry": [
+   [
+    79.074891,
+    21.159261
+   ],
+   [
+    79.074696,
+    21.15878
+   ],
+   [
+    79.074647,
+    21.158762
+   ],
+   [
+    79.074613,
+    21.158704
+   ]
+  ]
+ },
+ {
+  "osm_id": 1196990688,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 119,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.161184,
+   79.083634
+  ],
+  "dist_to_area_centre_m": 578,
+  "geometry": [
+   [
+    79.083634,
+    21.161184
+   ],
+   [
+    79.084263,
+    21.161162
+   ],
+   [
+    79.084504,
+    21.161156
+   ],
+   [
+    79.084778,
+    21.161149
+   ]
+  ]
+ },
+ {
+  "osm_id": 1138297894,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 212,
+  "joins_main_road": "Mangalwari Bazaar Marg",
+  "entry": [
+   21.165313,
+   79.082638
+  ],
+  "dist_to_area_centre_m": 587,
+  "geometry": [
+   [
+    79.082638,
+    21.165313
+   ],
+   [
+    79.082723,
+    21.165377
+   ],
+   [
+    79.083248,
+    21.16549
+   ],
+   [
+    79.084618,
+    21.16575
+   ]
+  ]
+ },
+ {
+  "osm_id": 1320953288,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 88,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.162672,
+   79.084653
+  ],
+  "dist_to_area_centre_m": 595,
+  "geometry": [
+   [
+    79.084797,
+    21.1619
+   ],
+   [
+    79.084705,
+    21.162602
+   ],
+   [
+    79.084653,
+    21.162672
+   ]
+  ]
+ },
+ {
+  "osm_id": 309520825,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 279,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.166824,
+   79.083095
+  ],
+  "dist_to_area_centre_m": 604,
+  "geometry": [
+   [
+    79.080627,
+    21.165833
+   ],
+   [
+    79.081366,
+    21.166129
+   ],
+   [
+    79.082275,
+    21.166494
+   ],
+   [
+    79.083095,
+    21.166824
+   ]
+  ]
+ },
+ {
+  "osm_id": 225372080,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 257,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.159511,
+   79.082844
+  ],
+  "dist_to_area_centre_m": 616,
+  "geometry": [
+   [
+    79.082844,
+    21.159511
+   ],
+   [
+    79.082976,
+    21.159177
+   ],
+   [
+    79.082997,
+    21.159127
+   ],
+   [
+    79.083075,
+    21.158938
+   ],
+   [
+    79.083242,
+    21.158123
+   ],
+   [
+    79.083264,
+    21.157622
+   ],
+   [
+    79.083269,
+    21.157503
+   ],
+   [
+    79.083249,
+    21.157255
+   ]
+  ]
+ },
+ {
+  "osm_id": 225372070,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 91,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.157801,
+   79.082404
+  ],
+  "dist_to_area_centre_m": 623,
+  "geometry": [
+   [
+    79.082404,
+    21.157801
+   ],
+   [
+    79.082851,
+    21.157703
+   ],
+   [
+    79.083264,
+    21.157622
+   ]
+  ]
+ },
+ {
+  "osm_id": 314128747,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 65,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.158979,
+   79.073869
+  ],
+  "dist_to_area_centre_m": 629,
+  "geometry": [
+   [
+    79.074065,
+    21.159537
+   ],
+   [
+    79.073869,
+    21.158979
+   ]
+  ]
+ },
+ {
+  "osm_id": 314727564,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 150,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.162835,
+   79.073095
+  ],
+  "dist_to_area_centre_m": 650,
+  "geometry": [
+   [
+    79.073095,
+    21.162835
+   ],
+   [
+    79.072954,
+    21.162917
+   ],
+   [
+    79.072874,
+    21.162987
+   ],
+   [
+    79.072831,
+    21.163052
+   ],
+   [
+    79.072691,
+    21.163267
+   ],
+   [
+    79.072253,
+    21.162618
+   ]
+  ]
+ },
+ {
+  "osm_id": 614800730,
+  "area": "sadar",
+  "name": "Collectors Colony Road",
+  "highway": "residential",
+  "oneway": false,
+  "surface": "asphalt",
+  "lit": null,
+  "length_m": 389,
+  "joins_main_road": "Civil Lines Road",
+  "entry": [
+   21.156001,
+   79.0789
+  ],
+  "dist_to_area_centre_m": 662,
+  "geometry": [
+   [
+    79.0789,
+    21.156001
+   ],
+   [
+    79.078664,
+    21.156001
+   ],
+   [
+    79.077529,
+    21.156225
+   ],
+   [
+    79.077193,
+    21.156291
+   ],
+   [
+    79.076732,
+    21.156376
+   ],
+   [
+    79.075222,
+    21.156656
+   ]
+  ]
+ },
+ {
+  "osm_id": 992482883,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 131,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.163447,
+   79.073698
+  ],
+  "dist_to_area_centre_m": 666,
+  "geometry": [
+   [
+    79.07259,
+    21.163978
+   ],
+   [
+    79.072857,
+    21.163762
+   ],
+   [
+    79.073698,
+    21.163447
+   ]
+  ]
+ },
+ {
+  "osm_id": 314128765,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 63,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.159204,
+   79.073275
+  ],
+  "dist_to_area_centre_m": 670,
+  "geometry": [
+   [
+    79.07348,
+    21.159741
+   ],
+   [
+    79.073275,
+    21.159204
+   ]
+  ]
+ },
+ {
+  "osm_id": 371464054,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 64,
+  "joins_main_road": "Mangalwari Bazaar Marg",
+  "entry": [
+   21.165655,
+   79.08443
+  ],
+  "dist_to_area_centre_m": 672,
+  "geometry": [
+   [
+    79.08443,
+    21.165655
+   ],
+   [
+    79.084451,
+    21.16527
+   ],
+   [
+    79.084401,
+    21.165084
+   ]
+  ]
+ },
+ {
+  "osm_id": 766067697,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 141,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.167267,
+   79.082441
+  ],
+  "dist_to_area_centre_m": 686,
+  "geometry": [
+   [
+    79.083372,
+    21.168195
+   ],
+   [
+    79.082441,
+    21.167267
+   ]
+  ]
+ },
+ {
+  "osm_id": 314727624,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 289,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.165149,
+   79.07254
+  ],
+  "dist_to_area_centre_m": 700,
+  "geometry": [
+   [
+    79.07254,
+    21.165149
+   ],
+   [
+    79.071973,
+    21.164318
+   ],
+   [
+    79.072239,
+    21.164171
+   ],
+   [
+    79.07259,
+    21.163978
+   ],
+   [
+    79.072825,
+    21.164282
+   ],
+   [
+    79.073181,
+    21.164742
+   ]
+  ]
+ },
+ {
+  "osm_id": 1305042115,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 68,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.166861,
+   79.083042
+  ],
+  "dist_to_area_centre_m": 733,
+  "geometry": [
+   [
+    79.083042,
+    21.166861
+   ],
+   [
+    79.083351,
+    21.167143
+   ],
+   [
+    79.083374,
+    21.167152
+   ],
+   [
+    79.083411,
+    21.167152
+   ],
+   [
+    79.083442,
+    21.167151
+   ],
+   [
+    79.083474,
+    21.167167
+   ],
+   [
+    79.083539,
+    21.167223
+   ]
+  ]
+ },
+ {
+  "osm_id": 371840590,
+  "area": "sadar",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 65,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.166315,
+   79.083829
+  ],
+  "dist_to_area_centre_m": 739,
+  "geometry": [
+   [
+    79.083829,
+    21.166315
+   ],
+   [
+    79.08414,
+    21.16658
+   ],
+   [
+    79.084152,
+    21.16659
+   ],
+   [
+    79.084221,
+    21.16665
+   ],
+   [
+    79.084289,
+    21.166708
+   ]
+  ]
+ },
+ {
+  "osm_id": 992438605,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 74,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.144861,
+   79.085641
+  ],
+  "dist_to_area_centre_m": 89,
+  "geometry": [
+   [
+    79.085641,
+    21.144861
+   ],
+   [
+    79.085614,
+    21.145217
+   ],
+   [
+    79.085299,
+    21.145308
+   ]
+  ]
+ },
+ {
+  "osm_id": 28462056,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 276,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.142504,
+   79.085943
+  ],
+  "dist_to_area_centre_m": 106,
+  "geometry": [
+   [
+    79.085943,
+    21.142504
+   ],
+   [
+    79.08595,
+    21.143209
+   ],
+   [
+    79.085952,
+    21.143273
+   ],
+   [
+    79.085959,
+    21.143488
+   ],
+   [
+    79.085961,
+    21.143552
+   ],
+   [
+    79.085964,
+    21.143657
+   ],
+   [
+    79.085983,
+    21.14425
+   ],
+   [
+    79.086002,
+    21.144866
+   ],
+   [
+    79.086006,
+    21.14499
+   ]
+  ]
+ },
+ {
+  "osm_id": 28462059,
+  "area": "sitabuldi",
+  "name": "Pakodewala Gali",
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 217,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.144297,
+   79.087999
+  ],
+  "dist_to_area_centre_m": 108,
+  "geometry": [
+   [
+    79.086002,
+    21.144866
+   ],
+   [
+    79.086506,
+    21.14477
+   ],
+   [
+    79.086537,
+    21.144763
+   ],
+   [
+    79.087029,
+    21.14465
+   ],
+   [
+    79.087406,
+    21.144503
+   ],
+   [
+    79.08781,
+    21.144346
+   ],
+   [
+    79.087999,
+    21.144297
+   ]
+  ]
+ },
+ {
+  "osm_id": 28462057,
+  "area": "sitabuldi",
+  "name": "Dadasaheb Karnewar Road",
+  "highway": "living_street",
+  "oneway": false,
+  "surface": "concrete;asphalt",
+  "lit": null,
+  "length_m": 168,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.143633,
+   79.087582
+  ],
+  "dist_to_area_centre_m": 109,
+  "geometry": [
+   [
+    79.085964,
+    21.143657
+   ],
+   [
+    79.086271,
+    21.143653
+   ],
+   [
+    79.086516,
+    21.143649
+   ],
+   [
+    79.087169,
+    21.143638
+   ],
+   [
+    79.087582,
+    21.143633
+   ]
+  ]
+ },
+ {
+  "osm_id": 225888744,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 137,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.145035,
+   79.086135
+  ],
+  "dist_to_area_centre_m": 117,
+  "geometry": [
+   [
+    79.086135,
+    21.145035
+   ],
+   [
+    79.086083,
+    21.145168
+   ],
+   [
+    79.086101,
+    21.145547
+   ],
+   [
+    79.086117,
+    21.145893
+   ],
+   [
+    79.086163,
+    21.146258
+   ]
+  ]
+ },
+ {
+  "osm_id": 203009000,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 218,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.144738,
+   79.085294
+  ],
+  "dist_to_area_centre_m": 122,
+  "geometry": [
+   [
+    79.084515,
+    21.143235
+   ],
+   [
+    79.084552,
+    21.143235
+   ],
+   [
+    79.084949,
+    21.143235
+   ],
+   [
+    79.084978,
+    21.143439
+   ],
+   [
+    79.085099,
+    21.143801
+   ],
+   [
+    79.085272,
+    21.144189
+   ],
+   [
+    79.085287,
+    21.144271
+   ],
+   [
+    79.085294,
+    21.144738
+   ]
+  ]
+ },
+ {
+  "osm_id": 28462062,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 133,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.143172,
+   79.087229
+  ],
+  "dist_to_area_centre_m": 154,
+  "geometry": [
+   [
+    79.08595,
+    21.143209
+   ],
+   [
+    79.086494,
+    21.143193
+   ],
+   [
+    79.087229,
+    21.143172
+   ]
+  ]
+ },
+ {
+  "osm_id": 371699794,
+  "area": "sitabuldi",
+  "name": "Dadasaheb Karnewar Road",
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 108,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.142679,
+   79.086477
+  ],
+  "dist_to_area_centre_m": 154,
+  "geometry": [
+   [
+    79.086516,
+    21.143649
+   ],
+   [
+    79.086494,
+    21.143193
+   ],
+   [
+    79.086477,
+    21.142679
+   ]
+  ]
+ },
+ {
+  "osm_id": 225888745,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 79,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.145159,
+   79.08766
+  ],
+  "dist_to_area_centre_m": 157,
+  "geometry": [
+   [
+    79.08766,
+    21.145159
+   ],
+   [
+    79.087604,
+    21.144829
+   ],
+   [
+    79.087498,
+    21.144689
+   ],
+   [
+    79.087406,
+    21.144503
+   ]
+  ]
+ },
+ {
+  "osm_id": 992438602,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 57,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.144381,
+   79.084177
+  ],
+  "dist_to_area_centre_m": 190,
+  "geometry": [
+   [
+    79.084296,
+    21.143879
+   ],
+   [
+    79.084177,
+    21.144381
+   ]
+  ]
+ },
+ {
+  "osm_id": 225888748,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 95,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.144381,
+   79.084177
+  ],
+  "dist_to_area_centre_m": 196,
+  "geometry": [
+   [
+    79.084177,
+    21.144381
+   ],
+   [
+    79.084142,
+    21.144534
+   ],
+   [
+    79.084211,
+    21.145081
+   ],
+   [
+    79.084222,
+    21.145226
+   ]
+  ]
+ },
+ {
+  "osm_id": 1304978529,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 79,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.145797,
+   79.087632
+  ],
+  "dist_to_area_centre_m": 197,
+  "geometry": [
+   [
+    79.086997,
+    21.145414
+   ],
+   [
+    79.087146,
+    21.145497
+   ],
+   [
+    79.087292,
+    21.1456
+   ],
+   [
+    79.087418,
+    21.145685
+   ],
+   [
+    79.087507,
+    21.145734
+   ],
+   [
+    79.087632,
+    21.145797
+   ]
+  ]
+ },
+ {
+  "osm_id": 28462055,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 268,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.142131,
+   79.084719
+  ],
+  "dist_to_area_centre_m": 209,
+  "geometry": [
+   [
+    79.084719,
+    21.142131
+   ],
+   [
+    79.084694,
+    21.142272
+   ],
+   [
+    79.084645,
+    21.142507
+   ],
+   [
+    79.084617,
+    21.14264
+   ],
+   [
+    79.084506,
+    21.143073
+   ],
+   [
+    79.084515,
+    21.143235
+   ],
+   [
+    79.084523,
+    21.143369
+   ],
+   [
+    79.0846,
+    21.144033
+   ],
+   [
+    79.0846,
+    21.144289
+   ],
+   [
+    79.084628,
+    21.144411
+   ],
+   [
+    79.084652,
+    21.144511
+   ]
+  ]
+ },
+ {
+  "osm_id": 992438604,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 114,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.142209,
+   79.084967
+  ],
+  "dist_to_area_centre_m": 230,
+  "geometry": [
+   [
+    79.084967,
+    21.142209
+   ],
+   [
+    79.084947,
+    21.14251
+   ],
+   [
+    79.084935,
+    21.142689
+   ],
+   [
+    79.084956,
+    21.142849
+   ],
+   [
+    79.084949,
+    21.143235
+   ]
+  ]
+ },
+ {
+  "osm_id": 225888750,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 117,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.144257,
+   79.083857
+  ],
+  "dist_to_area_centre_m": 234,
+  "geometry": [
+   [
+    79.083606,
+    21.145286
+   ],
+   [
+    79.083751,
+    21.144654
+   ],
+   [
+    79.083857,
+    21.144257
+   ]
+  ]
+ },
+ {
+  "osm_id": 28462052,
+  "area": "sitabuldi",
+  "name": "Modi Number 3",
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 251,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.141995,
+   79.084225
+  ],
+  "dist_to_area_centre_m": 246,
+  "geometry": [
+   [
+    79.084225,
+    21.141995
+   ],
+   [
+    79.083699,
+    21.143953
+   ],
+   [
+    79.083656,
+    21.144189
+   ]
+  ]
+ },
+ {
+  "osm_id": 1304970246,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 148,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.142041,
+   79.086193
+  ],
+  "dist_to_area_centre_m": 274,
+  "geometry": [
+   [
+    79.084812,
+    21.141698
+   ],
+   [
+    79.086193,
+    21.142041
+   ]
+  ]
+ },
+ {
+  "osm_id": 1126956898,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 54,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.146823,
+   79.08418
+  ],
+  "dist_to_area_centre_m": 296,
+  "geometry": [
+   [
+    79.08418,
+    21.146823
+   ],
+   [
+    79.083976,
+    21.146372
+   ]
+  ]
+ },
+ {
+  "osm_id": 28462034,
+  "area": "sitabuldi",
+  "name": "Modi Number 2",
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 259,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.141801,
+   79.083602
+  ],
+  "dist_to_area_centre_m": 315,
+  "geometry": [
+   [
+    79.083602,
+    21.141801
+   ],
+   [
+    79.083536,
+    21.142104
+   ],
+   [
+    79.083501,
+    21.142264
+   ],
+   [
+    79.083484,
+    21.1424
+   ],
+   [
+    79.083358,
+    21.143111
+   ],
+   [
+    79.083206,
+    21.143802
+   ],
+   [
+    79.083158,
+    21.143922
+   ],
+   [
+    79.083091,
+    21.144075
+   ]
+  ]
+ },
+ {
+  "osm_id": 93465714,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 58,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.144058,
+   79.083002
+  ],
+  "dist_to_area_centre_m": 317,
+  "geometry": [
+   [
+    79.083002,
+    21.144058
+   ],
+   [
+    79.082947,
+    21.144579
+   ]
+  ]
+ },
+ {
+  "osm_id": 992438600,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 128,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.141474,
+   79.086025
+  ],
+  "dist_to_area_centre_m": 336,
+  "geometry": [
+   [
+    79.084805,
+    21.141654
+   ],
+   [
+    79.086025,
+    21.141474
+   ]
+  ]
+ },
+ {
+  "osm_id": 314142224,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 198,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.142185,
+   79.084887
+  ],
+  "dist_to_area_centre_m": 340,
+  "geometry": [
+   [
+    79.084608,
+    21.140426
+   ],
+   [
+    79.084662,
+    21.140762
+   ],
+   [
+    79.084703,
+    21.14102
+   ],
+   [
+    79.084726,
+    21.141163
+   ],
+   [
+    79.084805,
+    21.141654
+   ],
+   [
+    79.084812,
+    21.141698
+   ],
+   [
+    79.084868,
+    21.142045
+   ],
+   [
+    79.084887,
+    21.142185
+   ]
+  ]
+ },
+ {
+  "osm_id": 28462031,
+  "area": "sitabuldi",
+  "name": "Modi Number 1",
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 264,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.141752,
+   79.083455
+  ],
+  "dist_to_area_centre_m": 353,
+  "geometry": [
+   [
+    79.083455,
+    21.141752
+   ],
+   [
+    79.083427,
+    21.141786
+   ],
+   [
+    79.083291,
+    21.141935
+   ],
+   [
+    79.083192,
+    21.142112
+   ],
+   [
+    79.083124,
+    21.1424
+   ],
+   [
+    79.083098,
+    21.142849
+   ],
+   [
+    79.083047,
+    21.143113
+   ],
+   [
+    79.082935,
+    21.143561
+   ],
+   [
+    79.082901,
+    21.143761
+   ],
+   [
+    79.082848,
+    21.143961
+   ],
+   [
+    79.08287,
+    21.144012
+   ]
+  ]
+ },
+ {
+  "osm_id": 93465706,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 158,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.143906,
+   79.082448
+  ],
+  "dist_to_area_centre_m": 393,
+  "geometry": [
+   [
+    79.082448,
+    21.143906
+   ],
+   [
+    79.08231,
+    21.14532
+   ]
+  ]
+ },
+ {
+  "osm_id": 1298775311,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 99,
+  "joins_main_road": "Ghat Road",
+  "entry": [
+   21.143455,
+   79.089697
+  ],
+  "dist_to_area_centre_m": 393,
+  "geometry": [
+   [
+    79.088747,
+    21.14344
+   ],
+   [
+    79.089198,
+    21.143435
+   ],
+   [
+    79.089612,
+    21.143432
+   ],
+   [
+    79.089697,
+    21.143455
+   ]
+  ]
+ },
+ {
+  "osm_id": 1012383782,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 126,
+  "joins_main_road": "Ghat Road",
+  "entry": [
+   21.141734,
+   79.089496
+  ],
+  "dist_to_area_centre_m": 395,
+  "geometry": [
+   [
+    79.089496,
+    21.141734
+   ],
+   [
+    79.08828,
+    21.141657
+   ]
+  ]
+ },
+ {
+  "osm_id": 314142213,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 119,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.140838,
+   79.085837
+  ],
+  "dist_to_area_centre_m": 408,
+  "geometry": [
+   [
+    79.084703,
+    21.14102
+   ],
+   [
+    79.085837,
+    21.140838
+   ]
+  ]
+ },
+ {
+  "osm_id": 992438593,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 171,
+  "joins_main_road": "Ghat Road",
+  "entry": [
+   21.143455,
+   79.089697
+  ],
+  "dist_to_area_centre_m": 412,
+  "geometry": [
+   [
+    79.089697,
+    21.143455
+   ],
+   [
+    79.089788,
+    21.14348
+   ],
+   [
+    79.089825,
+    21.143515
+   ],
+   [
+    79.089889,
+    21.143726
+   ],
+   [
+    79.090034,
+    21.144901
+   ]
+  ]
+ },
+ {
+  "osm_id": 1148389667,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 289,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.141801,
+   79.082382
+  ],
+  "dist_to_area_centre_m": 415,
+  "geometry": [
+   [
+    79.082382,
+    21.141801
+   ],
+   [
+    79.082846,
+    21.141915
+   ],
+   [
+    79.082981,
+    21.142005
+   ],
+   [
+    79.082949,
+    21.142081
+   ],
+   [
+    79.082877,
+    21.142169
+   ],
+   [
+    79.082812,
+    21.142312
+   ],
+   [
+    79.08278,
+    21.142567
+   ],
+   [
+    79.082638,
+    21.14376
+   ],
+   [
+    79.082587,
+    21.143945
+   ]
+  ]
+ },
+ {
+  "osm_id": 314142220,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 103,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.141899,
+   79.08391
+  ],
+  "dist_to_area_centre_m": 421,
+  "geometry": [
+   [
+    79.08391,
+    21.141899
+   ],
+   [
+    79.083961,
+    21.141776
+   ],
+   [
+    79.083873,
+    21.14128
+   ],
+   [
+    79.083822,
+    21.140994
+   ]
+  ]
+ },
+ {
+  "osm_id": 992438592,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 176,
+  "joins_main_road": "Ghat Road",
+  "entry": [
+   21.146465,
+   79.089725
+  ],
+  "dist_to_area_centre_m": 454,
+  "geometry": [
+   [
+    79.089725,
+    21.146465
+   ],
+   [
+    79.08984,
+    21.146452
+   ],
+   [
+    79.091413,
+    21.146292
+   ]
+  ]
+ },
+ {
+  "osm_id": 992482171,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 112,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.140317,
+   79.085684
+  ],
+  "dist_to_area_centre_m": 464,
+  "geometry": [
+   [
+    79.085684,
+    21.140317
+   ],
+   [
+    79.085373,
+    21.140367
+   ],
+   [
+    79.084608,
+    21.140426
+   ]
+  ]
+ },
+ {
+  "osm_id": 992438610,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 125,
+  "joins_main_road": "NH53",
+  "entry": [
+   21.146291,
+   79.081382
+  ],
+  "dist_to_area_centre_m": 468,
+  "geometry": [
+   [
+    79.082395,
+    21.14594
+   ],
+   [
+    79.081902,
+    21.146003
+   ],
+   [
+    79.081878,
+    21.146028
+   ],
+   [
+    79.08185,
+    21.146149
+   ],
+   [
+    79.081855,
+    21.146194
+   ],
+   [
+    79.081825,
+    21.146219
+   ],
+   [
+    79.081382,
+    21.146291
+   ]
+  ]
+ },
+ {
+  "osm_id": 992482170,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 99,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.14153,
+   79.083238
+  ],
+  "dist_to_area_centre_m": 478,
+  "geometry": [
+   [
+    79.083238,
+    21.14153
+   ],
+   [
+    79.083329,
+    21.140998
+   ],
+   [
+    79.083356,
+    21.140647
+   ]
+  ]
+ },
+ {
+  "osm_id": 992438595,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 58,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.144831,
+   79.090673
+  ],
+  "dist_to_area_centre_m": 481,
+  "geometry": [
+   [
+    79.090637,
+    21.144315
+   ],
+   [
+    79.090635,
+    21.144553
+   ],
+   [
+    79.090673,
+    21.144831
+   ]
+  ]
+ },
+ {
+  "osm_id": 1200748779,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "service",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 94,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.14493,
+   79.090445
+  ],
+  "dist_to_area_centre_m": 482,
+  "geometry": [
+   [
+    79.090445,
+    21.14493
+   ],
+   [
+    79.090482,
+    21.145095
+   ],
+   [
+    79.090509,
+    21.145185
+   ],
+   [
+    79.090584,
+    21.145218
+   ],
+   [
+    79.090797,
+    21.145209
+   ],
+   [
+    79.091122,
+    21.145196
+   ]
+  ]
+ },
+ {
+  "osm_id": 226089112,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 140,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.141783,
+   79.082305
+  ],
+  "dist_to_area_centre_m": 492,
+  "geometry": [
+   [
+    79.080979,
+    21.141526
+   ],
+   [
+    79.081765,
+    21.141674
+   ],
+   [
+    79.082262,
+    21.141775
+   ],
+   [
+    79.082305,
+    21.141783
+   ]
+  ]
+ },
+ {
+  "osm_id": 93465721,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 327,
+  "joins_main_road": "Ajni Railway Station",
+  "entry": [
+   21.139353,
+   79.085515
+  ],
+  "dist_to_area_centre_m": 495,
+  "geometry": [
+   [
+    79.085515,
+    21.139353
+   ],
+   [
+    79.08544,
+    21.139369
+   ],
+   [
+    79.085387,
+    21.139384
+   ],
+   [
+    79.085303,
+    21.13943
+   ],
+   [
+    79.085271,
+    21.139469
+   ],
+   [
+    79.085114,
+    21.139598
+   ],
+   [
+    79.084782,
+    21.139878
+   ],
+   [
+    79.084041,
+    21.140438
+   ],
+   [
+    79.083801,
+    21.140518
+   ],
+   [
+    79.083649,
+    21.140568
+   ],
+   [
+    79.083559,
+    21.140598
+   ],
+   [
+    79.083356,
+    21.140647
+   ],
+   [
+    79.083269,
+    21.140668
+   ],
+   [
+    79.08299,
+    21.140685
+   ],
+   [
+    79.082832,
+    21.140633
+   ]
+  ]
+ },
+ {
+  "osm_id": 1304974501,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 45,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.147267,
+   79.082026
+  ],
+  "dist_to_area_centre_m": 495,
+  "geometry": [
+   [
+    79.082026,
+    21.147267
+   ],
+   [
+    79.08196,
+    21.146864
+   ]
+  ]
+ },
+ {
+  "osm_id": 225888742,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 106,
+  "joins_main_road": "Ghat Road",
+  "entry": [
+   21.142565,
+   79.089694
+  ],
+  "dist_to_area_centre_m": 496,
+  "geometry": [
+   [
+    79.089694,
+    21.142565
+   ],
+   [
+    79.09009,
+    21.14257
+   ],
+   [
+    79.090313,
+    21.142581
+   ],
+   [
+    79.090713,
+    21.1426
+   ]
+  ]
+ },
+ {
+  "osm_id": 1283825440,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "living_street",
+  "oneway": false,
+  "surface": "asphalt",
+  "lit": null,
+  "length_m": 100,
+  "joins_main_road": "Ghat Road",
+  "entry": [
+   21.14348,
+   79.089788
+  ],
+  "dist_to_area_centre_m": 509,
+  "geometry": [
+   [
+    79.089788,
+    21.14348
+   ],
+   [
+    79.090741,
+    21.143321
+   ]
+  ]
+ },
+ {
+  "osm_id": 226089120,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 93,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.142218,
+   79.082119
+  ],
+  "dist_to_area_centre_m": 510,
+  "geometry": [
+   [
+    79.082119,
+    21.142218
+   ],
+   [
+    79.08186,
+    21.142131
+   ],
+   [
+    79.081796,
+    21.142125
+   ],
+   [
+    79.081419,
+    21.142109
+   ],
+   [
+    79.081241,
+    21.142087
+   ]
+  ]
+ },
+ {
+  "osm_id": 1010142317,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 219,
+  "joins_main_road": "Ghat Road",
+  "entry": [
+   21.145767,
+   79.08976
+  ],
+  "dist_to_area_centre_m": 522,
+  "geometry": [
+   [
+    79.08976,
+    21.145767
+   ],
+   [
+    79.089815,
+    21.14576
+   ],
+   [
+    79.090891,
+    21.145625
+   ],
+   [
+    79.091852,
+    21.145505
+   ]
+  ]
+ },
+ {
+  "osm_id": 992438599,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 48,
+  "joins_main_road": "Ghat Road",
+  "entry": [
+   21.140985,
+   79.089467
+  ],
+  "dist_to_area_centre_m": 524,
+  "geometry": [
+   [
+    79.08901,
+    21.141044
+   ],
+   [
+    79.089385,
+    21.141002
+   ],
+   [
+    79.089467,
+    21.140985
+   ]
+  ]
+ },
+ {
+  "osm_id": 463509593,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 93,
+  "joins_main_road": "Ghat Road",
+  "entry": [
+   21.140263,
+   79.089368
+  ],
+  "dist_to_area_centre_m": 547,
+  "geometry": [
+   [
+    79.089368,
+    21.140263
+   ],
+   [
+    79.089289,
+    21.140266
+   ],
+   [
+    79.088768,
+    21.140315
+   ],
+   [
+    79.088783,
+    21.140588
+   ]
+  ]
+ },
+ {
+  "osm_id": 371464101,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 314,
+  "joins_main_road": "Shri Bejonji Mehta Road",
+  "entry": [
+   21.148933,
+   79.091003
+  ],
+  "dist_to_area_centre_m": 551,
+  "geometry": [
+   [
+    79.091003,
+    21.148933
+   ],
+   [
+    79.090871,
+    21.148181
+   ],
+   [
+    79.09069,
+    21.147337
+   ],
+   [
+    79.090621,
+    21.146945
+   ],
+   [
+    79.090479,
+    21.146898
+   ],
+   [
+    79.089894,
+    21.146927
+   ],
+   [
+    79.089769,
+    21.146938
+   ]
+  ]
+ },
+ {
+  "osm_id": 225888747,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 127,
+  "joins_main_road": "Ghat Road",
+  "entry": [
+   21.141448,
+   79.08946
+  ],
+  "dist_to_area_centre_m": 563,
+  "geometry": [
+   [
+    79.08946,
+    21.141448
+   ],
+   [
+    79.089533,
+    21.141426
+   ],
+   [
+    79.090074,
+    21.141318
+   ],
+   [
+    79.090174,
+    21.141265
+   ],
+   [
+    79.090288,
+    21.141205
+   ],
+   [
+    79.090543,
+    21.140986
+   ]
+  ]
+ },
+ {
+  "osm_id": 992482173,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 152,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.139788,
+   79.085527
+  ],
+  "dist_to_area_centre_m": 571,
+  "geometry": [
+   [
+    79.085527,
+    21.139788
+   ],
+   [
+    79.08562,
+    21.139733
+   ],
+   [
+    79.086639,
+    21.139398
+   ],
+   [
+    79.086875,
+    21.139258
+   ]
+  ]
+ },
+ {
+  "osm_id": 1283846445,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 58,
+  "joins_main_road": "Jat-tarodi Road",
+  "entry": [
+   21.144736,
+   79.091705
+  ],
+  "dist_to_area_centre_m": 571,
+  "geometry": [
+   [
+    79.091705,
+    21.144736
+   ],
+   [
+    79.091636,
+    21.144707
+   ],
+   [
+    79.091594,
+    21.144707
+   ],
+   [
+    79.091548,
+    21.144574
+   ],
+   [
+    79.091506,
+    21.144454
+   ],
+   [
+    79.09148,
+    21.144403
+   ],
+   [
+    79.091453,
+    21.144392
+   ],
+   [
+    79.091386,
+    21.144394
+   ]
+  ]
+ },
+ {
+  "osm_id": 505274150,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 79,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.13993,
+   79.08303
+  ],
+  "dist_to_area_centre_m": 599,
+  "geometry": [
+   [
+    79.082599,
+    21.140223
+   ],
+   [
+    79.082801,
+    21.140098
+   ],
+   [
+    79.082924,
+    21.139938
+   ],
+   [
+    79.082996,
+    21.139798
+   ],
+   [
+    79.08303,
+    21.13993
+   ]
+  ]
+ },
+ {
+  "osm_id": 1021075731,
+  "area": "sitabuldi",
+  "name": "dattaji didodkar marg",
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 102,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.147338,
+   79.081035
+  ],
+  "dist_to_area_centre_m": 613,
+  "geometry": [
+   [
+    79.080085,
+    21.147106
+   ],
+   [
+    79.080353,
+    21.147193
+   ],
+   [
+    79.080906,
+    21.147296
+   ],
+   [
+    79.080983,
+    21.147321
+   ],
+   [
+    79.081035,
+    21.147338
+   ]
+  ]
+ },
+ {
+  "osm_id": 503971543,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 333,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.144694,
+   79.091952
+  ],
+  "dist_to_area_centre_m": 628,
+  "geometry": [
+   [
+    79.091952,
+    21.144694
+   ],
+   [
+    79.091926,
+    21.144767
+   ],
+   [
+    79.091883,
+    21.144875
+   ],
+   [
+    79.091882,
+    21.145077
+   ],
+   [
+    79.091863,
+    21.145328
+   ],
+   [
+    79.091852,
+    21.145505
+   ],
+   [
+    79.091833,
+    21.145737
+   ],
+   [
+    79.091821,
+    21.145917
+   ],
+   [
+    79.091805,
+    21.146105
+   ],
+   [
+    79.091773,
+    21.146309
+   ],
+   [
+    79.091741,
+    21.146462
+   ],
+   [
+    79.091679,
+    21.146594
+   ],
+   [
+    79.091498,
+    21.146715
+   ],
+   [
+    79.09118,
+    21.146818
+   ],
+   [
+    79.090844,
+    21.146909
+   ],
+   [
+    79.090621,
+    21.146945
+   ]
+  ]
+ },
+ {
+  "osm_id": 390618684,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "service",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 65,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.142768,
+   79.080631
+  ],
+  "dist_to_area_centre_m": 633,
+  "geometry": [
+   [
+    79.080631,
+    21.142768
+   ],
+   [
+    79.080431,
+    21.142783
+   ],
+   [
+    79.080174,
+    21.142806
+   ],
+   [
+    79.080052,
+    21.142916
+   ]
+  ]
+ },
+ {
+  "osm_id": 505274149,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 304,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.140292,
+   79.08293
+  ],
+  "dist_to_area_centre_m": 637,
+  "geometry": [
+   [
+    79.081361,
+    21.138471
+   ],
+   [
+    79.081406,
+    21.138637
+   ],
+   [
+    79.081438,
+    21.13916
+   ],
+   [
+    79.081614,
+    21.139831
+   ],
+   [
+    79.08202,
+    21.140136
+   ],
+   [
+    79.082599,
+    21.140223
+   ],
+   [
+    79.082737,
+    21.140252
+   ],
+   [
+    79.08293,
+    21.140292
+   ]
+  ]
+ },
+ {
+  "osm_id": 1196310652,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 107,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.139798,
+   79.082996
+  ],
+  "dist_to_area_centre_m": 644,
+  "geometry": [
+   [
+    79.082915,
+    21.138869
+   ],
+   [
+    79.083042,
+    21.139174
+   ],
+   [
+    79.083073,
+    21.139396
+   ],
+   [
+    79.083039,
+    21.139613
+   ],
+   [
+    79.082996,
+    21.139798
+   ]
+  ]
+ },
+ {
+  "osm_id": 371699845,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 150,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.144662,
+   79.092263
+  ],
+  "dist_to_area_centre_m": 650,
+  "geometry": [
+   [
+    79.092263,
+    21.144662
+   ],
+   [
+    79.09218,
+    21.144378
+   ],
+   [
+    79.092175,
+    21.144312
+   ],
+   [
+    79.09216,
+    21.144121
+   ],
+   [
+    79.092172,
+    21.14398
+   ],
+   [
+    79.092209,
+    21.14395
+   ],
+   [
+    79.09223,
+    21.143893
+   ],
+   [
+    79.092221,
+    21.143836
+   ],
+   [
+    79.092044,
+    21.14383
+   ],
+   [
+    79.091966,
+    21.1438
+   ],
+   [
+    79.091835,
+    21.143806
+   ],
+   [
+    79.0917,
+    21.143826
+   ]
+  ]
+ },
+ {
+  "osm_id": 314566781,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 216,
+  "joins_main_road": "NH53;NH47",
+  "entry": [
+   21.148261,
+   79.080626
+  ],
+  "dist_to_area_centre_m": 685,
+  "geometry": [
+   [
+    79.079619,
+    21.146989
+   ],
+   [
+    79.079863,
+    21.147024
+   ],
+   [
+    79.079943,
+    21.14705
+   ],
+   [
+    79.080085,
+    21.147106
+   ],
+   [
+    79.080137,
+    21.147216
+   ],
+   [
+    79.080167,
+    21.147292
+   ],
+   [
+    79.080247,
+    21.147483
+   ],
+   [
+    79.080263,
+    21.147517
+   ],
+   [
+    79.080319,
+    21.147638
+   ],
+   [
+    79.080369,
+    21.147782
+   ],
+   [
+    79.080393,
+    21.147893
+   ],
+   [
+    79.080378,
+    21.147983
+   ],
+   [
+    79.080287,
+    21.148085
+   ],
+   [
+    79.080271,
+    21.148132
+   ],
+   [
+    79.080285,
+    21.148179
+   ],
+   [
+    79.080339,
+    21.148204
+   ],
+   [
+    79.080626,
+    21.148261
+   ]
+  ]
+ },
+ {
+  "osm_id": 387325641,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "service",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 101,
+  "joins_main_road": "Wardha Road Flyover",
+  "entry": [
+   21.140732,
+   79.080257
+  ],
+  "dist_to_area_centre_m": 685,
+  "geometry": [
+   [
+    79.080257,
+    21.140732
+   ],
+   [
+    79.080472,
+    21.140701
+   ],
+   [
+    79.080645,
+    21.140652
+   ],
+   [
+    79.080855,
+    21.140636
+   ],
+   [
+    79.080999,
+    21.14066
+   ],
+   [
+    79.081143,
+    21.14067
+   ],
+   [
+    79.081214,
+    21.140681
+   ]
+  ]
+ },
+ {
+  "osm_id": 27111537,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": true,
+  "surface": null,
+  "lit": null,
+  "length_m": 426,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.139062,
+   79.083244
+  ],
+  "dist_to_area_centre_m": 694,
+  "geometry": [
+   [
+    79.083244,
+    21.139062
+   ],
+   [
+    79.083827,
+    21.138904
+   ],
+   [
+    79.084023,
+    21.138854
+   ],
+   [
+    79.084177,
+    21.138801
+   ],
+   [
+    79.0845,
+    21.1387
+   ],
+   [
+    79.084817,
+    21.138601
+   ],
+   [
+    79.085147,
+    21.138497
+   ],
+   [
+    79.085338,
+    21.138437
+   ],
+   [
+    79.085478,
+    21.13828
+   ],
+   [
+    79.085515,
+    21.138236
+   ],
+   [
+    79.085669,
+    21.138
+   ],
+   [
+    79.085821,
+    21.137756
+   ],
+   [
+    79.085925,
+    21.137662
+   ],
+   [
+    79.086038,
+    21.13761
+   ],
+   [
+    79.086142,
+    21.137581
+   ],
+   [
+    79.086409,
+    21.137602
+   ],
+   [
+    79.086794,
+    21.137626
+   ]
+  ]
+ },
+ {
+  "osm_id": 483722892,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "service",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 182,
+  "joins_main_road": "Ghat Road",
+  "entry": [
+   21.138986,
+   79.089338
+  ],
+  "dist_to_area_centre_m": 727,
+  "geometry": [
+   [
+    79.089338,
+    21.138986
+   ],
+   [
+    79.089119,
+    21.138886
+   ],
+   [
+    79.088768,
+    21.138858
+   ],
+   [
+    79.088634,
+    21.138444
+   ],
+   [
+    79.08819,
+    21.138506
+   ],
+   [
+    79.088049,
+    21.138316
+   ]
+  ]
+ },
+ {
+  "osm_id": 1016623626,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "service",
+  "oneway": true,
+  "surface": null,
+  "lit": null,
+  "length_m": 389,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.141877,
+   79.080394
+  ],
+  "dist_to_area_centre_m": 735,
+  "geometry": [
+   [
+    79.080394,
+    21.141877
+   ],
+   [
+    79.08029,
+    21.141936
+   ],
+   [
+    79.080124,
+    21.142098
+   ],
+   [
+    79.079878,
+    21.14235
+   ],
+   [
+    79.079705,
+    21.142505
+   ],
+   [
+    79.079631,
+    21.142519
+   ],
+   [
+    79.079584,
+    21.14248
+   ],
+   [
+    79.079494,
+    21.142438
+   ],
+   [
+    79.079395,
+    21.142526
+   ],
+   [
+    79.079144,
+    21.142774
+   ],
+   [
+    79.079141,
+    21.142801
+   ],
+   [
+    79.079145,
+    21.142833
+   ],
+   [
+    79.079276,
+    21.142986
+   ],
+   [
+    79.079308,
+    21.143001
+   ],
+   [
+    79.07946,
+    21.142992
+   ],
+   [
+    79.079492,
+    21.142982
+   ],
+   [
+    79.079712,
+    21.142759
+   ],
+   [
+    79.079721,
+    21.142736
+   ],
+   [
+    79.079715,
+    21.142709
+   ],
+   [
+    79.079668,
+    21.142615
+   ],
+   [
+    79.080062,
+    21.142246
+   ],
+   [
+    79.08031,
+    21.141977
+   ],
+   [
+    79.08041,
+    21.141929
+   ]
+  ]
+ },
+ {
+  "osm_id": 737511581,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 64,
+  "joins_main_road": "Shri Bejonji Mehta Road",
+  "entry": [
+   21.14899,
+   79.090627
+  ],
+  "dist_to_area_centre_m": 741,
+  "geometry": [
+   [
+    79.090627,
+    21.14899
+   ],
+   [
+    79.090642,
+    21.149567
+   ]
+  ]
+ },
+ {
+  "osm_id": 992438597,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 228,
+  "joins_main_road": "Jat-tarodi Road",
+  "entry": [
+   21.141229,
+   79.091759
+  ],
+  "dist_to_area_centre_m": 757,
+  "geometry": [
+   [
+    79.093956,
+    21.141119
+   ],
+   [
+    79.092942,
+    21.141139
+   ],
+   [
+    79.092379,
+    21.141199
+   ],
+   [
+    79.091759,
+    21.141229
+   ]
+  ]
+ },
+ {
+  "osm_id": 27111532,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 227,
+  "joins_main_road": "Main road",
+  "entry": [
+   21.138949,
+   79.083249
+  ],
+  "dist_to_area_centre_m": 778,
+  "geometry": [
+   [
+    79.081361,
+    21.138471
+   ],
+   [
+    79.081441,
+    21.138449
+   ],
+   [
+    79.081526,
+    21.13843
+   ],
+   [
+    79.081972,
+    21.138302
+   ],
+   [
+    79.082165,
+    21.138285
+   ],
+   [
+    79.082417,
+    21.13835
+   ],
+   [
+    79.082535,
+    21.138427
+   ],
+   [
+    79.082701,
+    21.138597
+   ],
+   [
+    79.082915,
+    21.138869
+   ],
+   [
+    79.083015,
+    21.138915
+   ],
+   [
+    79.083249,
+    21.138949
+   ]
+  ]
+ },
+ {
+  "osm_id": 1274362843,
+  "area": "sitabuldi",
+  "name": null,
+  "highway": "residential",
+  "oneway": false,
+  "surface": null,
+  "lit": null,
+  "length_m": 218,
+  "joins_main_road": "Jat-tarodi Road",
+  "entry": [
+   21.141677,
+   79.091733
+  ],
+  "dist_to_area_centre_m": 795,
+  "geometry": [
+   [
+    79.091733,
+    21.141677
+   ],
+   [
+    79.091976,
+    21.141654
+   ],
+   [
+    79.092198,
+    21.141634
+   ],
+   [
+    79.09241,
+    21.141605
+   ],
+   [
+    79.092625,
+    21.141578
+   ],
+   [
+    79.092979,
+    21.141542
+   ],
+   [
+    79.093102,
+    21.141549
+   ],
+   [
+    79.0933,
+    21.141509
+   ],
+   [
+    79.093568,
+    21.141483
+   ],
+   [
+    79.09382,
+    21.141451
+   ]
+  ]
+ }
+]

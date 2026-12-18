@@ -1,0 +1,1354 @@
+[
+{
+"name": "LIC Square",
+"name_hi": null,
+"name_mr": null,
+"kind": "junction=yes",
+"lat": 21.1556187,
+"lon": 79.0817574
+},
+{
+"name": "Liberty Square",
+"name_hi": null,
+"name_mr": null,
+"kind": "junction=yes",
+"lat": 21.1571751,
+"lon": 79.0797216
+},
+{
+"name": "Smriti Square",
+"name_hi": null,
+"name_mr": null,
+"kind": "junction=yes",
+"lat": 21.1590848,
+"lon": 79.0795164
+},
+{
+"name": "Alankar Movie Theatre",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=cinema",
+"lat": 21.1380491,
+"lon": 79.0686898
+},
+{
+"name": "Haldiram's",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=fast_food",
+"lat": 21.1418145,
+"lon": 79.082042
+},
+{
+"name": "Cinemax Movie Theater",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=cinema",
+"lat": 21.1429471,
+"lon": 79.0802299
+},
+{
+"name": "Haldiram's",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=fast_food",
+"lat": 21.1414942,
+"lon": 79.0608763
+},
+{
+"name": "Sudama Talkies",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=cinema",
+"lat": 21.1413262,
+"lon": 79.0609534
+},
+{
+"name": "VCA Square",
+"name_hi": null,
+"name_mr": null,
+"kind": "junction=yes",
+"lat": 21.1582586,
+"lon": 79.0759524
+},
+{
+"name": "SFS High School & Jr. College",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=school",
+"lat": 21.1608012,
+"lon": 79.0816915
+},
+{
+"name": "Sadar Solan Police Station",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=police",
+"lat": 21.1617741,
+"lon": 79.0714018
+},
+{
+"name": "City Premier College",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=college",
+"lat": 21.1583647,
+"lon": 79.0806255
+},
+{
+"name": "Shree Durga Mata Mandir",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=place_of_worship",
+"lat": 21.1453061,
+"lon": 79.088179
+},
+{
+"name": "Tekdi Ganesh Mandir",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=place_of_worship",
+"lat": 21.1482027,
+"lon": 79.0870216
+},
+{
+"name": "Ashoka",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=restaurant",
+"lat": 21.1592764,
+"lon": 79.0798458
+},
+{
+"name": "Dinshaw's",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=fast_food",
+"lat": 21.1635972,
+"lon": 79.0802439
+},
+{
+"name": "City Book Shop",
+"name_hi": null,
+"name_mr": null,
+"kind": "shop=books",
+"lat": 21.1577158,
+"lon": 79.076833
+},
+{
+"name": "Dinshaw's",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=fast_food",
+"lat": 21.1607847,
+"lon": 79.0798163
+},
+{
+"name": "Haldiram's",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=fast_food",
+"lat": 21.1635322,
+"lon": 79.0801527
+},
+{
+"name": "Babbu Biryani",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=restaurant",
+"lat": 21.1687563,
+"lon": 79.0778504
+},
+{
+"name": "Crossword",
+"name_hi": null,
+"name_mr": null,
+"kind": "shop=books",
+"lat": 21.1557965,
+"lon": 79.0788219
+},
+{
+"name": "Police Station Dhantoli",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=police",
+"lat": 21.1373887,
+"lon": 79.0853548
+},
+{
+"name": "Police Station",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=police",
+"lat": 21.144064,
+"lon": 79.0835593
+},
+{
+"name": "Sitabuldi Police Station",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=police",
+"lat": 21.1442992,
+"lon": 79.0803378
+},
+{
+"name": "Golchha Marg Police Chowky",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=police",
+"lat": 21.1632235,
+"lon": 79.0766871
+},
+{
+"name": "Wockhardt Super Speciality Hospital",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1364104,
+"lon": 79.0650417
+},
+{
+"name": "Baheti (Dr) Mukund",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1406244,
+"lon": 79.0853499
+},
+{
+"name": "Dr B K Murali, Hope Hospitals",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1411757,
+"lon": 79.0852841
+},
+{
+"name": "Surelife Hospital",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1412495,
+"lon": 79.0857315
+},
+{
+"name": "Dr S P Naidu",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1572734,
+"lon": 79.083511
+},
+{
+"name": "Chandak Nursing Home",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=clinic",
+"lat": 21.1444181,
+"lon": 79.0826585
+},
+{
+"name": "Paldiwal Hospital And Polyclinic",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.14615,
+"lon": 79.0637996
+},
+{
+"name": "Mangala Ketkar's",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1451583,
+"lon": 79.0820907
+},
+{
+"name": "Bhiwapurkar Eye Hospital",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1444649,
+"lon": 79.0833343
+},
+{
+"name": "suretech hospital",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1418047,
+"lon": 79.0842602
+},
+{
+"name": "Adil Homeo Heart Care Centre",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1424351,
+"lon": 79.0845779
+},
+{
+"name": "WE PLUS OPTICALS",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1385209,
+"lon": 79.0833269
+},
+{
+"name": "Dr. Anand Pangarkar's Eye Hospital",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1368385,
+"lon": 79.0693717
+},
+{
+"name": "Wockhardt Super Speciality Hospital",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1368952,
+"lon": 79.0669225
+},
+{
+"name": "Atlanta Computer Institute",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=school",
+"lat": 21.1437536,
+"lon": 79.0614062
+},
+{
+"name": "Ashok Shoes",
+"name_hi": null,
+"name_mr": null,
+"kind": "shop=shoes",
+"lat": 21.1430033,
+"lon": 79.0809837
+},
+{
+"name": "New Deluxe Shoes Shop",
+"name_hi": null,
+"name_mr": null,
+"kind": "shop=shoes",
+"lat": 21.1430488,
+"lon": 79.0810273
+},
+{
+"name": "Mahatma Gandhi Statue",
+"name_hi": null,
+"name_mr": null,
+"kind": "tourism=artwork",
+"lat": 21.1432598,
+"lon": 79.081128
+},
+{
+"name": "Bank of Baroda",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=bank",
+"lat": 21.1414614,
+"lon": 79.0822734
+},
+{
+"name": "Fortune Mall",
+"name_hi": null,
+"name_mr": null,
+"kind": "shop=mall",
+"lat": 21.1409842,
+"lon": 79.0819271
+},
+{
+"name": "Bank of Maharashtra",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=bank",
+"lat": 21.1410221,
+"lon": 79.0825224
+},
+{
+"name": "Jagannath",
+"name_hi": null,
+"name_mr": null,
+"kind": "tourism=hotel",
+"lat": 21.1409079,
+"lon": 79.0859448
+},
+{
+"name": "Bhandakkar Harmoniums",
+"name_hi": null,
+"name_mr": null,
+"kind": "shop=musical_instrument",
+"lat": 21.1452617,
+"lon": 79.0930552
+},
+{
+"name": "Sontakke Swar Kendra",
+"name_hi": null,
+"name_mr": null,
+"kind": "shop=musical_instrument",
+"lat": 21.1435515,
+"lon": 79.0859606
+},
+{
+"name": "Prestige Hospitals Pvt Ltd",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1689967,
+"lon": 79.0790495
+},
+{
+"name": "Moonlight Studio",
+"name_hi": null,
+"name_mr": null,
+"kind": "shop=photo",
+"lat": 21.1439168,
+"lon": 79.0812287
+},
+{
+"name": "Nike Factory Store",
+"name_hi": null,
+"name_mr": null,
+"kind": "shop=sports",
+"lat": 21.1413968,
+"lon": 79.0818222
+},
+{
+"name": "KFC",
+"name_hi": "केएफसी",
+"name_mr": null,
+"kind": "amenity=fast_food",
+"lat": 21.1432571,
+"lon": 79.0803975
+},
+{
+"name": "Lotto",
+"name_hi": null,
+"name_mr": null,
+"kind": "shop=sports",
+"lat": 21.1414258,
+"lon": 79.0820306
+},
+{
+"name": "Saraswati Vidyalaya",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=school",
+"lat": 21.1420172,
+"lon": 79.0834441
+},
+{
+"name": "Haldiram's",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=fast_food",
+"lat": 21.1362251,
+"lon": 79.0606613
+},
+{
+"name": "HP",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=fuel",
+"lat": 21.1582555,
+"lon": 79.0794847
+},
+{
+"name": "HP",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=fuel",
+"lat": 21.1372313,
+"lon": 79.0663121
+},
+{
+"name": "Metro",
+"name_hi": null,
+"name_mr": null,
+"kind": "shop=shoes",
+"lat": 21.137435,
+"lon": 79.0600722
+},
+{
+"name": "Bata",
+"name_hi": "बाटा",
+"name_mr": null,
+"kind": "shop=shoes",
+"lat": 21.137142,
+"lon": 79.0603504
+},
+{
+"name": "Hyundai Service",
+"name_hi": null,
+"name_mr": null,
+"kind": "shop=car_repair",
+"lat": 21.1404549,
+"lon": 79.0889245
+},
+{
+"name": "Eros Hyundai",
+"name_hi": null,
+"name_mr": null,
+"kind": "shop=car",
+"lat": 21.1404412,
+"lon": 79.0892276
+},
+{
+"name": "Mughals",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=restaurant",
+"lat": 21.168266,
+"lon": 79.0792055
+},
+{
+"name": "Jhansi Rani Square",
+"name_hi": null,
+"name_mr": null,
+"kind": "junction=yes",
+"lat": 21.1411618,
+"lon": 79.0801886
+},
+{
+"name": "Variety Square",
+"name_hi": null,
+"name_mr": null,
+"kind": "junction=yes",
+"lat": 21.1434953,
+"lon": 79.0809881
+},
+{
+"name": "Happy Pharmacy",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.133975,
+"lon": 79.0614898
+},
+{
+"name": "Orient Watch House",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=clock",
+"lat": 21.1430965,
+"lon": 79.0813346
+},
+{
+"name": "Savadia Cycle Stores",
+"name_hi": null,
+"name_mr": null,
+"kind": "shop=bicycle",
+"lat": 21.1421196,
+"lon": 79.0853968
+},
+{
+"name": "HDFC Bank",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=bank",
+"lat": 21.1369051,
+"lon": 79.0595448
+},
+{
+"name": "Maha Bank Square",
+"name_hi": null,
+"name_mr": null,
+"kind": "junction=yes",
+"lat": 21.1412806,
+"lon": 79.0826547
+},
+{
+"name": "Dr. Hedgewar Blood Bank",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=blood_bank",
+"lat": 21.1401458,
+"lon": 79.0567803
+},
+{
+"name": "Central Neurological Institute",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1351361,
+"lon": 79.0623151
+},
+{
+"name": "Kamal Institute Of andro-Urology",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1355715,
+"lon": 79.0682983
+},
+{
+"name": "Zenith Hospital, Nagpur",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1357586,
+"lon": 79.0574365
+},
+{
+"name": "Dr Kg Deshpande Memorial Centre",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1406274,
+"lon": 79.0569913
+},
+{
+"name": "Ajit Clinic",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=clinic",
+"lat": 21.1592963,
+"lon": 79.0779497
+},
+{
+"name": "Sawali Ortho Hospital",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1395091,
+"lon": 79.0626004
+},
+{
+"name": "Chaitanya Maternity Home and Endoscopy Center",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1387117,
+"lon": 79.0600681
+},
+{
+"name": "Rathi Hospital, Nagpur",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1397243,
+"lon": 79.0601619
+},
+{
+"name": "Central India Cancer Research Institute",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1330665,
+"lon": 79.0619201
+},
+{
+"name": "Green City Hospital, Nagpur",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1679533,
+"lon": 79.078694
+},
+{
+"name": "Naidu Hospital",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1597766,
+"lon": 79.0830566
+},
+{
+"name": "Shanti Mohan Hospital",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.159599,
+"lon": 79.0778571
+},
+{
+"name": "Deshpande Nursing Home",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=clinic",
+"lat": 21.1405273,
+"lon": 79.0804307
+},
+{
+"name": "Dr. Mangala Ketkar",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1454099,
+"lon": 79.0818463
+},
+{
+"name": "Mauli Hospital, Nagpur",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1685836,
+"lon": 79.079036
+},
+{
+"name": "Dr A Badar Surgical Nursing Home",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=clinic",
+"lat": 21.1676469,
+"lon": 79.0792231
+},
+{
+"name": "Dr Gadge's-Om Surgical Hospital and Trauma Centre",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1430847,
+"lon": 79.0612985
+},
+{
+"name": "Hotel Seventh Sense",
+"name_hi": null,
+"name_mr": null,
+"kind": "tourism=hotel",
+"lat": 21.143268,
+"lon": 79.0797094
+},
+{
+"name": "Golhar Spine Care and Trauma Reaserch Institute",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1348474,
+"lon": 79.0692241
+},
+{
+"name": "Meher Nursing and Maternity Home",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1389312,
+"lon": 79.0604992
+},
+{
+"name": "Platina Heart Hospital",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.140486,
+"lon": 79.0854666
+},
+{
+"name": "Venkateswara Netralaya and Research Inst.",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1387549,
+"lon": 79.0600781
+},
+{
+"name": "Harsha Childrens Hospital and Maternity Home",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1389631,
+"lon": 79.0605737
+},
+{
+"name": "Dr. Uddanwadikar Maternity and Eye Hospital",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1420996,
+"lon": 79.0625967
+},
+{
+"name": "Sparsh Clinics",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1457408,
+"lon": 79.0611362
+},
+{
+"name": "Sankalp Maternity Hospital, Nagpur",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1398562,
+"lon": 79.0635395
+},
+{
+"name": "Matru Sewa Sangh",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1367904,
+"lon": 79.0632968
+},
+{
+"name": "Sunflower Hospitals",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1362178,
+"lon": 79.0686049
+},
+{
+"name": "Fiona stockexchange",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=bar",
+"lat": 21.1377766,
+"lon": 79.0603649
+},
+{
+"name": "Fiona Restaurant",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=restaurant",
+"lat": 21.1378852,
+"lon": 79.0603663
+},
+{
+"name": "Gaddigodam Dispensary",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=clinic",
+"lat": 21.161297,
+"lon": 79.083725
+},
+{
+"name": "Cafe Coffee Day",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=cafe",
+"lat": 21.1431139,
+"lon": 79.0803841
+},
+{
+"name": "Domino's",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=fast_food",
+"lat": 21.1429763,
+"lon": 79.0803653
+},
+{
+"name": "Barbeque Nation",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=restaurant",
+"lat": 21.1432915,
+"lon": 79.0800676
+},
+{
+"name": "Pizza Hut",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=restaurant",
+"lat": 21.1432189,
+"lon": 79.0803009
+},
+{
+"name": "Dik Hospital",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.144979,
+"lon": 79.083428
+},
+{
+"name": "Metro Multi Speciality Hospital",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.169052,
+"lon": 79.0790331
+},
+{
+"name": "VIMS Hospital",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1576155,
+"lon": 79.0824063
+},
+{
+"name": "Nisar Clinic",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=clinic",
+"lat": 21.1617772,
+"lon": 79.0787595
+},
+{
+"name": "Arora Dental Clinc",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=dentist",
+"lat": 21.1641622,
+"lon": 79.0804129
+},
+{
+"name": "Sai Eye Hospital",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1389067,
+"lon": 79.0617659
+},
+{
+"name": "Dr. Jawad E.N.T Clinic",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=clinic",
+"lat": 21.165033,
+"lon": 79.079731
+},
+{
+"name": "Mahima Clinic",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=clinic",
+"lat": 21.158852,
+"lon": 79.0845534
+},
+{
+"name": "Dr. Anand Bhutada",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=doctors",
+"lat": 21.145062,
+"lon": 79.086869
+},
+{
+"name": "Criticare Hospital & Research Institute",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1405412,
+"lon": 79.0853012
+},
+{
+"name": "Neuron Hospital",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1380677,
+"lon": 79.0852427
+},
+{
+"name": "Chinmaya Children & Surgical Hospital",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1409282,
+"lon": 79.058237
+},
+{
+"name": "Dr. Agrawal Dental Clinic",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=dentist",
+"lat": 21.1424895,
+"lon": 79.0816976
+},
+{
+"name": "CAFE-HOLICS",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=restaurant",
+"lat": 21.1406146,
+"lon": 79.0643249
+},
+{
+"name": "Gaddi Godam Square",
+"name_hi": null,
+"name_mr": "गड्डीगोदाम चौक",
+"kind": "railway=station",
+"lat": 21.1616305,
+"lon": 79.083725
+},
+{
+"name": "Cotton Market",
+"name_hi": null,
+"name_mr": "कॉटन मार्केट",
+"kind": "railway=station",
+"lat": 21.1459896,
+"lon": 79.0897729
+},
+{
+"name": "RAUT NURSING HOME",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=clinic",
+"lat": 21.1330568,
+"lon": 79.0619717
+},
+{
+"name": "Ganga Care Hospital Limited",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=hospital",
+"lat": 21.1460772,
+"lon": 79.0660212
+},
+{
+"name": "Mangalwari Park",
+"name_hi": null,
+"name_mr": null,
+"kind": "leisure=park",
+"lat": 21.1660128,
+"lon": 79.0832822
+},
+{
+"name": "Cable And Connectors",
+"name_hi": null,
+"name_mr": null,
+"kind": "shop=radiotechnics",
+"lat": 21.1444437,
+"lon": 79.0877702
+},
+{
+"name": "Guptaji Namkeen",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=restaurant",
+"lat": 21.1451161,
+"lon": 79.0876907
+},
+{
+"name": "Manas Chowk",
+"name_hi": null,
+"name_mr": null,
+"kind": "junction=yes",
+"lat": 21.1457743,
+"lon": 79.0882286
+},
+{
+"name": "Surbhi Travels",
+"name_hi": null,
+"name_mr": null,
+"kind": "shop=travel_agency",
+"lat": 21.1457072,
+"lon": 79.0876648
+},
+{
+"name": "Chotiwala",
+"name_hi": null,
+"name_mr": null,
+"kind": "shop=tea",
+"lat": 21.1456416,
+"lon": 79.0876649
+},
+{
+"name": "Chotiwala Travels",
+"name_hi": null,
+"name_mr": null,
+"kind": "shop=travel_agency",
+"lat": 21.1456266,
+"lon": 79.0876581
+},
+{
+"name": "K.B. Tours & Travels",
+"name_hi": null,
+"name_mr": null,
+"kind": "shop=travel_agency",
+"lat": 21.1455175,
+"lon": 79.0878435
+},
+{
+"name": "Sanjay Travel",
+"name_hi": null,
+"name_mr": null,
+"kind": "shop=travel_agency",
+"lat": 21.1458444,
+"lon": 79.0873733
+},
+{
+"name": "Shri Siddha Ram Hanuman Temple",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=place_of_worship",
+"lat": 21.1457468,
+"lon": 79.0875927
+},
+{
+"name": "Zero Mile",
+"name_hi": "झीरो माईल",
+"name_mr": null,
+"kind": "railway=station",
+"lat": 21.1466946,
+"lon": 79.0806347
+},
+{
+"name": "Sitabuldi",
+"name_hi": "सीताबर्डी",
+"name_mr": null,
+"kind": "railway=station",
+"lat": 21.1402262,
+"lon": 79.0871588
+},
+{
+"name": "Institute of Engineers",
+"name_hi": "इन्स्टिट्यूट ऑफ इंजिनीअर्स",
+"name_mr": null,
+"kind": "railway=station",
+"lat": 21.1383147,
+"lon": 79.0700943
+},
+{
+"name": "Shankar Nagar Square",
+"name_hi": null,
+"name_mr": null,
+"kind": "railway=station",
+"lat": 21.1362125,
+"lon": 79.0616442
+},
+{
+"name": "Yashwant Stadium",
+"name_hi": null,
+"name_mr": null,
+"kind": "leisure=stadium",
+"lat": 21.1392611,
+"lon": 79.0822436
+},
+{
+"name": "Cotton Market",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=marketplace",
+"lat": 21.1460074,
+"lon": 79.0906452
+},
+{
+"name": "Sitabuldi Fort",
+"name_hi": null,
+"name_mr": null,
+"kind": "historic=castle",
+"lat": 21.1484069,
+"lon": 79.0840502
+},
+{
+"name": "Sitabuldi Fort",
+"name_hi": "सिताबर्डी किला",
+"name_mr": "सिताबर्डीचा किल्ला",
+"kind": "historic=castle",
+"lat": 21.1484069,
+"lon": 79.0840502
+},
+{
+"name": "Raman Science Centre",
+"name_hi": null,
+"name_mr": null,
+"kind": "tourism=museum",
+"lat": 21.1458662,
+"lon": 79.0939101
+},
+{
+"name": "Saraswati Vidyalaya",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=school",
+"lat": 21.1351946,
+"lon": 79.0602109
+},
+{
+"name": "Bharat Petroleum",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=fuel",
+"lat": 21.1356925,
+"lon": 79.0609592
+},
+{
+"name": "Vidharhba Cricket Association Stadium",
+"name_hi": null,
+"name_mr": null,
+"kind": "leisure=stadium",
+"lat": 21.1572068,
+"lon": 79.0765649
+},
+{
+"name": "Tuli International",
+"name_hi": null,
+"name_mr": null,
+"kind": "tourism=hotel",
+"lat": 21.1581138,
+"lon": 79.0800747
+},
+{
+"name": "Maharaj Bagh",
+"name_hi": null,
+"name_mr": null,
+"kind": "tourism=zoo",
+"lat": 21.1436851,
+"lon": 79.0767719
+},
+{
+"name": "Liberty",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=cinema",
+"lat": 21.1576327,
+"lon": 79.0800525
+},
+{
+"name": "Shivaji Nagar Park",
+"name_hi": null,
+"name_mr": null,
+"kind": "leisure=park",
+"lat": 21.1379242,
+"lon": 79.0557687
+},
+{
+"name": "St John's public School",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=school",
+"lat": 21.1587418,
+"lon": 79.0862134
+},
+{
+"name": "Bishop Cotton School Play ground",
+"name_hi": null,
+"name_mr": null,
+"kind": "leisure=pitch",
+"lat": 21.1567479,
+"lon": 79.0780101
+},
+{
+"name": "Anjuman High School & Jr College",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=school",
+"lat": 21.1651504,
+"lon": 79.0802654
+},
+{
+"name": "Tripude Institute Of Management Education",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=college",
+"lat": 21.1634065,
+"lon": 79.0707295
+},
+{
+"name": "Bishop Cotton School",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=school",
+"lat": 21.1563704,
+"lon": 79.0796546
+},
+{
+"name": "Lendhra Park",
+"name_hi": null,
+"name_mr": null,
+"kind": "leisure=park",
+"lat": 21.1356644,
+"lon": 79.0706333
+},
+{
+"name": "Children Traffic Park",
+"name_hi": null,
+"name_mr": null,
+"kind": "leisure=park",
+"lat": 21.1404394,
+"lon": 79.0667043
+},
+{
+"name": "Pre-Historic Animal Park",
+"name_hi": null,
+"name_mr": null,
+"kind": "tourism=theme_park",
+"lat": 21.1460133,
+"lon": 79.0932309
+},
+{
+"name": "Empress Mall",
+"name_hi": null,
+"name_mr": null,
+"kind": "shop=mall",
+"lat": 21.1480866,
+"lon": 79.0932379
+},
+{
+"name": "Smruti Cinema",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=cinema",
+"lat": 21.1583396,
+"lon": 79.0805909
+},
+{
+"name": "Sitabuldi City Bus Stand",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=bus_station",
+"lat": 21.1425071,
+"lon": 79.0795768
+},
+{
+"name": "Eternity Mall",
+"name_hi": null,
+"name_mr": null,
+"kind": "shop=mall",
+"lat": 21.143116,
+"lon": 79.0802282
+},
+{
+"name": "Mokshadham",
+"name_hi": null,
+"name_mr": null,
+"kind": "amenity=crematorium",
+"lat": 21.1387269,
+"lon": 79.0883671
+},
+{
+"name": "Shankar Nagar Park",
+"name_hi": null,
+"name_mr": null,
+"kind": "leisure=park",
+"lat": 21.1343527,
+"lon": 79.0605748
+},
+{
+"name": "Tuta Bagicha",
+"name_hi": null,
+"name_mr": null,
+"kind": "leisure=park",
+"lat": 21.1620485,
+"lon": 79.0763139
+},
+{
+"name": "Trikoni Park",
+"name_hi": null,
+"name_mr": null,
+"kind": "leisure=park",
+"lat": 21.1432322,
+"lon": 79.0624996
+},
+{
+"name": "Shivaji Nagar Basketball Club",
+"name_hi": null,
+"name_mr": null,
+"kind": "leisure=playground",
+"lat": 21.1388303,
+"lon": 79.0590067
+},
+{
+"name": "Khare Town Park",
+"name_hi": null,
+"name_mr": null,
+"kind": "leisure=park",
+"lat": 21.1375245,
+"lon": 79.0611948
+},
+{
+"name": "Shankar Nagar Chowk",
+"name_hi": null,
+"name_mr": null,
+"kind": "junction=yes",
+"lat": 21.1359266,
+"lon": 79.0605745
+}
+]
