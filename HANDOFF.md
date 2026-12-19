@@ -98,7 +98,7 @@ data/                  OpenStreetMap lanes + landmarks (and the Python scripts t
 
 ## Deployment
 
-- **Live:** https://gallipark.vercel.app. The Vercel project is connected to GitHub, so **every push to `main` redeploys production automatically** (about 1 minute). Installed phone apps pick up the new version on next open. Check builds at vercel.com → gallipark → Deployments.
+- **Live:** https://spotlens-app.vercel.app (also https://gallipark.vercel.app). On a computer, driver pages open inside a phone frame (`src/components/platform/DesktopFrame.tsx`); /nmc and /sign stay full width; add `?frame=0` to any URL to skip the frame. The Vercel project is connected to GitHub, so **every push to `main` redeploys production automatically** (about 1 minute). Installed phone apps pick up the new version on next open. Check builds at vercel.com → gallipark → Deployments.
 - **Vercel:** project `gallipark` (team "srushti-khandelwals-projects"), functions in Singapore (sin1). Neon is attached through the Vercel Marketplace, so `DATABASE_URL` is set in every environment. `SARVAM_API_KEY` must be added in Vercel → Settings → Environment Variables when we have a valid one.
 - **Protection:** Vercel login protection is OFF so judges can open the link. Keep it off.
 

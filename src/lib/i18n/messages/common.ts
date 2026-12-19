@@ -4,6 +4,12 @@ import type { Messages } from "../types";
 // (driver.ts, nmc.ts, reach.ts) so parallel work never edits the same file.
 export const common: Messages = {
   en: {
+    "frame.kicker": "Made for the phone in your pocket",
+    "frame.title": "Free side-lane parking, counted by cameras.",
+    "frame.lead": "This is SpotLens as drivers see it. Try it right here, or scan the code to open it on your phone and install it like an app.",
+    "frame.scan": "Scan with your phone camera to open SpotLens there.",
+    "frame.dashboard": "City dashboard",
+    "frame.full": "Open full width",
     "app.name": "SpotLens",
     "app.tagline": "Parking is not missing. It's hidden in the galli.",
     "status.free": "Free",
@@ -49,6 +55,12 @@ export const common: Messages = {
     "nav.menu": "Menu",
   },
   hi: {
+    "frame.kicker": "आपकी जेब के फ़ोन के लिए बना",
+    "frame.title": "गली में खाली पार्किंग, कैमरे से गिनी हुई।",
+    "frame.lead": "ड्राइवर स्पॉटलेंस को ऐसे ही देखते हैं। यहीं आज़माएँ, या कोड स्कैन करके फ़ोन पर खोलें और ऐप की तरह इंस्टॉल करें।",
+    "frame.scan": "स्पॉटलेंस फ़ोन पर खोलने के लिए फ़ोन के कैमरे से स्कैन करें।",
+    "frame.dashboard": "शहर डैशबोर्ड",
+    "frame.full": "पूरी चौड़ाई में खोलें",
     "app.name": "स्पॉटलेंस",
     "app.tagline": "पार्किंग की कमी नहीं है। वह गली में छिपी है।",
     "status.free": "खाली",
@@ -94,6 +106,12 @@ export const common: Messages = {
     "nav.menu": "मेन्यू",
   },
   mr: {
+    "frame.kicker": "तुमच्या खिशातील फोनसाठी बनवलेले",
+    "frame.title": "गल्लीतील मोकळी पार्किंग, कॅमेऱ्याने मोजलेली.",
+    "frame.lead": "ड्रायव्हरना स्पॉटलेन्स असेच दिसते. इथेच वापरून पाहा, किंवा कोड स्कॅन करून फोनवर उघडा आणि ॲपसारखे इन्स्टॉल करा.",
+    "frame.scan": "स्पॉटलेन्स फोनवर उघडण्यासाठी फोनच्या कॅमेऱ्याने स्कॅन करा.",
+    "frame.dashboard": "शहर डॅशबोर्ड",
+    "frame.full": "पूर्ण रुंदीत उघडा",
     "app.name": "स्पॉटलेन्स",
     "app.tagline": "पार्किंगची कमतरता नाही. ती गल्लीत लपलेली आहे.",
     "status.free": "रिकामे",

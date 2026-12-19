@@ -12,7 +12,7 @@ Problem 1: Hidden Parking in Nagpur's Side Lanes
 https://github.com/SrushtiKhandelwal/gallipark (make it public, or share it with the judges, before submitting)
 
 **Live demo**
-https://gallipark.vercel.app. Install it on a phone: Chrome → Install app / Add to Home screen. Try the camera node at https://gallipark.vercel.app/camera.
+https://spotlens-app.vercel.app. Install it on a phone: Chrome → Install app / Add to Home screen. Try the camera node at https://spotlens-app.vercel.app/camera.
 
 **Demo video**
 _(YouTube unlisted or Drive link, open to all)_

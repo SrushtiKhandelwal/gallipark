@@ -212,3 +212,13 @@ body {
   }
 }
 
+
+/* Desktop phone frame (src/components/platform/DesktopFrame.tsx): hide the full-width page. */
+html[data-framed],
+html[data-framed] body {
+  overflow: hidden;
+  background: #17399a;
+}
+html[data-framed] body > :not(#gp-desktop-frame) {
+  display: none !important;
+}
