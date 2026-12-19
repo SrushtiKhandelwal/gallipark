@@ -137,7 +137,7 @@ async function insertChunks<T extends Record<string, unknown>>(table: Parameters
 
 async function main() {
   console.log("wiping…");
-  await db.execute(sql`truncate table searches, spillover_counts, checkins, reports, mitras, zones, areas restart identity cascade`);
+  await db.execute(sql`truncate table camera_readings, cameras, searches, spillover_counts, checkins, reports, mitras, zones, areas restart identity cascade`);
 
   await db.insert(schema.areas).values(AREAS);
   const inserted = await db.insert(schema.zones).values(zoneSeeds.map(({ areaIdx: _i, ...z }) => z)).returning({ id: schema.zones.id, areaId: schema.zones.areaId, capacity4w: schema.zones.capacity4w, capacity2w: schema.zones.capacity2w, distToCentreM: schema.zones.distToCentreM, landmark: schema.zones.landmark });
@@ -240,6 +240,56 @@ async function main() {
       reports.push({ zoneId: z.id, status: occ < 0.6 ? "free" : occ < 0.9 ? "filling" : "full", source: mitraZones.has(z.id) && k === 0 ? "mitra" : "driver", deviceHash: `sim-live-${k}`, simulated: true, createdAt: when });
     }
   }
+
+  // ---------- Camera network (headline feature) ----------
+  // 4 lanes per area, nearest the busy centre: 1 city Smart City CCTV + 3 shop gate cameras / phones.
+  // Every camera "sends" a count every 2 minutes since 8 AM today. Simulated, flagged as such.
+  const camRows: (typeof schema.cameras.$inferInsert)[] = [];
+  const camZone: { zoneId: number; spots: number; dist: number }[] = [];
+  for (const area of AREAS) {
+    const lanes = inserted.filter((z) => z.areaId === area.id).sort((a, b) => a.distToCentreM - b.distToCentreM).slice(0, 4);
+    lanes.forEach((z, i) => {
+      const kind = i === 0 ? "city" : i === 3 ? "phone" : "shop";
+      // Each pilot camera is mounted to see its whole lane, so its count and the lane total agree.
+      const spots = Math.max(4, z.capacity4w);
+      const shop = shopNames.length ? pick(shopNames) : "Local shop";
+      camRows.push({
+        zoneId: z.id,
+        kind,
+        name: kind === "city" ? `Smart City CCTV · ${z.landmark ?? area.nameEn}` : kind === "phone" ? "Phone on shop shutter" : "Gate camera",
+        host: kind === "city" ? "NMC Smart City" : shop,
+        spotsInView: Math.round(spots),
+        keyHash: `seed-${Math.random().toString(36).slice(2)}`,
+        simulated: true,
+        lastSeenAt: now,
+      });
+      camZone.push({ zoneId: z.id, spots: Math.round(spots), dist: z.distToCentreM });
+    });
+  }
+  const camIds = await db.insert(schema.cameras).values(camRows).returning({ id: schema.cameras.id });
+  const camReadings: (typeof schema.cameraReadings.$inferInsert)[] = [];
+  const noise = (seed: number) => { const x = Math.sin(seed * 9301 + 49297) * 233280; return x - Math.floor(x); };
+  const camStart = new Date(todayUtc + (8 - 5.5) * 3600000); // 08:00 IST today
+  for (let i = 0; i < camIds.length; i++) {
+    const id = camIds[i].id;
+    const { zoneId, spots, dist } = camZone[i];
+    for (let t = camStart.getTime(); t <= now.getTime(); t += 120000) {
+      const at = new Date(t);
+      const minute = Math.floor(t / 60000);
+      const occ = Math.min(0.99, Math.max(0.02, predictedOccupancy({ id: zoneId, distToMainM: dist }, at) + (noise(minute + id * 7) - 0.5) * 0.25));
+      const carSpaces = occ * spots;
+      const twoWheelers = Math.round(carSpaces * 0.9 * noise(minute * 3 + id));
+      const cars = Math.max(0, Math.round(carSpaces - twoWheelers * 0.35));
+      const occupancy = Math.min(1, (cars + 0.35 * twoWheelers) / spots);
+      camReadings.push({ cameraId: id, zoneId, cars, twoWheelers, spotsInView: spots, occupancy, confidence: 0.62 + noise(minute + id) * 0.25, frames: 120, payloadBytes: 70 + (id % 9), simulated: true, createdAt: at });
+      // Only the last 3 hours matter to the engine; keep reports lighter than readings.
+      if (now.getTime() - t <= 3 * 3600000) {
+        reports.push({ zoneId, status: occupancy < 0.6 ? "free" : occupancy < 0.9 ? "filling" : "full", source: "camera", deviceHash: `cam-${id}`, occupancy, simulated: true, createdAt: at });
+      }
+    }
+  }
+  console.log(`cameras ${camIds.length}, camera readings ${camReadings.length}`);
+  await insertChunks(schema.cameraReadings, camReadings);
 
   console.log(`reports ${reports.length}, checkins ${checkins.length}, searches ${searches.length}, spillover ${spill.length}`);
   await insertChunks(schema.reports, reports);

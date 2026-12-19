@@ -28,7 +28,8 @@ export type DailyPoint = {
   utilisation: number | null;
   /** Average minutes from search to "I parked here". */
   searchMin: number | null;
-  reports: Record<ReportSource, number>;
+  /** People reports by source. Camera readings are excluded (one per camera per minute; see /api/cameras). */
+  reports: Record<PeopleSource, number>;
   searches: number;
   checkins: number;
 };
@@ -41,6 +42,9 @@ export type Recommendation =
   | { kind: "stale"; zone: NameSet; hours: number; hasMitra: boolean }
   | { kind: "staleMore"; n: number }
   | { kind: "verify"; zone: NameSet; pct: number };
+
+/** Report sources made by people (or officer surveys), i.e. everything except camera readings. */
+export type PeopleSource = Exclude<ReportSource, "camera">;
 
 export type ZoneStat = { id: number; lastReportAt: string | null; reportsToday: number; util7: number | null; full7: number | null };
 
@@ -113,11 +117,11 @@ export async function getNmcOverview(opts: { areaId?: string | null; now: Date }
   const [areas, zones, launchRows, reportRows, spillRows, checkinRows, searchRows, zoneRows, mitraRows, simRows] = await Promise.all([
     getAreas(),
     getZonesWithAvailability({ areaId: areaId ?? undefined, vehicle: "4w", now: opts.now }),
-    db.execute<{ launch: number | null }>(sql`select (extract(epoch from min(created_at)) * 1000)::float8 as launch from reports where source <> 'officer'`),
-    db.execute<{ day: string; source: ReportSource; n: number; occ: number }>(sql`
+    db.execute<{ launch: number | null }>(sql`select (extract(epoch from min(created_at)) * 1000)::float8 as launch from reports where source not in ('officer', 'camera')`),
+    db.execute<{ day: string; source: PeopleSource; n: number; occ: number }>(sql`
       select ((r.created_at at time zone 'Asia/Kolkata')::date)::text as day, r.source, count(*)::int as n, sum(${OCC_SQL})::float8 as occ
       from reports r join zones z on z.id = r.zone_id
-      where r.created_at >= ${since} ${zoneArea}
+      where r.created_at >= ${since} and r.source <> 'camera' ${zoneArea}
       group by 1, 2`),
     db.execute<{ day: string; area_id: string; street: string; peak: number; readings: number }>(sql`
       select ((s.counted_at at time zone 'Asia/Kolkata')::date)::text as day, s.area_id, s.street, max(s.count)::int as peak, count(*)::int as readings
@@ -144,10 +148,10 @@ export async function getNmcOverview(opts: { areaId?: string | null; now: Date }
       group by 1, 2, 3`),
     db.execute<{ id: number; last_at: number | null; today: number; util7: number | null; full7: number | null; n7: number }>(sql`
       select z.id, (extract(epoch from max(r.created_at)) * 1000)::float8 as last_at,
-        count(r.id) filter (where r.created_at >= ${new Date(todayStart)})::int as today,
-        avg(${OCC_SQL}) filter (where r.created_at >= ${weekAgo})::float8 as util7,
-        avg((r.status = 'full')::int) filter (where r.created_at >= ${weekAgo})::float8 as full7,
-        count(r.id) filter (where r.created_at >= ${weekAgo})::int as n7
+        count(r.id) filter (where r.created_at >= ${new Date(todayStart)} and r.source <> 'camera')::int as today,
+        avg(${OCC_SQL}) filter (where r.created_at >= ${weekAgo} and r.source <> 'camera')::float8 as util7,
+        avg((r.status = 'full')::int) filter (where r.created_at >= ${weekAgo} and r.source <> 'camera')::float8 as full7,
+        count(r.id) filter (where r.created_at >= ${weekAgo} and r.source <> 'camera')::int as n7
       from zones z left join reports r on r.zone_id = z.id
       where z.active ${zoneArea}
       group by z.id`),

@@ -213,10 +213,10 @@ export function SkeletonRows({ rows = 4 }: { rows?: number }) {
 export function DriverFooter() {
   const { t } = useI18n();
   const links: [string, string][] = [
+    ["/camera", t("nav.camera")],
     ["/nmc", t("drv.footer.nmc")],
+    ["/about", t("nav.how")],
     ["/mitra", t("drv.footer.mitra")],
-    ["/leaderboard", t("drv.footer.leaderboard")],
-    ["/about", t("drv.footer.about")],
   ];
   return (
     <footer className="mt-20 border-t border-line bg-surface">

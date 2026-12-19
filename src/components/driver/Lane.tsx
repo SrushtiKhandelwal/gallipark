@@ -13,6 +13,7 @@ import { FlagLaneButton } from "@/components/platform/FlagLaneButton";
 import { ForecastStrip } from "@/components/platform/ForecastStrip";
 import { SaveLaneButton } from "@/components/platform/SavedLanes";
 import { CheckIcon, ChevronIcon, CloseIcon, NavIcon } from "./bits";
+import { CameraBlock, CameraLiveLine, isCameraLane } from "./CameraBits";
 import { ParkButton, ReportButtons } from "./LaneActions";
 
 export const STATUS_TEXT: Record<ZoneStatus, string> = { free: "text-free", filling: "text-filling", full: "text-full" };
@@ -58,7 +59,7 @@ export function LaneRow({ zone, walk, selected, onSelect }: { zone: ZoneDTO; wal
             ) : (
               <span>{t("badge.proposed")}</span>
             )}
-            <ConfidenceLine availability={a} />
+            {isCameraLane(zone) ? <CameraLiveLine zone={zone} /> : <ConfidenceLine availability={a} />}
           </div>
         </div>
         <div className="shrink-0 pt-0.5 text-right" aria-label={t("spots.ofCapacity", { free: a.freeSpots, cap: a.capacity })}>
@@ -144,11 +145,13 @@ export function LaneDetail({
         <div className="mt-3 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
           <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
             <StatusMark status={a.status} size="lg" />
-            <ConfidenceLine availability={a} />
+            {isCameraLane(zone) ? <CameraLiveLine zone={zone} /> : <ConfidenceLine availability={a} />}
           </div>
           <SpeakButton text={spoken} className="h-11 rounded-xl" />
         </div>
       </div>
+
+      <CameraBlock zone={zone} className="mt-6" />
 
       <div className="mt-6 space-y-3">
         <a href={navigateUrl(zone.entry.lat, zone.entry.lng)} target="_blank" rel="noopener noreferrer" className={buttonClass("primary", "xl", "w-full")}>

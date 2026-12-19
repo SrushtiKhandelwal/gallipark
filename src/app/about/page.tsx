@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import { AboutContent } from "@/components/reach/AboutContent";
 
 export const metadata: Metadata = {
-  title: "About",
-  description: "Why Nagpur's side-lane parking is invisible, how GalliPark makes it visible, and how it grows from 30 lanes to the whole city.",
+  title: "How it works",
+  description:
+    "GalliPark turns cameras already on Nagpur's shop gates and street poles into live parking counters. Cars are counted on the device and only a number is sent, never video.",
 };
 
 export default function AboutPage() {

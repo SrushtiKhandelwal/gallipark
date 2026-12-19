@@ -91,6 +91,9 @@ export default function ZoneMap({ zones, selectedId, onSelect, focus, center, cl
     mapRef.current.easeTo({ center: [lng, lat], zoom: Math.max(mapRef.current.getZoom(), 16.2), duration: 500 });
   }, [selectedId]);
 
+  // Lanes counted by a camera node get a small camera marker at their far end.
+  const cameraLanes = zones.filter((z) => z.camera?.online && z.geometry.length > 0);
+
   const start = center ?? (zones[0] ? { lat: zones[0].entry.lat, lng: zones[0].entry.lng } : { lat: 21.146, lng: 79.08 });
   const hasSel = selectedId != null && !!selected;
 
@@ -173,6 +176,24 @@ export default function ZoneMap({ zones, selectedId, onSelect, focus, center, cl
           {/* wide invisible layer = easy tapping on phones */}
           <Layer id="zones-hit" type="line" paint={{ "line-color": "#000", "line-opacity": 0, "line-width": 24 }} />
         </Source>
+        {cameraLanes.map((z) => {
+          const [lng, lat] = z.geometry[z.geometry.length - 1];
+          const dim = hasSel && z.id !== selectedId;
+          return (
+            <Marker key={`cam-${z.id}`} longitude={lng} latitude={lat} anchor="center">
+              <div
+                className="pointer-events-none flex h-6 w-6 items-center justify-center rounded-md border border-white bg-[#1f4fd1] text-white"
+                style={{ opacity: dim ? 0.55 : 1, boxShadow: "0 1px 3px rgba(28,25,23,0.3)" }}
+                aria-hidden
+              >
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M3 7.5 15.5 4l1.6 5.6L4.6 13.1Z" />
+                  <path d="M17.1 6.4 20.5 5.5M7.5 12.3l1 3.7H4v4" />
+                </svg>
+              </div>
+            </Marker>
+          );
+        })}
         {selected && (
           <Marker longitude={selected.entry.lng} latitude={selected.entry.lat} anchor="bottom">
             <div className="pointer-events-none flex flex-col items-center" aria-hidden>

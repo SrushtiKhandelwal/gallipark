@@ -6,21 +6,21 @@
   - App shell: "/", "/offline", manifest and icons are cached on install.
   - Page navigations: network first; the last good copy of each page is kept, and
     /offline is shown if we have nothing.
-  - Lane data (/api/zones*, /api/areas, /api/leaderboard): network first, cached copy when
+  - Lane data (/api/zones*, /api/areas): network first, cached copy when
     offline. Cached JSON gets "_stale": true and "_cachedAt" so the UI can say "last known".
   - Static assets (/_next/static, /icon, fonts, images): cache first (file names are hashed).
   - Never touches POST/PATCH (reports, check-ins, flags) or other APIs (voice, bot, export).
 
   Bump VERSION when this file's caching rules change; old caches are deleted on activate.
 */
-const VERSION = "gp-v1";
+const VERSION = "gp-v2";
 const SHELL = `${VERSION}-shell`;
 const PAGES = `${VERSION}-pages`;
 const API = `${VERSION}-api`;
 const STATIC = `${VERSION}-static`;
 
 const SHELL_URLS = ["/", "/offline", "/manifest.webmanifest", "/icon/192", "/icon/512"];
-const CACHEABLE_API = [/^\/api\/zones(\/|$|\?)/, /^\/api\/areas(\/|$|\?)/, /^\/api\/leaderboard(\/|$|\?)/];
+const CACHEABLE_API = [/^\/api\/zones(\/|$|\?)/, /^\/api\/areas(\/|$|\?)/];
 const MAX_PAGES = 40;
 const MAX_API = 80;
 

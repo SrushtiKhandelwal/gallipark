@@ -8,8 +8,9 @@ import type { NmcOverview } from "@/lib/server/nmc";
 import type { Vehicle, ZonesResponse } from "@/lib/types";
 import { useLive } from "@/lib/useLive";
 import { fmtDay, fmtPct, fmtTime, relChange } from "./format";
+import { CameraNetwork } from "./CameraNetwork";
 import { KpiRow } from "./KpiRow";
-import { LanguageShare, NmcCharts } from "./NmcCharts";
+import { NmcCharts } from "./NmcCharts";
 import { NmcHeader } from "./NmcHeader";
 import { Recommendations } from "./Recommendations";
 import { SpilloverForm } from "./SpilloverForm";
@@ -130,11 +131,10 @@ export function NmcDashboard() {
   const areaOptions = AREAS.map((a) => ({ value: a, label: a === "all" ? t("nmc.area.all") : t(`area.${a}`) }));
 
   const jumps = [
-    { id: "trend", label: t("nmc.jump.trend") },
+    { id: "cameras", label: t("nmc.jump.cameras") },
+    { id: "impact", label: t("nmc.jump.impact") },
     { id: "live", label: t("nmc.jump.live") },
     { id: "actions", label: t("nmc.jump.recs") },
-    { id: "spot-count", label: t("nmc.jump.spill") },
-    { id: "flags", label: t("nmc.jump.quality") },
     { id: "method", label: t("nmc.jump.method") },
   ];
 
@@ -180,15 +180,7 @@ export function NmcDashboard() {
 
         {overview.error && !data && <p className="mt-10 text-[15px] text-full">{t("error.generic")} ({overview.error})</p>}
 
-        {/* Outcome in one sentence */}
-        <div className="mt-12">{data ? <Headline data={data} /> : <div className="h-20 max-w-3xl animate-pulse rounded-xl bg-wash" aria-busy />}</div>
-
-        {/* KPIs */}
-        <div className="mt-10">
-          {data ? <KpiRow data={data} /> : <div className="h-[180px] animate-pulse border-t-2 border-ink bg-wash" aria-busy />}
-        </div>
-
-        <nav aria-label={t("nmc.jump.label")} className="no-print mt-10 flex flex-wrap items-center gap-x-6 gap-y-2 text-[15px]">
+        <nav aria-label={t("nmc.jump.label")} className="no-print mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 text-[15px]">
           <span className="text-[13px] text-faint">{t("nmc.jump.label")}</span>
           {jumps.map((j, i) => (
             <a key={j.id} href={`#${j.id}`} className="inline-flex min-h-11 items-center gap-2 font-medium text-ink underline decoration-line-strong underline-offset-[6px] hover:text-accent hover:decoration-accent">
@@ -198,26 +190,26 @@ export function NmcDashboard() {
           ))}
         </nav>
 
-        {/* Before / after */}
-        <Section id="trend" index={1} title={t("nmc.section.trend")} sub={t("nmc.section.trend.sub")}>
-          {data ? <NmcCharts data={data} /> : <div className="h-[560px] animate-pulse rounded-2xl bg-wash" aria-busy />}
-          {data && (
-            <div className="mt-14 border-t border-line pt-5">
-              <div className="mb-5 max-w-3xl">
-                <div className="text-[17px] font-semibold text-ink">{t("nmc.lang.title")}</div>
-                <div className="mt-1 text-[13px] text-muted">{t("nmc.lang.caption")}</div>
-              </div>
-              <div className="max-w-3xl">
-                <LanguageShare data={data} />
-              </div>
-            </div>
-          )}
+        {/* Headline feature: camera nodes */}
+        <Section id="cameras" index={1} title={t("nmc.section.cameras")} sub={t("nmc.section.cameras.sub")}>
+          <CameraNetwork />
+        </Section>
+
+        {/* Is it working? Outcome sentence, impact numbers, before/after */}
+        <Section id="impact" index={2} title={t("nmc.section.impact")} sub={t("nmc.section.impact.sub")}>
+          {data ? <Headline data={data} /> : <div className="h-20 max-w-3xl animate-pulse rounded-xl bg-wash" aria-busy />}
+          <div className="mt-10">
+            {data ? <KpiRow data={data} /> : <div className="h-[180px] animate-pulse border-t-2 border-ink bg-wash" aria-busy />}
+          </div>
+          <div className="mt-14">
+            {data ? <NmcCharts data={data} /> : <div className="h-[560px] animate-pulse rounded-2xl bg-wash" aria-busy />}
+          </div>
         </Section>
 
         {/* Live map + lane details */}
         <Section
           id="live"
-          index={2}
+          index={3}
           title={t("nmc.section.live")}
           sub={t("nmc.section.live.sub")}
           aside={<Segmented value={vehicle} options={[{ value: "4w" as Vehicle, label: t("vehicle.4w") }, { value: "2w" as Vehicle, label: t("vehicle.2w") }]} onChange={setVehicle} label={t("nmc.vehicle.label")} />}
@@ -236,30 +228,14 @@ export function NmcDashboard() {
         </Section>
 
         {/* Recommendations */}
-        <Section id="actions" index={3} title={t("nmc.section.recs")} sub={t("nmc.section.recs.sub")}>
+        <Section id="actions" index={4} title={t("nmc.section.recs")} sub={t("nmc.section.recs.sub")}>
           {data ? <Recommendations recs={data.recommendations} onSelect={(id) => select(id, true)} /> : <div className="h-48 animate-pulse rounded-xl bg-wash" aria-busy />}
         </Section>
 
-        {/* Officer spot count */}
-        <Section id="spot-count" index={4} title={t("nmc.section.spill")} sub={t("nmc.section.spill.sub")}>
-          {data && <SpilloverForm key={area} areas={data.areas} defaultArea={area === "all" ? null : area} onSaved={overview.refresh} />}
-        </Section>
-
-        {/* Resident flags, conflicting reports, CSV export (components from the platform agent) */}
-        <Section id="flags" index={5} title={t("nmc.section.quality")} sub={t("nmc.section.quality.sub")}>
-          <div className="grid gap-x-14 gap-y-12 border-t-2 border-ink pt-6 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
-            <FlagReviewQueue />
-            <div>
-              <ConflictList hours={3} />
-              <ExportLinks className="mt-12 border-t border-line pt-6" />
-            </div>
-          </div>
-        </Section>
-
         {/* Definitions */}
-        <Section id="method" index={6} title={t("nmc.section.method")} sub={t("nmc.section.method.sub")}>
+        <Section id="method" index={5} title={t("nmc.section.method")} sub={t("nmc.section.method.sub")}>
           <dl className="grid gap-x-14 sm:grid-cols-2 lg:grid-cols-3">
-            {["spill", "util", "search", "div", "fresh", "reports"].map((k) => (
+            {["camera", "spill", "util", "search", "div", "fresh"].map((k) => (
               <div key={k} className="border-t border-line pb-7 pt-5">
                 <dt className="text-[17px] font-semibold text-ink">{t(`nmc.method.${k}.title`)}</dt>
                 <dd className="mt-2 text-[15px] leading-relaxed text-muted">{t(`nmc.method.${k}`)}</dd>
@@ -267,6 +243,37 @@ export function NmcDashboard() {
             ))}
           </dl>
         </Section>
+
+        {/* Staff tools, collapsed: officer spot count, resident flags, conflicting reports, CSV export */}
+        <details className="group mt-16 border-y border-line">
+          <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 py-4 text-[17px] font-semibold text-ink [&::-webkit-details-marker]:hidden">
+            <span>
+              {t("nmc.staff.title")}
+              <span className="mt-1 block text-[13px] font-normal text-muted">{t("nmc.staff.sub")}</span>
+            </span>
+            <svg className="shrink-0 text-muted transition-transform group-open:rotate-180" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </summary>
+          <div className="pb-10">
+            <div id="spot-count" className="scroll-mt-24 pt-6">
+              <h3 className="text-[20px] font-semibold tracking-tight text-ink">{t("nmc.section.spill")}</h3>
+              <p className="mb-6 mt-1 max-w-3xl text-[15px] leading-relaxed text-muted">{t("nmc.section.spill.sub")}</p>
+              {data && <SpilloverForm key={area} areas={data.areas} defaultArea={area === "all" ? null : area} onSaved={overview.refresh} />}
+            </div>
+            <div id="flags" className="mt-14 scroll-mt-24">
+              <h3 className="text-[20px] font-semibold tracking-tight text-ink">{t("nmc.section.quality")}</h3>
+              <p className="mb-6 mt-1 max-w-3xl text-[15px] leading-relaxed text-muted">{t("nmc.section.quality.sub")}</p>
+              <div className="grid gap-x-14 gap-y-12 border-t-2 border-ink pt-6 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
+                <FlagReviewQueue />
+                <div>
+                  <ConflictList hours={3} />
+                  <ExportLinks className="mt-12 border-t border-line pt-6" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </details>
       </main>
     </>
   );

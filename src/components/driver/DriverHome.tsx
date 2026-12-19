@@ -7,7 +7,7 @@ import { AREA_IDS, nearestArea, type DriverAreaId } from "@/lib/driver/areas";
 import { logSearch, markSearchStart, useEasyMode, useVehicle } from "@/lib/driver/store";
 import { useI18n } from "@/lib/i18n/LanguageProvider";
 import { matchArea } from "@/lib/search";
-import type { AreaSummary, AreasResponse, ZoneDTO, ZonesResponse } from "@/lib/types";
+import type { AreaSummary, AreasResponse, CamerasResponse, ZoneDTO, ZonesResponse } from "@/lib/types";
 import { statusFromOccupancy } from "@/lib/availability";
 import { useLive } from "@/lib/useLive";
 import { Button } from "@/components/ui/Button";
@@ -17,10 +17,10 @@ import { LiveLabel } from "@/components/ui/LiveLabel";
 import { OccupancyBar, STATUS_TEXT_CLASS } from "@/components/ui/StatusMark";
 import { GalliScene } from "@/components/brand/GalliScene";
 import { LaneGlyph } from "@/components/brand/LaneGlyph";
-import { StepArt } from "@/components/brand/StepArt";
 import { VoiceSearchButton } from "@/components/voice/VoiceSearchButton";
 import { InstallPrompt } from "@/components/platform/InstallPrompt";
 import { SavedLanes } from "@/components/platform/SavedLanes";
+import { HomeBackupLayers, HomeCameraStory } from "./HomeCamera";
 import { ChevronIcon, DriverFooter, OfflineNote, ParkedBanner, PinIcon, SearchIcon, VehicleToggle } from "./bits";
 
 type GeoState = "idle" | "locating" | "denied" | "unavailable" | "far";
@@ -33,6 +33,8 @@ export function DriverHome() {
   const { data, error, refresh } = useLive<AreasResponse>(`/api/areas?vehicle=${vehicle}`);
   // All 30 lanes, only for the little live lane diagrams in the area list.
   const { data: lanes } = useLive<ZonesResponse>(`/api/zones?vehicle=${vehicle}`, 30000);
+  const { data: cams, error: camError } = useLive<CamerasResponse>("/api/cameras", 15000);
+  const camStats = cams && cams.cameras.length ? cams.stats : null;
   const [query, setQuery] = useState("");
   const [noMatch, setNoMatch] = useState(false);
   const [listening, setListening] = useState(false);
@@ -188,8 +190,8 @@ export function DriverHome() {
                 <LiveLabel tone="onBrand">{t("drv.home.kicker")}</LiveLabel>
                 {easyToggle}
               </div>
-              <h1 className="gp-display mt-5 text-[42px] font-semibold sm:text-6xl lg:text-[68px]">{t("drv.home.title")}</h1>
-              <p className="mt-4 max-w-md text-lg leading-relaxed text-white/85 sm:text-xl">{t("app.tagline")}</p>
+              <h1 className="gp-display mt-5 text-[40px] font-semibold sm:text-[54px] lg:text-[60px]">{t("drv.home.title")}</h1>
+              <p className="mt-4 max-w-lg text-lg leading-relaxed text-white/90 sm:text-xl">{t("drv.home.lead")}</p>
 
               <div className="mt-7 flex items-center gap-4 border-t border-white/20 pt-5" aria-live="polite">
                 <div className="gp-num min-w-[2.2ch] text-[52px] font-semibold sm:text-6xl">
@@ -197,7 +199,9 @@ export function DriverHome() {
                 </div>
                 <div className="text-[15px] leading-snug">
                   <div className="font-semibold text-white">{t(`drv.home.live.${vehicle}`)}</div>
-                  <div className="text-white/80">{t("drv.home.live.where")}</div>
+                  <div className="text-white/80">
+                    {camStats ? t("drv.home.live.cams", { n: camStats.online }) : t("drv.home.live.where")}
+                  </div>
                 </div>
               </div>
             </div>
@@ -281,47 +285,12 @@ export function DriverHome() {
               <SavedLanes vehicle={vehicle} className="mt-10" />
             </div>
 
-            <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-16">
+            <HomeCameraStory stats={camStats} failed={!!camError} />
+
+            <div className="lg:grid lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:gap-16">
               {areaList}
-
-              <section className="mt-16 lg:mt-14" aria-labelledby="how-heading">
-                <p className="gp-kicker text-accent">{t("drv.how.kicker")}</p>
-                <h2 id="how-heading" className="mt-1 text-2xl font-semibold tracking-tight text-ink">
-                  {t("drv.how.heading")}
-                </h2>
-                <ol className="mt-4 divide-y divide-line border-y border-line">
-                  {([1, 2, 3] as const).map((n) => (
-                    <li key={n} className="flex items-center gap-5 py-5">
-                      <StepArt step={n} className="h-[60px] w-[100px] shrink-0" />
-                      <div className="min-w-0">
-                        <h3 className="text-lg font-semibold text-ink">
-                          <span className="mr-2 tabular-nums text-accent">{n}</span>
-                          {t(`drv.how.${n}.title`)}
-                        </h3>
-                        <p className="mt-0.5 text-[15px] leading-relaxed text-muted">{t(`drv.how.${n}.body`)}</p>
-                      </div>
-                    </li>
-                  ))}
-                </ol>
-              </section>
+              <HomeBackupLayers className="mt-16 lg:mt-14" />
             </div>
-
-            <section className="mt-16 border-t border-line pt-8" aria-label={t("drv.home.credibility")}>
-              <ul className="grid gap-x-10 gap-y-4 text-[15px] text-muted sm:grid-cols-3">
-                <li className="flex items-start gap-3">
-                  <MapIcon />
-                  <span>{t("drv.home.credibility")}</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <BuildingIcon />
-                  <span>{t("drv.home.pilot")}</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <VoiceIcon />
-                  <span>{t("drv.home.langs")}</span>
-                </li>
-              </ul>
-            </section>
           </>
         )}
       </main>
@@ -337,32 +306,6 @@ function EasyIcon() {
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden>
       <path d="M4 7h9M4 12h16M4 17h7" />
       <circle cx="17" cy="7" r="2.2" />
-    </svg>
-  );
-}
-
-function MapIcon() {
-  return (
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1f4fd1" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="mt-0.5 shrink-0" aria-hidden>
-      <path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z" />
-      <path d="M9 4v14M15 6v14" />
-    </svg>
-  );
-}
-
-function BuildingIcon() {
-  return (
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1f4fd1" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="mt-0.5 shrink-0" aria-hidden>
-      <path d="M3 21h18M5 21V10M19 21V10M9 21v-6h6v6M2 10l10-6 10 6" />
-    </svg>
-  );
-}
-
-function VoiceIcon() {
-  return (
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1f4fd1" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="mt-0.5 shrink-0" aria-hidden>
-      <rect x="9" y="3" width="6" height="11" rx="3" />
-      <path d="M5 11a7 7 0 0 0 14 0M12 18v3" />
     </svg>
   );
 }

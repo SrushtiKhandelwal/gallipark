@@ -5,8 +5,9 @@
 
 export type ZoneStatus = "free" | "filling" | "full";
 export type Confidence = "high" | "medium" | "low";
-export type Basis = "live" | "mixed" | "predicted";
-export type ReportSource = "driver" | "mitra" | "qr" | "officer";
+/** "camera" = a camera node counted this lane in the last few minutes (strongest). */
+export type Basis = "camera" | "live" | "mixed" | "predicted";
+export type ReportSource = "driver" | "mitra" | "qr" | "officer" | "camera";
 
 export type ReportInput = {
   status: ZoneStatus;
@@ -31,7 +32,12 @@ export type Availability = {
 };
 
 /** How much one report counts, by who sent it. */
-export const SOURCE_TRUST: Record<ReportSource, number> = { driver: 1, qr: 1.2, mitra: 2, officer: 3 };
+export const SOURCE_TRUST: Record<ReportSource, number> = { driver: 1, qr: 1.2, mitra: 2, officer: 3, camera: 6 };
+
+/** Camera counts arrive every ~30 s, so they go stale fast: half their weight every 4 min. */
+export const CAMERA_HALF_LIFE_MIN = 4;
+/** A camera count newer than this makes the lane "camera" basis. */
+export const CAMERA_FRESH_MIN = 5;
 
 /** Occupancy implied by each one-tap report. */
 const STATUS_OCCUPANCY: Record<ZoneStatus, number> = { free: 0.3, filling: 0.72, full: 0.98 };
@@ -100,10 +106,13 @@ export function computeAvailability(input: {
   let weighted = 0;
   let last: Date | null = null;
   let recent = 0;
+  let cameraFresh = false;
   for (const r of reports) {
     const ageMin = (now.getTime() - r.createdAt.getTime()) / 60000;
     if (ageMin < 0 || ageMin > REPORT_WINDOW_MIN) continue;
-    const w = SOURCE_TRUST[r.source] * (r.trust ?? 1) * Math.pow(0.5, ageMin / HALF_LIFE_MIN);
+    const halfLife = r.source === "camera" ? CAMERA_HALF_LIFE_MIN : HALF_LIFE_MIN;
+    const w = SOURCE_TRUST[r.source] * (r.trust ?? 1) * Math.pow(0.5, ageMin / halfLife);
+    if (r.source === "camera" && ageMin <= CAMERA_FRESH_MIN) cameraFresh = true;
     weightSum += w;
     weighted += w * (r.occupancy != null ? clamp(r.occupancy, 0, 1) : STATUS_OCCUPANCY[r.status]);
     recent++;
@@ -118,8 +127,8 @@ export function computeAvailability(input: {
   occupancy = clamp(occupancy, 0, 1);
 
   const lastAgeMin = last ? (now.getTime() - last.getTime()) / 60000 : Infinity;
-  const confidence: Confidence = weightSum >= 1.5 && lastAgeMin <= 20 ? "high" : weightSum >= 0.4 ? "medium" : "low";
-  const basis: Basis = weightSum >= 1.5 ? "live" : weightSum >= 0.4 ? "mixed" : "predicted";
+  const confidence: Confidence = cameraFresh || (weightSum >= 1.5 && lastAgeMin <= 20) ? "high" : weightSum >= 0.4 ? "medium" : "low";
+  const basis: Basis = cameraFresh ? "camera" : weightSum >= 1.5 ? "live" : weightSum >= 0.4 ? "mixed" : "predicted";
 
   return {
     status: statusFromOccupancy(occupancy),

@@ -56,6 +56,12 @@ export function ZoneTable({ zones, stats, selectedId, onSelect }: { zones: ZoneD
                 <td className="py-3.5 pl-4 pr-3 sm:pl-0">
                   <div className={`font-semibold ${selected ? "text-accent-deep" : "text-ink"}`}>{localName(z, lang)}</div>
                   {z.landmark && <div className="mt-0.5 text-[13px] text-faint">{z.joinsMainRoad ?? z.landmark}</div>}
+                  {z.camera && (
+                    <div className="mt-0.5 inline-flex items-center gap-1.5 text-[13px] font-medium text-accent">
+                      <span className={`h-1.5 w-1.5 rounded-full ${z.camera.online ? "bg-free-paint" : "bg-faint"}`} aria-hidden />
+                      {t(`nmc.cam.kind.${z.camera.kind}`)}
+                    </div>
+                  )}
                 </td>
                 <td className="px-3 py-3 text-muted">{t(`area.${z.areaId}`)}</td>
                 <td className="px-3 py-3"><StatusMark status={z.availability.status} size="sm" /></td>

@@ -37,11 +37,21 @@ Then open http://localhost:3000.
 | `pnpm -s tsx scripts/localize-names.ts` | Re-applies the Hindi and Marathi lane names (seed already does this) |
 | `pnpm -s tsx scripts/list-zones.ts` | Print all lanes |
 
+## The headline: camera nodes (added 19 Dec)
+
+GalliPark's main pitch is that **cameras count the parking, on the device, and only numbers are sent**.
+- `/camera`: any phone becomes a camera node. Pick a lane, mark the parking strip, and the phone detects cars and two-wheelers in the browser (MediaPipe EfficientDet-Lite0). Every 30 s it posts the median counts to `POST /api/cameras/:id/readings` with its `x-camera-key`. The body is under 2 KB and contains no image.
+- DB: the `cameras` and `camera_readings` tables (migration 0004). Each reading is also saved as a `reports` row with `source = "camera"`, so the engine, exports and dashboard all see it.
+- Engine (`src/lib/availability.ts`): camera trust 6×, half-life 4 min. A lane with a camera reading under 5 min old gets `basis: "camera"`.
+- `src/lib/server/cameras.ts` holds the queries plus `keepSimulatedCamerasAlive()`. The 12 seeded pilot cameras are `simulated=true` and get a fresh reading whenever the app is used and their last one is over a minute old. Real nodes are never touched.
+- APIs: `GET /api/cameras` (list + stats), `POST /api/cameras` (register; returns the key once), `GET /api/cameras/:id` (last 60 readings).
+
 ## Every page
 
 | URL | Who it's for |
 |---|---|
-| `/` | Driver home: search, voice, Near me, areas, easy mode |
+| `/` | Home: the camera story + driver search, voice, Near me, areas |
+| `/camera` | Camera node (the headline demo) |
 | `/area/sitabuldi` (also `dharampeth`, `sadar`) | Map and list of lanes, lane panel, Navigate, I parked here, Free/Filling/Full |
 | `/zone/1` | Full page for one lane (shareable) |
 | `/r/1` | What the QR sign at a lane opens: huge one-tap report buttons |
@@ -50,8 +60,8 @@ Then open http://localhost:3000.
 | `/bot` | SMS/WhatsApp bot demo |
 | `/nmc` | NMC & Traffic Police dashboard |
 | `/nmc/qr` | Printable A4 QR sign for every lane |
-| `/about` | Explainer for judges |
-| `/leaderboard`, `/offline` | Lane Mitra leaderboard; offline page (PWA) |
+| `/about` | How it works (for judges) |
+| `/offline` | Offline page (PWA) |
 
 Any page takes `?lang=hi` or `?lang=mr`.
 

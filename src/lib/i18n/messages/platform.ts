@@ -1,7 +1,7 @@
 import type { Messages } from "../types";
 
 // Owned by the platform features: arrival forecast, PWA (install, offline, saved lanes),
-// resident flags, trust/conflicts, Lane Mitra leaderboard and CSV export.
+// resident flags, trust/conflicts, and CSV export.
 // All keys start with "plt." so they never clash with other features' files.
 export const platform: Messages = {
   en: {
@@ -87,21 +87,6 @@ export const platform: Messages = {
     "plt.export.reports30": "Reports, last 30 days (CSV)",
     "plt.export.note": "Opens in Excel or Google Sheets. Simulated pilot data is marked.",
 
-    // Lane Mitra leaderboard (S6)
-    "plt.lb.metaTitle": "Lane Mitra leaderboard",
-    "plt.lb.title": "Lane Mitra leaderboard",
-    "plt.lb.subtitle": "Shopkeepers and residents who keep their lanes up to date for everyone. Ranked by updates in the last {d} days.",
-    "plt.lb.total": "{n} updates from {m} Lane Mitras",
-    "plt.lb.updates": "{n} updates",
-    "plt.lb.activeDays": "active on {n} days",
-    "plt.lb.last": "last update {ago}",
-    "plt.lb.none": "no updates yet",
-    "plt.lb.cert": "NMC certificate of appreciation",
-    "plt.lb.certNote": "Each month the top 3 Lane Mitras receive an NMC certificate of appreciation and a boost for their shop in GalliPark.",
-    "plt.lb.empty": "No Lane Mitras yet.",
-    "plt.lb.become": "Become a Lane Mitra",
-    "plt.lb.window": "Show",
-    "plt.lb.days": "{n} days",
   },
   hi: {
     "plt.fc.title": "अगले 3 घंटे",
@@ -180,20 +165,6 @@ export const platform: Messages = {
     "plt.export.reports30": "रिपोर्टें, पिछले 30 दिन (CSV)",
     "plt.export.note": "Excel या Google Sheets में खुलता है। पायलट का नमूना डेटा चिह्नित है।",
 
-    "plt.lb.metaTitle": "गली मित्र लीडरबोर्ड",
-    "plt.lb.title": "गली मित्र लीडरबोर्ड",
-    "plt.lb.subtitle": "दुकानदार और निवासी जो सबके लिए अपनी गली की जानकारी ताज़ा रखते हैं। पिछले {d} दिनों के अपडेट के हिसाब से क्रम।",
-    "plt.lb.total": "{m} गली मित्रों से {n} अपडेट",
-    "plt.lb.updates": "{n} अपडेट",
-    "plt.lb.activeDays": "{n} दिन सक्रिय",
-    "plt.lb.last": "आख़िरी अपडेट {ago}",
-    "plt.lb.none": "अभी कोई अपडेट नहीं",
-    "plt.lb.cert": "मनपा प्रशंसा प्रमाणपत्र",
-    "plt.lb.certNote": "हर महीने शीर्ष 3 गली मित्रों को मनपा का प्रशंसा प्रमाणपत्र मिलता है और गलीपार्क में उनकी दुकान को आगे दिखाया जाता है।",
-    "plt.lb.empty": "अभी कोई गली मित्र नहीं।",
-    "plt.lb.become": "गली मित्र बनें",
-    "plt.lb.window": "दिखाएँ",
-    "plt.lb.days": "{n} दिन",
   },
   mr: {
     "plt.fc.title": "पुढील 3 तास",
@@ -272,19 +243,5 @@ export const platform: Messages = {
     "plt.export.reports30": "अहवाल, मागील 30 दिवस (CSV)",
     "plt.export.note": "Excel किंवा Google Sheets मध्ये उघडते. पायलटचा नमुना डेटा चिन्हांकित आहे.",
 
-    "plt.lb.metaTitle": "गल्ली मित्र लीडरबोर्ड",
-    "plt.lb.title": "गल्ली मित्र लीडरबोर्ड",
-    "plt.lb.subtitle": "सर्वांसाठी आपल्या गल्लीची माहिती अद्ययावत ठेवणारे दुकानदार आणि रहिवासी. मागील {d} दिवसांतील अपडेटनुसार क्रम.",
-    "plt.lb.total": "{m} गल्ली मित्रांकडून {n} अपडेट",
-    "plt.lb.updates": "{n} अपडेट",
-    "plt.lb.activeDays": "{n} दिवस सक्रिय",
-    "plt.lb.last": "शेवटचा अपडेट {ago}",
-    "plt.lb.none": "अजून एकही अपडेट नाही",
-    "plt.lb.cert": "मनपा प्रशंसापत्र",
-    "plt.lb.certNote": "दर महिन्याला पहिल्या 3 गल्ली मित्रांना मनपाचे प्रशंसापत्र मिळते आणि गल्लीपार्कमध्ये त्यांच्या दुकानाला पुढे दाखवले जाते.",
-    "plt.lb.empty": "अजून एकही गल्ली मित्र नाही.",
-    "plt.lb.become": "गल्ली मित्र व्हा",
-    "plt.lb.window": "दाखवा",
-    "plt.lb.days": "{n} दिवस",
   },
 };

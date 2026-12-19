@@ -33,7 +33,7 @@ export type ForecastPoint = {
  * How much of today's deviation we carry forward, by how the live reading was built
  * (see computeAvailability). Even a "predicted" reading carries a little (check-ins, weak reports).
  */
-const LIVE_STRENGTH: Record<Availability["basis"], number> = { live: 1, mixed: 0.7, predicted: 0.4 };
+const LIVE_STRENGTH: Record<Availability["basis"], number> = { camera: 1.2, live: 1, mixed: 0.7, predicted: 0.4 };
 
 /**
  * predictedOccupancy() works in whole hours (a staircase). For a smooth strip we interpolate

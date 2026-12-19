@@ -14,7 +14,8 @@ import {
 // Data model from PRD.md section 7.
 
 export const reportStatus = pgEnum("report_status", ["free", "filling", "full"]);
-export const reportSource = pgEnum("report_source", ["driver", "mitra", "qr", "officer"]);
+export const reportSource = pgEnum("report_source", ["driver", "mitra", "qr", "officer", "camera"]);
+export const cameraKind = pgEnum("camera_kind", ["phone", "shop", "city"]);
 export const vehicleType = pgEnum("vehicle_type", ["2w", "4w"]);
 
 /** A pilot area such as Sitabuldi, Dharampeth or Sadar. */
@@ -170,3 +171,54 @@ export type Zone = typeof zones.$inferSelect;
 export type Report = typeof reports.$inferSelect;
 export type Checkin = typeof checkins.$inferSelect;
 export type Flag = typeof flags.$inferSelect;
+
+// ---- Camera nodes (headline feature) ----
+
+/**
+ * A camera pointed at a lane: a volunteer phone, a shop's gate CCTV, or a city CCTV.
+ * Detection runs on the device next to the camera; only counts reach us.
+ */
+export const cameras = pgTable(
+  "cameras",
+  {
+    id: serial("id").primaryKey(),
+    zoneId: integer("zone_id")
+      .notNull()
+      .references(() => zones.id),
+    name: text("name").notNull(),
+    kind: cameraKind("kind").notNull().default("phone"),
+    host: text("host"),
+    /** Car-sized spaces the camera can see. */
+    spotsInView: integer("spots_in_view").notNull(),
+    /** sha256 of the node's secret key (the key itself is only given to the node once). */
+    keyHash: text("key_hash").notNull(),
+    lastSeenAt: timestamp("last_seen_at", { withTimezone: true }),
+    simulated: boolean("simulated").notNull().default(false),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [index("cameras_zone_idx").on(t.zoneId)],
+);
+
+/** One count from a camera node. No images: just numbers. */
+export const cameraReadings = pgTable(
+  "camera_readings",
+  {
+    id: serial("id").primaryKey(),
+    cameraId: integer("camera_id")
+      .notNull()
+      .references(() => cameras.id, { onDelete: "cascade" }),
+    zoneId: integer("zone_id")
+      .notNull()
+      .references(() => zones.id),
+    cars: integer("cars").notNull(),
+    twoWheelers: integer("two_wheelers").notNull(),
+    spotsInView: integer("spots_in_view").notNull(),
+    occupancy: doublePrecision("occupancy").notNull(),
+    confidence: doublePrecision("confidence").notNull().default(0),
+    frames: integer("frames").notNull().default(0),
+    payloadBytes: integer("payload_bytes").notNull().default(0),
+    simulated: boolean("simulated").notNull().default(false),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [index("camera_readings_cam_time_idx").on(t.cameraId, t.createdAt), index("camera_readings_zone_time_idx").on(t.zoneId, t.createdAt)],
+);

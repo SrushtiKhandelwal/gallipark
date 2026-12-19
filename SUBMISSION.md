@@ -1,62 +1,71 @@
 # GalliPark — Junction 2027 submission (Team Fables)
 
-Draft. Final numbers and links get filled in after deployment.
-
 ## Form fields
 
 **Project title**
-GalliPark — free side-lane parking, found in seconds
+GalliPark — Nagpur's cameras already see the free parking. We count it, without sending a single frame.
 
 **Problem**
 Problem 1: Hidden Parking in Nagpur's Side Lanes
 
 **GitHub repo**
-https://github.com/SrushtiKhandelwal/gallipark (private until submission: make it public or share with judges)
+https://github.com/SrushtiKhandelwal/gallipark (make it public, or share it with the judges, before submitting)
 
 **Live demo**
-https://gallipark.vercel.app (installable as an app: Chrome → Install / Add to Home screen)
+https://gallipark.vercel.app. Install it on a phone: Chrome → Install app / Add to Home screen. Try the camera node at https://gallipark.vercel.app/camera.
 
 **Demo video**
 _(YouTube unlisted or Drive link, open to all)_
 
 **Description** (what it is)
-GalliPark makes the legal parking hidden in the side lanes ("gallis") of Sitabuldi, Dharampeth and Sadar visible to drivers. You open it before or while driving (or speak to it in Hindi, Marathi or English), and it shows you the nearest lanes that have free space right now. It shows how many spots are free for your car or two-wheeler, how far each lane is to walk, and whether it is NMC-verified. One tap starts navigation to the lane's entrance. Drivers, nearby shopkeepers ("Lane Mitras") and QR signs at each lane keep the status fresh with one-tap Free / Filling / Full reports. NMC and Traffic Police get a dashboard showing whether cars are actually moving off the main streets.
+Drivers circle Sitabuldi, Dharampeth and Sadar while legal parking sits empty in the side lanes ("gallis") a few steps away. Nobody knows which lanes have space.
+
+Apps that ask people to report parking fail, because nobody taps. GalliPark uses something Nagpur already has everywhere: cameras on shop gates and Smart City CCTV poles.
+
+A small camera node sits next to the camera. It can be an old Android phone or a box reading the shop's DVR. It detects cars and two-wheelers in the lane's parking strip on the device itself, and sends only a number such as "4 cars, 2 bikes in 6 spots": about 70 bytes.
+
+No video, face or number plate ever leaves the camera. There is nothing to store and nothing to leak.
+
+Drivers see the free spots live on a map, in English, Hindi or Marathi, with voice search, and get one tap to navigate. NMC gets a dashboard that shows camera coverage and whether cars are actually moving off the main streets.
 
 **Short explanation** (how it works)
-1. Real lanes, not guesses. We pulled every side lane within walking distance of the three markets from OpenStreetMap (161 candidates). We picked 30 that are long enough to park in, and named each after a landmark people actually use (Liberty Square, Sitabuldi Fort, Alankar Theatre…).
-2. An honest availability engine. Each lane's status blends:
-   - recent reports, weighted by how much we trust the source (driver 1×, QR 1.2×, Lane Mitra 2×, officer 3×) and fading with a 15-minute half-life;
-   - live check-ins ("I parked here" / "I left");
-   - a time-of-day prediction for when nobody has reported.
+1. **Camera node, on the device.** Open `/camera` on any phone, pick the lane, and mark the parking strip on screen. The phone runs an object detector (MediaPipe EfficientDet-Lite, in the browser) a few times a second. It takes the median count over 30 seconds and posts only `{cars, twoWheelers, spotsInView, confidence, frames}`. People are blacked out even on the phone's own preview. The node's screen shows exactly what left the phone: frames analysed, frames uploaded 0, video sent 0 bytes.
+2. **An engine that trusts cameras most.** Every lane blends its sources by trust:
+   - camera counts (6×, they go stale in minutes);
+   - Lane Mitra shopkeepers (2×) and traffic officers (3×);
+   - driver and QR one-tap reports (1×, weighted by each phone's track record);
+   - "I parked here" check-ins as a floor;
+   - a time-of-day prediction when nothing is fresh.
 
-   Every lane says whether its status is Live, Recent or Predicted.
-3. It works for everyone. The whole app runs in English, Hindi and Marathi, with voice search for people who don't type. A QR sign at each lane works without installing anything. A Lane Mitra counter is built for shopkeepers. A big-text signboard can run on a cheap TV at the chowk. A chat bot demo shows that the same answers can go out over SMS or WhatsApp.
-4. The city can measure it. The NMC dashboard tracks:
-   - main-street spillover (before and after);
-   - side-lane utilisation;
-   - average search time;
-   - report freshness;
-   - language and voice use.
+   Every lane says honestly whether it is camera-counted, live, recent or predicted.
+3. **Start small, then scale.**
+   - **Today:** an old phone taped behind a shop shutter (about ₹3–5k, or free).
+   - **Next:** the same code reads shop DVRs, with no new cameras.
+   - **City-wide:** NMC's own Smart City CCTV, through an agreement. Only counts ever cross the network.
 
-   It also turns those numbers into plain-language recommendations ("put a sign at Variety Square", "recruit a Lane Mitra for lane X") and prints a QR sign for every lane.
+   Lanes without a camera still work through Lane Mitras, QR signs on the lane, the SMS/WhatsApp bot and the prediction.
+4. **How we know it works.** The city dashboard shows:
+   - the camera network live: nodes online, lanes covered, share of spaces under a camera, readings today, and 0 bytes of video;
+   - impact: main-street spillover before and after launch, side-lane utilisation, driver search time, and the share of drivers sent to a side lane.
 
 **Additional notes**
-- Pilot history is simulated so judges can see how the system behaves over 28 days, and it is labelled as simulated everywhere. All lane geometry and landmarks are real OpenStreetMap data.
-- Stack: Next.js 16, TypeScript, Tailwind, Neon Postgres + Drizzle, MapLibre with OpenFreeMap tiles (no API keys, no per-request cost), Sarvam AI for Indian-language speech with a browser fallback. Deployed on Vercel.
-- Rollout plan: the PRD runs from 3 markets with QR signs and Lane Mitras to city-wide, with costs. See PRD.md.
+- The 12-camera pilot network and its 28-day history are **simulated** and labelled as such, so judges can see the system running. A real phone becomes a live node in under a minute at /camera. All lane geometry and landmarks are real OpenStreetMap data (30 lanes across 3 markets).
+- **Privacy by design (DPDP Act):** frames are processed in memory on the node and thrown away. The server only accepts JSON under 2 KB. Each node has its own secret key.
+- **Stack:** Next.js 16, TypeScript, Tailwind, Neon Postgres + Drizzle, MapLibre with OpenFreeMap tiles (no map API cost), MediaPipe Tasks Vision for on-device detection, Sarvam AI speech with a browser fallback. Deployed on Vercel and installable as an app (PWA).
+- **Honest limits:** the node counts vehicles in the strip rather than tracking individual bays. Accuracy drops at night and with heavy overlap. A node needs the spots-in-view count set once.
 
 ## Demo video script (target 2:30)
 
 | Time | Show | Say |
 |---|---|---|
-| 0:00 | Sitabuldi main road photo, then the GalliPark home screen | "In Sitabuldi, cars circle the main road while the lanes 100 metres away sit half empty. Nobody knows they're there." |
-| 0:15 | Tap the mic and say "सीताबर्डी में पार्किंग" | "Ask in Hindi, Marathi or English." |
-| 0:25 | Area page: map with green, amber and red lanes; the list | "Every real side lane, live. Green has space. It says how many spots, how far to walk, and whether NMC has verified it." |
-| 0:45 | Tap a lane, then Navigate, then "I parked here" | "One tap to the lane's entrance. One tap when you park, so the next driver knows." |
-| 1:00 | Phone scans the QR sign, then /r/ page, tap "Full" | "No app? Scan the sign at the lane. One tap updates it for everyone." |
-| 1:15 | Lane Mitra counter | "Shopkeepers on each lane become Lane Mitras. Their updates count double." |
-| 1:25 | Chowk signboard rotating EN, हिंदी, मराठी | "A cheap TV at the junction points drivers to the nearest free lane." |
-| 1:35 | Chat bot: "धरमपेठ मध्ये पार्किंग" | "The same answer over SMS or WhatsApp." |
-| 1:45 | NMC dashboard: spillover chart with the launch line; KPIs | "For NMC and Traffic Police: is it working? Main-street spillover is down, search time is down, and lane use is up." |
-| 2:10 | Recommendations, then the printable QR signs | "Plain recommendations, and a sign for every lane ready to print." |
-| 2:20 | Home screen | "GalliPark. The parking was always there. Now people can find it." |
+| 0:00 | Sitabuldi main road, cars circling | "In Sitabuldi, cars circle the main road while the lanes 100 metres away sit half empty. Nobody knows they're there." |
+| 0:12 | A shop gate camera / CCTV pole | "But Nagpur already has eyes on these lanes: shop cameras and Smart City CCTV." |
+| 0:20 | GalliPark home: the camera story | "GalliPark turns them into parking counters, without sending a single frame of video." |
+| 0:30 | Phone opens /camera, picks a lane, marks the strip, points at real parked cars; boxes appear | "Any old phone becomes a camera node. It detects cars and bikes on the phone itself." |
+| 0:50 | The "What left this phone" panel: ~70 bytes JSON, frames uploaded 0, video 0 bytes | "This is everything it sends: a number. No faces, no plates, no video. Seventy bytes every thirty seconds." |
+| 1:05 | Driver app: the same lane now shows "Camera · live" and its free spots | "Seconds later, drivers see it." |
+| 1:15 | Tap mic, say "सीताबर्डी में पार्किंग"; area map with camera lanes | "Drivers ask in Hindi, Marathi or English and see every side lane, with the camera-counted ones marked." |
+| 1:35 | Tap a lane → Navigate | "One tap to the lane's entrance." |
+| 1:45 | City dashboard: camera network (online, coverage, 0 bytes video), then spillover chart | "For NMC: the camera network at a glance, and proof it works. Spillover down, search time down." |
+| 2:05 | How it works: start small → scale | "Start with an old phone on one shop. Grow to shop DVRs. Then plug in the city's own CCTV. Only numbers ever cross the network." |
+| 2:20 | Home screen | "GalliPark. The cameras were already watching. Now they help you park." |

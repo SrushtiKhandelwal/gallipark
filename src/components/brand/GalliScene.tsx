@@ -1,7 +1,8 @@
 /**
  * The brand illustration: a busy main road with side lanes (gallis) branching off it.
  * Cars bunch on the main-road kerb (the problem); the gallis next door have free slots
- * (dashed outlines) and a green route leads into the first one (the answer).
+ * (dashed outlines) and a green route leads into the first one (the answer). Small cameras on
+ * poles watch three of the gallis (the camera nodes that count the free slots).
  * Flat, geometric, no gradients. tone "onBrand" for the blue band, "onLight" for white/canvas.
  */
 
@@ -22,6 +23,9 @@ const PALETTE: Record<Tone, Record<string, string>> = {
     signBg: "#ffffff",
     signFg: "#1f4fd1",
     post: "rgba(255,255,255,0.7)",
+    cam: "#ffffff",
+    lens: "#1f4fd1",
+    cone: "rgba(255,255,255,0.16)",
   },
   onLight: {
     road: "#e7e5e4",
@@ -37,15 +41,18 @@ const PALETTE: Record<Tone, Record<string, string>> = {
     signBg: "#1f4fd1",
     signFg: "#ffffff",
     post: "#78716c",
+    cam: "#1f4fd1",
+    lens: "#ffffff",
+    cone: "rgba(31,79,209,0.12)",
   },
 };
 
 type Slot = "car" | "free";
-const GALLIS: { x: number; status: "free" | "filling" | "full"; slots: Slot[] }[] = [
-  { x: 74, status: "free", slots: ["car", "free", "free", "free"] },
-  { x: 178, status: "filling", slots: ["car", "car", "free", "car"] },
-  { x: 306, status: "free", slots: ["free", "car", "free", "free"] },
-  { x: 414, status: "full", slots: ["car", "car", "car", "car"] },
+const GALLIS: { x: number; status: "free" | "filling" | "full"; slots: Slot[]; camera: boolean }[] = [
+  { x: 74, status: "free", slots: ["car", "free", "free", "free"], camera: true },
+  { x: 178, status: "filling", slots: ["car", "car", "free", "car"], camera: true },
+  { x: 306, status: "free", slots: ["free", "car", "free", "free"], camera: true },
+  { x: 414, status: "full", slots: ["car", "car", "car", "car"], camera: false },
 ];
 const SLOT_Y = [38, 60, 82, 104];
 const ROAD_Y = 132;
@@ -72,6 +79,18 @@ export function GalliScene({ className = "", tone = "onLight", animate = true }:
             ) : (
               <rect key={i} x={g.x - 10.5} y={SLOT_Y[i] + 0.5} width="10" height="16" rx="2.5" stroke={c.free} strokeWidth="1.5" strokeDasharray="3 2.5" />
             ),
+          )}
+          {/* camera node on a pole, its view covering the lane's parking strip */}
+          {g.camera && (
+            <g>
+              <path d={`M${g.x + 26} 22 L${g.x - 13} 36 L${g.x - 13} 122 L${g.x + 13} 122 Z`} fill={c.cone} />
+              <path d={`M${g.x + 34} 18V${ROAD_Y - 4}`} stroke={c.post} strokeWidth="2" strokeLinecap="round" />
+              <path d={`M${g.x + 34} 21h-4`} stroke={c.post} strokeWidth="2" strokeLinecap="round" />
+              <g transform={`rotate(-22 ${g.x + 24} 22)`}>
+                <rect x={g.x + 17} y="18" width="14" height="8" rx="2" fill={c.cam} />
+                <circle cx={g.x + 19.5} cy="22" r="1.8" fill={c.lens} />
+              </g>
+            </g>
           )}
           {/* signal dot at the head of the lane */}
           <circle cx={g.x} cy="14" r="5" fill={c[g.status]} />
