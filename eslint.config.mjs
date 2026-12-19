@@ -14,6 +14,8 @@ const eslintConfig = defineConfig([
     "next-env.d.ts",
     // Vendored MapLibre worker copied in by scripts/copy-maplibre-worker.mjs.
     "public/maplibre-gl-worker.mjs",
+    // Demo video (Remotion) has its own package.json and dependencies.
+    "video/**",
   ]),
 ]);
 

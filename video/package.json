@@ -1,0 +1,20 @@
+{
+  "name": "spotlens-video",
+  "private": true,
+  "scripts": {
+    "sfx": "node scripts/sfx.mjs",
+    "render": "remotion render src/index.ts Landscape out/spotlens-demo.mp4",
+    "render:v": "remotion render src/index.ts Vertical out/spotlens-demo-vertical.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.300",
+    "@remotion/google-fonts": "4.0.300",
+    "remotion": "4.0.300",
+    "react": "19.0.0",
+    "react-dom": "19.0.0"
+  },
+  "devDependencies": {
+    "typescript": "5.6.3",
+    "@types/react": "19.0.0"
+  }
+}
