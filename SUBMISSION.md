@@ -9,7 +9,7 @@ SpotLens — Nagpur's cameras already see the free parking. We count it, without
 Problem 1: Hidden Parking in Nagpur's Side Lanes
 
 **GitHub repo**
-https://github.com/SrushtiKhandelwal/gallipark (make it public, or share it with the judges, before submitting)
+https://github.com/SrushtiKhandelwal/gallipark (must be public before submitting: Settings → General → Danger Zone → Change visibility)
 
 **Live demo**
 https://spotlens-app.vercel.app. Install it on a phone: Chrome → Install app / Add to Home screen. Try the camera node at https://spotlens-app.vercel.app/camera.
