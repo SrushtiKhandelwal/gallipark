@@ -24,7 +24,7 @@ export const platform: Messages = {
     "plt.arrive.hint": "Lanes sorted by space expected when you arrive.",
 
     // PWA: install, offline, saved lanes (D9)
-    "plt.install.text": "Add GalliPark to your home screen",
+    "plt.install.text": "Add SpotLens to your home screen",
     "plt.install.button": "Install",
     "plt.install.ios": "Tap Share, then “Add to Home Screen”.",
     "plt.install.dismiss": "Not now",
@@ -106,7 +106,7 @@ export const platform: Messages = {
     "plt.arrive.60": "1 घंटा",
     "plt.arrive.hint": "गलियाँ इस हिसाब से लगी हैं कि आपके पहुँचने तक कहाँ जगह होगी।",
 
-    "plt.install.text": "गलीपार्क को होम स्क्रीन पर जोड़ें",
+    "plt.install.text": "स्पॉटलेंस को होम स्क्रीन पर जोड़ें",
     "plt.install.button": "जोड़ें",
     "plt.install.ios": "शेयर दबाएँ, फिर “होम स्क्रीन में जोड़ें” चुनें।",
     "plt.install.dismiss": "अभी नहीं",
@@ -184,7 +184,7 @@ export const platform: Messages = {
     "plt.arrive.60": "1 तास",
     "plt.arrive.hint": "तुम्ही पोहोचाल तेव्हा कुठे जागा असेल त्यानुसार गल्ल्या लावल्या आहेत.",
 
-    "plt.install.text": "गल्लीपार्क होम स्क्रीनवर जोडा",
+    "plt.install.text": "स्पॉटलेन्स होम स्क्रीनवर जोडा",
     "plt.install.button": "जोडा",
     "plt.install.ios": "शेअर दाबा, मग “होम स्क्रीनवर जोडा” निवडा.",
     "plt.install.dismiss": "आत्ता नको",

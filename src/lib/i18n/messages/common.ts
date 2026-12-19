@@ -4,7 +4,7 @@ import type { Messages } from "../types";
 // (driver.ts, nmc.ts, reach.ts) so parallel work never edits the same file.
 export const common: Messages = {
   en: {
-    "app.name": "GalliPark",
+    "app.name": "SpotLens",
     "app.tagline": "Parking is not missing. It's hidden in the galli.",
     "status.free": "Free",
     "status.filling": "Filling",
@@ -49,7 +49,7 @@ export const common: Messages = {
     "nav.menu": "Menu",
   },
   hi: {
-    "app.name": "गलीपार्क",
+    "app.name": "स्पॉटलेंस",
     "app.tagline": "पार्किंग की कमी नहीं है। वह गली में छिपी है।",
     "status.free": "खाली",
     "status.filling": "भर रहा है",
@@ -94,7 +94,7 @@ export const common: Messages = {
     "nav.menu": "मेन्यू",
   },
   mr: {
-    "app.name": "गल्लीपार्क",
+    "app.name": "स्पॉटलेन्स",
     "app.tagline": "पार्किंगची कमतरता नाही. ती गल्लीत लपलेली आहे.",
     "status.free": "रिकामे",
     "status.filling": "भरत आहे",

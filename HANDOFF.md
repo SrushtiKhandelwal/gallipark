@@ -1,4 +1,4 @@
-# GalliPark: handover notes (for Suyash)
+# SpotLens: handover notes (for Suyash)
 
 Read PRD.md for the "what and why", and docs/DESIGN.md for the look. This file is the "how".
 
@@ -39,7 +39,7 @@ Then open http://localhost:3000.
 
 ## The headline: camera nodes (added 19 Dec)
 
-GalliPark's main pitch is that **cameras count the parking, on the device, and only numbers are sent**.
+SpotLens's main pitch is that **cameras count the parking, on the device, and only numbers are sent**.
 - `/camera`: any phone becomes a camera node. Pick a lane, mark the parking strip, and the phone detects cars and two-wheelers in the browser (MediaPipe EfficientDet-Lite0). Every 30 s it posts the median counts to `POST /api/cameras/:id/readings` with its `x-camera-key`. The body is under 2 KB and contains no image.
 - DB: the `cameras` and `camera_readings` tables (migration 0004). Each reading is also saved as a `reports` row with `source = "camera"`, so the engine, exports and dashboard all see it.
 - Engine (`src/lib/availability.ts`): camera trust 6×, half-life 4 min. A lane with a camera reading under 5 min old gets `basis: "camera"`.

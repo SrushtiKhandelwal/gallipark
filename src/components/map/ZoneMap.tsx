@@ -10,7 +10,7 @@ import { STATUS_COLOR } from "@/components/ui/statusColors";
 
 export const MAP_STYLE = "https://tiles.openfreemap.org/styles/positron";
 
-/** Warm the grey Positron basemap so it sits on the GalliPark canvas (paint only; layers stay). */
+/** Warm the grey Positron basemap so it sits on the SpotLens canvas (paint only; layers stay). */
 const BASEMAP_PAINT: [layer: string, prop: "background-color" | "fill-color" | "fill-outline-color", value: string][] = [
   ["background", "background-color", "#f5f4f0"],
   ["landuse_residential", "fill-color", "#efeee9"],

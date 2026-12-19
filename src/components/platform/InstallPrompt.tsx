@@ -1,6 +1,6 @@
 "use client";
 
-// A quiet "Add GalliPark to your home screen · Install · ✕" line (PRD D9).
+// A quiet "Add SpotLens to your home screen · Install · ✕" line (PRD D9).
 //   <InstallPrompt />
 // Shows only when the browser offers installation (Chrome/Edge/Android: beforeinstallprompt)
 // or on iPhone Safari (with "Tap Share, then Add to Home Screen"). Hidden once installed or

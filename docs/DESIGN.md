@@ -1,4 +1,4 @@
-# GalliPark design system
+# SpotLens design system
 
 One idea: **the blue Indian "P" parking sign on a warm off-white page.** Blue is the brand and the colour of every primary action. The status colours behave like road paint and signal lights, and mean the same thing everywhere. Light only. The audience includes elderly first-time smartphone users on cheap Android phones in direct sunlight, so everything is big, high-contrast and one tap.
 

@@ -1,5 +1,5 @@
 /*
-  GalliPark service worker (PRD D9). Plain JS, no build step; registered by
+  SpotLens service worker (PRD D9). Plain JS, no build step; registered by
   src/components/platform/RegisterServiceWorker.tsx.
 
   Strategy
@@ -13,7 +13,7 @@
 
   Bump VERSION when this file's caching rules change; old caches are deleted on activate.
 */
-const VERSION = "gp-v2";
+const VERSION = "gp-v3";
 const SHELL = `${VERSION}-shell`;
 const PAGES = `${VERSION}-pages`;
 const API = `${VERSION}-api`;

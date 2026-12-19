@@ -29,7 +29,7 @@ export const camera: Messages = {
     "cam.setup.spotsHint": "Count car-sized spaces. A two-wheeler takes about a third of one.",
     "cam.setup.start": "Start counting",
     "cam.setup.starting": "Starting…",
-    "cam.setup.privacyNote": "The video stays on this device. GalliPark receives only the counts.",
+    "cam.setup.privacyNote": "The video stays on this device. SpotLens receives only the counts.",
     "cam.setup.loadError": "Couldn't load the lanes. Check the connection and reload.",
     "cam.setup.registerError": "Couldn't register this camera. Check the connection and try again.",
 
@@ -62,7 +62,7 @@ export const camera: Messages = {
     "cam.src.videoShort": "Video file",
     "cam.src.photoShort": "Photo",
 
-    "cam.err.https": "The camera needs a secure (https) link. Open GalliPark's https address, or use a video file or photo instead.",
+    "cam.err.https": "The camera needs a secure (https) link. Open SpotLens's https address, or use a video file or photo instead.",
     "cam.err.denied": "Camera permission was blocked. Allow the camera in your browser settings, or use a video file or photo.",
     "cam.err.none": "No camera was found on this device. Use a video file or photo instead.",
     "cam.err.generic": "The camera couldn't start. Use a video file or photo instead.",
@@ -149,7 +149,7 @@ export const camera: Messages = {
     "cam.setup.spotsHint": "कार जितनी जगहें गिनिए। एक दोपहिया लगभग एक-तिहाई जगह लेता है।",
     "cam.setup.start": "गिनती शुरू करें",
     "cam.setup.starting": "शुरू हो रहा है…",
-    "cam.setup.privacyNote": "वीडियो इसी डिवाइस पर रहता है। GalliPark को सिर्फ़ गिनती मिलती है।",
+    "cam.setup.privacyNote": "वीडियो इसी डिवाइस पर रहता है। SpotLens को सिर्फ़ गिनती मिलती है।",
     "cam.setup.loadError": "गलियाँ लोड नहीं हुईं। इंटरनेट देखकर पेज फिर से खोलें।",
     "cam.setup.registerError": "कैमरा रजिस्टर नहीं हो सका। इंटरनेट देखकर फिर कोशिश करें।",
 
@@ -182,7 +182,7 @@ export const camera: Messages = {
     "cam.src.videoShort": "वीडियो",
     "cam.src.photoShort": "फ़ोटो",
 
-    "cam.err.https": "कैमरे के लिए सुरक्षित (https) लिंक चाहिए। GalliPark का https पता खोलें, या वीडियो फ़ाइल / फ़ोटो चुनें।",
+    "cam.err.https": "कैमरे के लिए सुरक्षित (https) लिंक चाहिए। SpotLens का https पता खोलें, या वीडियो फ़ाइल / फ़ोटो चुनें।",
     "cam.err.denied": "कैमरे की अनुमति बंद है। ब्राउज़र सेटिंग में कैमरा चालू करें, या वीडियो फ़ाइल / फ़ोटो चुनें।",
     "cam.err.none": "इस डिवाइस में कैमरा नहीं मिला। वीडियो फ़ाइल या फ़ोटो चुनें।",
     "cam.err.generic": "कैमरा शुरू नहीं हुआ। वीडियो फ़ाइल या फ़ोटो चुनें।",
@@ -269,7 +269,7 @@ export const camera: Messages = {
     "cam.setup.spotsHint": "कारएवढ्या जागा मोजा. एक दुचाकी साधारण एक-तृतीयांश जागा घेते.",
     "cam.setup.start": "मोजणी सुरू करा",
     "cam.setup.starting": "सुरू होत आहे…",
-    "cam.setup.privacyNote": "व्हिडिओ याच डिव्हाइसवर राहतो. GalliPark ला फक्त आकडे मिळतात.",
+    "cam.setup.privacyNote": "व्हिडिओ याच डिव्हाइसवर राहतो. SpotLens ला फक्त आकडे मिळतात.",
     "cam.setup.loadError": "गल्ल्या लोड झाल्या नाहीत. इंटरनेट तपासून पेज पुन्हा उघडा.",
     "cam.setup.registerError": "कॅमेरा नोंदवता आला नाही. इंटरनेट तपासून पुन्हा प्रयत्न करा.",
 
@@ -302,7 +302,7 @@ export const camera: Messages = {
     "cam.src.videoShort": "व्हिडिओ",
     "cam.src.photoShort": "फोटो",
 
-    "cam.err.https": "कॅमेऱ्यासाठी सुरक्षित (https) लिंक लागते. GalliPark चा https पत्ता उघडा, किंवा व्हिडिओ फाइल / फोटो निवडा.",
+    "cam.err.https": "कॅमेऱ्यासाठी सुरक्षित (https) लिंक लागते. SpotLens चा https पत्ता उघडा, किंवा व्हिडिओ फाइल / फोटो निवडा.",
     "cam.err.denied": "कॅमेऱ्याची परवानगी बंद आहे. ब्राउझर सेटिंगमध्ये कॅमेरा सुरू करा, किंवा व्हिडिओ फाइल / फोटो निवडा.",
     "cam.err.none": "या डिव्हाइसवर कॅमेरा सापडला नाही. व्हिडिओ फाइल किंवा फोटो निवडा.",
     "cam.err.generic": "कॅमेरा सुरू झाला नाही. व्हिडिओ फाइल किंवा फोटो निवडा.",

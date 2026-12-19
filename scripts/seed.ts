@@ -1,4 +1,4 @@
-// Seeds GalliPark: 3 pilot areas, ~30 real side-lane zones (OpenStreetMap geometry,
+// Seeds SpotLens: 3 pilot areas, ~30 real side-lane zones (OpenStreetMap geometry,
 // named after real landmarks), Lane Mitras, and 28 days of SIMULATED pilot history
 // (every generated report/check-in/count is flagged simulated = true).
 // Run: pnpm db:seed   (wipes and re-creates all data)
@@ -126,7 +126,7 @@ const now = new Date();
 // Day boundaries at UTC midnight, so `t + (istHour - 5.5) h` lands on the intended IST clock hour.
 const todayUtc = Math.floor(now.getTime() / DAY) * DAY;
 const start = new Date(todayUtc - 28 * DAY);
-const launch = new Date(todayUtc - 14 * DAY); // pilot launch: before = baseline survey, after = GalliPark live
+const launch = new Date(todayUtc - 14 * DAY); // pilot launch: before = baseline survey, after = SpotLens live
 
 async function insertChunks<T extends Record<string, unknown>>(table: Parameters<typeof db.insert>[0], rows: T[], size = 400) {
   for (let i = 0; i < rows.length; i += size) {

@@ -9,10 +9,10 @@ const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"]
 const devanagari = Noto_Sans_Devanagari({ variable: "--font-devanagari", subsets: ["devanagari"], weight: ["400", "500", "600", "700"] });
 
 export const metadata: Metadata = {
-  title: { default: "GalliPark — find free side-lane parking in Nagpur", template: "%s · GalliPark" },
+  title: { default: "SpotLens — find free side-lane parking in Nagpur", template: "%s · SpotLens" },
   description:
-    "GalliPark shows legal, free parking in the side lanes next to Nagpur's busiest streets — live, in English, Hindi and Marathi, with voice search. Built for Junction 2027.",
-  applicationName: "GalliPark",
+    "SpotLens shows legal, free parking in the side lanes next to Nagpur's busiest streets — live, in English, Hindi and Marathi, with voice search. Built for Junction 2027.",
+  applicationName: "SpotLens",
 };
 
 export const viewport: Viewport = {

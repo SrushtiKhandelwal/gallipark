@@ -98,5 +98,5 @@ export async function GET() {
     ];
   });
 
-  return csvResponse(`gallipark-lanes-${istDate(now)}.csv`, toCsv(header, rows));
+  return csvResponse(`spotlens-lanes-${istDate(now)}.csv`, toCsv(header, rows));
 }

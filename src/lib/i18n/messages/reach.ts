@@ -52,7 +52,7 @@ export const reach: Messages = {
     "bot.cmd.lane.desc": "Current status of lane 12.",
     "bot.simNote": "This page simulates an SMS / WhatsApp Business integration. Nothing is sent to any phone; replies use the live lane data.",
     "bot.phoneLabel": "Chat simulator",
-    "bot.contact": "GalliPark",
+    "bot.contact": "SpotLens",
     "bot.contactSub": "Parking help by text",
     "bot.demoTag": "Demo",
     "bot.welcome": "Hi! Send the area you're going to, like PARK SITABULDI, and I'll send the nearest free side lanes.",
@@ -63,7 +63,7 @@ export const reach: Messages = {
 
     // Bot replies
     "bot.help":
-      "Welcome to GalliPark. Send:\n• PARK SITABULDI — 3 nearest free side lanes\n• FREE 12 or FULL 12 — update lane 12\n• 12 — status of lane 12\nAdd BIKE for two-wheelers, e.g. PARK SADAR BIKE.\nHindi and Marathi work too: “सदर पार्किंग”, “धरमपेठ मध्ये पार्किंग”.",
+      "Welcome to SpotLens. Send:\n• PARK SITABULDI — 3 nearest free side lanes\n• FREE 12 or FULL 12 — update lane 12\n• 12 — status of lane 12\nAdd BIKE for two-wheelers, e.g. PARK SADAR BIKE.\nHindi and Marathi work too: “सदर पार्किंग”, “धरमपेठ मध्ये पार्किंग”.",
     "bot.top.title": "Free parking near {area} right now ({vehicle}):",
     "bot.top.line": "{n}. {name} · lane #{id}\n   {free} free · {walk} min walk\n   {link}",
     "bot.top.footer": "Open a link to navigate. Saw a lane fill up? Reply FULL {id} or FREE {id}.",
@@ -102,9 +102,9 @@ export const reach: Messages = {
     "mitra.why": "As a Lane Mitra your update counts twice as much as a driver's tap. Drivers nearby see it within 15 seconds, and your gate stays clear.",
 
     // About: "How it works" for judges
-    "about.kicker": "How GalliPark works · Team Fables · Junction 2027",
+    "about.kicker": "How SpotLens works · Team Fables · Junction 2027",
     "about.title": "Nagpur's cameras already see the free spots.",
-    "about.lead": "GalliPark turns cameras already on shop gates and street poles into live parking counters. Only a number leaves the camera, never the video.",
+    "about.lead": "SpotLens turns cameras already on shop gates and street poles into live parking counters. Only a number leaves the camera, never the video.",
     "about.cta.driver": "Find parking",
     "about.cta.camera": "Turn a phone into a camera node",
     "about.cta.nmc": "City dashboard",
@@ -245,7 +245,7 @@ export const reach: Messages = {
     "bot.cmd.lane.desc": "गली 12 का अभी का हाल।",
     "bot.simNote": "यह पेज SMS / WhatsApp Business जुड़ाव का नमूना है। किसी फ़ोन पर कुछ नहीं भेजा जाता; जवाब गलियों के लाइव डेटा से बनते हैं।",
     "bot.phoneLabel": "चैट सिम्युलेटर",
-    "bot.contact": "गलीपार्क",
+    "bot.contact": "स्पॉटलेंस",
     "bot.contactSub": "मैसेज से पार्किंग मदद",
     "bot.demoTag": "डेमो",
     "bot.welcome": "नमस्ते! जहाँ जा रहे हैं उस जगह का नाम भेजें, जैसे “सीताबर्डी पार्किंग”, और मैं पास की खाली गलियाँ बताऊँगा।",
@@ -256,7 +256,7 @@ export const reach: Messages = {
 
     // Bot replies
     "bot.help":
-      "गलीपार्क में आपका स्वागत है। भेजें:\n• सीताबर्डी पार्किंग — पास की 3 खाली गलियाँ\n• खाली 12 या भरा 12 — गली 12 की जानकारी अपडेट करें\n• 12 — गली 12 का हाल\nदोपहिया के लिए “बाइक” जोड़ें, जैसे “सदर बाइक पार्किंग”।",
+      "स्पॉटलेंस में आपका स्वागत है। भेजें:\n• सीताबर्डी पार्किंग — पास की 3 खाली गलियाँ\n• खाली 12 या भरा 12 — गली 12 की जानकारी अपडेट करें\n• 12 — गली 12 का हाल\nदोपहिया के लिए “बाइक” जोड़ें, जैसे “सदर बाइक पार्किंग”।",
     "bot.top.title": "{area} के पास अभी खाली पार्किंग ({vehicle}):",
     "bot.top.line": "{n}. {name} · गली #{id}\n   {free} खाली · {walk} मिनट पैदल\n   {link}",
     "bot.top.footer": "रास्ते के लिए लिंक खोलें। गली भर गई? जवाब दें: भरा {id} या खाली {id}",
@@ -295,9 +295,9 @@ export const reach: Messages = {
     "mitra.why": "गली मित्र के रूप में आपका अपडेट ड्राइवर के टैप से दोगुना गिना जाता है। पास के ड्राइवर इसे 15 सेकंड में देखते हैं, और आपका गेट खुला रहता है।",
 
     // About: "How it works" for judges
-    "about.kicker": "गलीपार्क कैसे काम करता है · टीम Fables · Junction 2027",
+    "about.kicker": "स्पॉटलेंस कैसे काम करता है · टीम Fables · Junction 2027",
     "about.title": "नागपुर के कैमरे पहले से खाली जगह देख रहे हैं।",
-    "about.lead": "गलीपार्क दुकानों के गेट और सड़क के खंभों पर लगे मौजूदा कैमरों को लाइव पार्किंग गिनती में बदलता है। कैमरे से सिर्फ़ एक संख्या बाहर जाती है, वीडियो कभी नहीं।",
+    "about.lead": "स्पॉटलेंस दुकानों के गेट और सड़क के खंभों पर लगे मौजूदा कैमरों को लाइव पार्किंग गिनती में बदलता है। कैमरे से सिर्फ़ एक संख्या बाहर जाती है, वीडियो कभी नहीं।",
     "about.cta.driver": "पार्किंग खोजें",
     "about.cta.camera": "फ़ोन को कैमरा नोड बनाएँ",
     "about.cta.nmc": "शहर डैशबोर्ड",
@@ -438,7 +438,7 @@ export const reach: Messages = {
     "bot.cmd.lane.desc": "गल्ली 12 ची सध्याची स्थिती.",
     "bot.simNote": "हे पान SMS / WhatsApp Business जोडणीचे प्रात्यक्षिक आहे. कोणत्याही फोनवर काहीही पाठवले जात नाही; उत्तरे गल्ल्यांच्या लाइव्ह डेटावरून येतात.",
     "bot.phoneLabel": "चॅट सिम्युलेटर",
-    "bot.contact": "गल्लीपार्क",
+    "bot.contact": "स्पॉटलेन्स",
     "bot.contactSub": "मेसेजद्वारे पार्किंग मदत",
     "bot.demoTag": "डेमो",
     "bot.welcome": "नमस्कार! तुम्ही जिथे जात आहात त्या ठिकाणाचे नाव पाठवा, उदा. “धरमपेठ मध्ये पार्किंग”, मी जवळच्या रिकाम्या गल्ल्या सांगेन.",
@@ -449,7 +449,7 @@ export const reach: Messages = {
 
     // Bot replies
     "bot.help":
-      "गल्लीपार्कमध्ये स्वागत आहे. पाठवा:\n• धरमपेठ मध्ये पार्किंग — जवळच्या 3 रिकाम्या गल्ल्या\n• रिकामे 12 किंवा भरलेले 12 — गल्ली 12 ची माहिती अपडेट करा\n• 12 — गल्ली 12 ची स्थिती\nदुचाकीसाठी “दुचाकी” लिहा, उदा. “सदर मध्ये दुचाकी पार्किंग”.",
+      "स्पॉटलेन्समध्ये स्वागत आहे. पाठवा:\n• धरमपेठ मध्ये पार्किंग — जवळच्या 3 रिकाम्या गल्ल्या\n• रिकामे 12 किंवा भरलेले 12 — गल्ली 12 ची माहिती अपडेट करा\n• 12 — गल्ली 12 ची स्थिती\nदुचाकीसाठी “दुचाकी” लिहा, उदा. “सदर मध्ये दुचाकी पार्किंग”.",
     "bot.top.title": "{area} जवळ आत्ता रिकामी पार्किंग ({vehicle}):",
     "bot.top.line": "{n}. {name} · गल्ली #{id}\n   {free} रिकामे · {walk} मिनिटे चालत\n   {link}",
     "bot.top.footer": "रस्त्यासाठी लिंक उघडा. गल्ली भरली? उत्तर द्या: भरलेले {id} किंवा रिकामे {id}",
@@ -488,9 +488,9 @@ export const reach: Messages = {
     "mitra.why": "गल्ली मित्र म्हणून तुमचे अपडेट चालकाच्या टॅपपेक्षा दुप्पट मोजले जाते. जवळचे चालक ते 15 सेकंदात पाहतात, आणि तुमचे गेट मोकळे राहते.",
 
     // About: "How it works" for judges
-    "about.kicker": "गल्लीपार्क कसे काम करते · टीम Fables · Junction 2027",
+    "about.kicker": "स्पॉटलेन्स कसे काम करते · टीम Fables · Junction 2027",
     "about.title": "नागपूरचे कॅमेरे आधीच रिकाम्या जागा पाहत आहेत.",
-    "about.lead": "गल्लीपार्क दुकानांच्या गेटवर आणि रस्त्यावरच्या खांबांवर आधीच लावलेल्या कॅमेऱ्यांना लाइव्ह पार्किंग मोजणीत बदलते. कॅमेऱ्यातून फक्त एक आकडा बाहेर जातो, व्हिडिओ कधीच नाही.",
+    "about.lead": "स्पॉटलेन्स दुकानांच्या गेटवर आणि रस्त्यावरच्या खांबांवर आधीच लावलेल्या कॅमेऱ्यांना लाइव्ह पार्किंग मोजणीत बदलते. कॅमेऱ्यातून फक्त एक आकडा बाहेर जातो, व्हिडिओ कधीच नाही.",
     "about.cta.driver": "पार्किंग शोधा",
     "about.cta.camera": "फोनला कॅमेरा नोड बनवा",
     "about.cta.nmc": "शहर डॅशबोर्ड",

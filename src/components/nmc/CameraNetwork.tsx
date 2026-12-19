@@ -55,7 +55,7 @@ function FlowIcon({ step }: { step: number }) {
           <path d="M10 9.5h1.5V15M10 15h3" />
         </svg>
       );
-    case 3: // GalliPark: the P sign
+    case 3: // SpotLens: the P sign
       return (
         <svg {...common}>
           <rect x="4" y="3" width="16" height="18" rx="3" />
@@ -72,7 +72,7 @@ function FlowIcon({ step }: { step: number }) {
   }
 }
 
-/** Camera → on-device count → numbers only → GalliPark → drivers & NMC. */
+/** Camera → on-device count → numbers only → SpotLens → drivers & NMC. */
 function DataFlow({ sample }: { sample: string }) {
   const { t } = useI18n();
   const steps = [0, 1, 2, 3, 4];

@@ -40,5 +40,5 @@ export async function GET(req: Request) {
     header,
     rows.map((r) => [r.id, istStamp(r.createdAt), r.createdAt.toISOString(), r.zoneId, r.zone, r.areaId, r.status, r.source, r.simulated]),
   );
-  return csvResponse(`gallipark-reports-${days}d-${istDate(now)}.csv`, csv);
+  return csvResponse(`spotlens-reports-${days}d-${istDate(now)}.csv`, csv);
 }

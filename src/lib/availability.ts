@@ -1,4 +1,4 @@
-// GalliPark availability engine (PRD section 4). Pure functions: no DB, no clock reads.
+// SpotLens availability engine (PRD section 4). Pure functions: no DB, no clock reads.
 // Blends (1) recent reports weighted by source trust and decaying with age,
 // (2) open check-ins against capacity, and (3) a time-of-day prediction,
 // so every zone gets a status, an estimate of free spots and an honest confidence.

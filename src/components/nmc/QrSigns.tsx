@@ -211,7 +211,7 @@ function Sign({ zone, svg, url }: { zone: ZoneDTO; svg: string | undefined; url:
 
       <footer className="qs-foot">
         <span className="qs-brand">
-          <LogoMark size={20} /> GalliPark · {tr("en", "nmc.qr.pilot")}
+          <LogoMark size={20} /> SpotLens · {tr("en", "nmc.qr.pilot")}
         </span>
         <span className={`qs-state ${zone.verifiedByNmc ? "ok" : ""}`}>{zone.verifiedByNmc ? tr("en", "nmc.qr.verified") : tr("en", "nmc.qr.proposed")}</span>
       </footer>

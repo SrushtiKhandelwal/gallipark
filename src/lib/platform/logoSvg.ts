@@ -1,4 +1,4 @@
-// The GalliPark mark as an SVG string, for generated app icons (src/app/icon.tsx, apple-icon.tsx).
+// The SpotLens mark as an SVG string, for generated app icons (src/app/icon.tsx, apple-icon.tsx).
 // Same drawing as <LogoMark /> in src/components/ui/Logo.tsx: blue parking-sign square,
 // white "P", green lane dash.
 //

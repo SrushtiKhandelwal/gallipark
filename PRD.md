@@ -1,4 +1,4 @@
-# GalliPark — Product Requirements Document
+# SpotLens — Product Requirements Document
 
 **Team:** Fables · **Event:** Junction 2027 (Advantage Vidarbha 2027), Round 1 · **Problem:** 1 — Hidden Parking in Nagpur's Side Lanes
 **Round 1 deadline:** 19 December 2026, 5:00 PM IST · **Status:** Draft for team review · **Last updated:** 18 December 2026
@@ -15,7 +15,7 @@ At peak hours, vehicles crowd the kerb on main streets around **Sitabuldi, Dhara
 
 **Goal:** move parking demand off the main street and into nearby side lanes by making that space *visible, current and trustworthy*. The approach has to work for everyone, with no expensive hardware.
 
-| Metric | What it shows | How GalliPark measures it |
+| Metric | What it shows | How SpotLens measures it |
 |---|---|---|
 | **Main-street spillover** (vehicles parked on the main street at peak) | The congestion outcome NMC cares about | Spot counts by Lane Mitras and traffic police in the dashboard; later from CCTV counts |
 | **Side-lane utilisation %** | The hidden supply is being used | Check-ins and reports ÷ capacity per lane, per hour |
@@ -38,9 +38,9 @@ The NMC dashboard shows all of these, with a **before/after pilot comparison**.
 
 ## 4. Solution overview
 
-GalliPark is a **mobile web app (PWA)**: open a link or scan a QR code, nothing to install. It has four parts:
+SpotLens is a **mobile web app (PWA)**: open a link or scan a QR code, nothing to install. It has four parts:
 
-1. **Find:** a driver says or types where they're going. GalliPark shows nearby legal side-lane zones ranked by **walking time and availability**, each with a trust signal.
+1. **Find:** a driver says or types where they're going. SpotLens shows nearby legal side-lane zones ranked by **walking time and availability**, each with a trust signal.
 2. **Report:** anyone can update a lane in one tap (**Free / Filling / Full**). QR signs at lane entrances and shopkeeper "Lane Mitras" keep the data fresh without sensors.
 3. **Guide:** one tap opens navigation. A **chowk signboard mode** turns any cheap TV or LED display into a live "Free parking → 2 min walk" sign.
 4. **Manage:** NMC and Traffic Police get a dashboard to approve lanes, set rules, see utilisation and spillover, and get recommendations.
@@ -196,5 +196,5 @@ Priorities: **P0** = must ship in the Round 1 deployed demo (19 Dec, 5 PM). **P1
 
 ## 13. Open questions
 - ~~**Database:**~~ **Decided 18 Dec: Neon Postgres, attached through the Vercel Marketplace.** Upstash stays optional.
-- **Product name:** is "GalliPark" OK?
+- **Product name:** is "SpotLens" OK?
 - **Scope:** should we commit to all P0s and pick P1s as we go, or lock specific P1s now?

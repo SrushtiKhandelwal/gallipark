@@ -1,9 +1,9 @@
-# GalliPark — Junction 2027 submission (Team Fables)
+# SpotLens — Junction 2027 submission (Team Fables)
 
 ## Form fields
 
 **Project title**
-GalliPark — Nagpur's cameras already see the free parking. We count it, without sending a single frame.
+SpotLens — Nagpur's cameras already see the free parking. We count it, without sending a single frame.
 
 **Problem**
 Problem 1: Hidden Parking in Nagpur's Side Lanes
@@ -20,7 +20,7 @@ _(YouTube unlisted or Drive link, open to all)_
 **Description** (what it is)
 Drivers circle Sitabuldi, Dharampeth and Sadar while legal parking sits empty in the side lanes ("gallis") a few steps away. Nobody knows which lanes have space.
 
-Apps that ask people to report parking fail, because nobody taps. GalliPark uses something Nagpur already has everywhere: cameras on shop gates and Smart City CCTV poles.
+Apps that ask people to report parking fail, because nobody taps. SpotLens uses something Nagpur already has everywhere: cameras on shop gates and Smart City CCTV poles.
 
 A small camera node sits next to the camera. It can be an old Android phone or a box reading the shop's DVR. It detects cars and two-wheelers in the lane's parking strip on the device itself, and sends only a number such as "4 cars, 2 bikes in 6 spots": about 70 bytes.
 
@@ -60,7 +60,7 @@ Drivers see the free spots live on a map, in English, Hindi or Marathi, with voi
 |---|---|---|
 | 0:00 | Sitabuldi main road, cars circling | "In Sitabuldi, cars circle the main road while the lanes 100 metres away sit half empty. Nobody knows they're there." |
 | 0:12 | A shop gate camera / CCTV pole | "But Nagpur already has eyes on these lanes: shop cameras and Smart City CCTV." |
-| 0:20 | GalliPark home: the camera story | "GalliPark turns them into parking counters, without sending a single frame of video." |
+| 0:20 | SpotLens home: the camera story | "SpotLens turns them into parking counters, without sending a single frame of video." |
 | 0:30 | Phone opens /camera, picks a lane, marks the strip, points at real parked cars; boxes appear | "Any old phone becomes a camera node. It detects cars and bikes on the phone itself." |
 | 0:50 | The "What left this phone" panel: ~70 bytes JSON, frames uploaded 0, video 0 bytes | "This is everything it sends: a number. No faces, no plates, no video. Seventy bytes every thirty seconds." |
 | 1:05 | Driver app: the same lane now shows "Camera · live" and its free spots | "Seconds later, drivers see it." |
@@ -68,4 +68,4 @@ Drivers see the free spots live on a map, in English, Hindi or Marathi, with voi
 | 1:35 | Tap a lane → Navigate | "One tap to the lane's entrance." |
 | 1:45 | City dashboard: camera network (online, coverage, 0 bytes video), then spillover chart | "For NMC: the camera network at a glance, and proof it works. Spillover down, search time down." |
 | 2:05 | How it works: start small → scale | "Start with an old phone on one shop. Grow to shop DVRs. Then plug in the city's own CCTV. Only numbers ever cross the network." |
-| 2:20 | Home screen | "GalliPark. The cameras were already watching. Now they help you park." |
+| 2:20 | Home screen | "SpotLens. The cameras were already watching. Now they help you park." |

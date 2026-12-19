@@ -4,8 +4,8 @@ import type { MetadataRoute } from "next";
 export default function manifest(): MetadataRoute.Manifest {
   return {
     id: "/",
-    name: "GalliPark: free side-lane parking in Nagpur",
-    short_name: "GalliPark",
+    name: "SpotLens: free side-lane parking in Nagpur",
+    short_name: "SpotLens",
     description: "Find free, legal parking in the side lanes next to Nagpur's busiest streets. Live, in English, Hindi and Marathi.",
     start_url: "/?source=pwa",
     scope: "/",
